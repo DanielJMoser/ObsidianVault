@@ -11,10 +11,14 @@
             "id": "f3b4bb6d737b4a3a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "AAHHH.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "AAHHH"
             }
           }
         ]
@@ -199,8 +203,9 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "e589802cb46484ca",
+  "active": "f3b4bb6d737b4a3a",
   "lastOpenFiles": [
+    "AAHHH.md",
     "02-Areas/Computer-Science/Der Computer/Logik-Gatter.md",
     "Excalidraw/Drawing 2026-11-26 08.42.52.excalidraw.md",
     "Excalidraw/Drawing 2026-11-26 08.42.00.excalidraw.md",
@@ -228,7 +233,6 @@
     "02-Areas/Computer-Science/Machine Learning/Klausurvorbereitung/15_2.md",
     "02-Areas/Computer-Science/Systeme/Soziotechnische Systeme/OLAP.md",
     "02-Areas/Academia/Bachelor DiBSE/Digital Business/Bachelorprüfung/Stichwortlisten/Business Solutions.md",
-    "02-Areas/Academia/Bachelor DiBSE/Digital Business/Bachelorprüfung/Echte Prüfungsfragen.md",
     "Assets/Documents/searle.minds.brains.programs.bbs.1980.pdf",
     "02-Areas/Computer-Science/Machine Learning/Overfitting und Underfitting.md.tmp.17693.dfc9dcf02fa5",
     "02-Areas/Computer-Science/Machine Learning/Outer-Encoder.md.tmp.17693.194c1d2ba2fa",
