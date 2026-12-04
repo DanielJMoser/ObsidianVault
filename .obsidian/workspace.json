@@ -51,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "logikga",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -75,8 +75,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -200,7 +199,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "f3b4bb6d737b4a3a",
+  "active": "e589802cb46484ca",
   "lastOpenFiles": [
     "02-Areas/Computer-Science/Der Computer/Logik-Gatter.md",
     "Excalidraw/Drawing 2026-11-26 08.42.52.excalidraw.md",
