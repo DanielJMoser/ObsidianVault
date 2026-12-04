@@ -7,7 +7,10 @@
 ![[Operational_Excellence2.png]]
 
 
-Some context: Wir haben drei verschieden
+Some context: Wir haben drei verschiedene Kategorien:
+- VA -> Value-Adding
+- BVA -> Business-Value-Adding
+- NVA -> Non-Value-Adding
 # Some attempt at this
 
 | Step                                                                                                                          | Performer | Classification                                                      |
