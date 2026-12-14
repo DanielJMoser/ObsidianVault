@@ -34,7 +34,49 @@
             }
           },
           {
-            "id": "5b4d19c28dbd62dc",
+            "id": "3e897fc2dd1019d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "IT/Lo im Kindergarten/Dossiers/Kids/Mira.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Mira"
+            }
+          },
+          {
+            "id": "b846b325910f69d1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "IT/Lo im Kindergarten/Dossiers/Kids/Jassi.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Jassi"
+            }
+          },
+          {
+            "id": "08836be5594d8a7e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Active/Learning-Current/Requirements_temp.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Requirements_temp"
+            }
+          },
+          {
+            "id": "7fd5c771c8987eb5",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -48,7 +90,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -227,11 +269,24 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "5b4d19c28dbd62dc",
+  "active": "7fd5c771c8987eb5",
   "lastOpenFiles": [
-    "Screenshot 2026-10-08 at 09-37-53 PowerPoint-Präsentation - Innovation Design Change_26_2.pdf.png",
-    "2026-07-27_17-49.png",
+    "01-Active/Learning-Current/Requirements_temp.md",
     "conflict-files-obsidian-git.md",
+    "IT/Lo im Kindergarten/Dossiers/Parents/Sepp Kirchmair.md",
+    "IT/Lo im Kindergarten/Dossiers/Kids/Valentina.md",
+    "IT/Lo im Kindergarten/Dossiers/Intrigen/Die Villa.md",
+    "IT/Lo im Kindergarten/Dossiers/Kids/Ida.md",
+    "IT/Lo im Kindergarten/Dossiers/Kids/Jassi.md",
+    "IT/Lo im Kindergarten/Dossiers/Kids/Leni.md",
+    "IT/Lo im Kindergarten/Dossiers/Kids/Jonas.md",
+    "IT/Lo im Kindergarten/Dossiers/Kids/Mira.md",
+    "IT/Lo im Kindergarten/Dossiers/Andere Kinder.md",
+    "IT/Lo im Kindergarten/Dossiers/Besetzung.md",
+    "Screenshot 2026-10-08 at 09-37-53 PowerPoint-Präsentation - Innovation Design Change_26_2.pdf.png",
+    "Screenshot at 2026-10-30 16-17-30 (1).png",
+    "Screenshot at 2026-10-30 16-17-30.png",
+    "2026-07-27_17-49.png",
     "ITCS/Keynotes -- Stichworte.md",
     "ITCS/Hello.md",
     "ITCS",
@@ -244,20 +299,10 @@
     "IT/Lo im Kindergarten/Dossiers/Umfeld/Daniel.md",
     "IT/Lo im Kindergarten/Dossiers/Umfeld",
     "IT/Lo im Kindergarten/Dossiers/Parents/Thomas Eder.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Sepp Kirchmair.md",
     "IT/Lo im Kindergarten/Dossiers/Parents/Monika Pixner.md",
     "IT/Lo im Kindergarten/Dossiers/Parents/Manni Plattner.md",
     "IT/Lo im Kindergarten/Dossiers/Parents/Katharina Brunner.md",
     "IT/Lo im Kindergarten/Dossiers/Parents/Jan-Hendrik Behrens.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Hannes Haidacher.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Friederike Behrens.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Fabian Pichler.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Evelyn Haidacher.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Birgit Eder.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Barbara Aigner.md",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Valentina.md",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Mira.md",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Max.md",
     "IT/Lo im Kindergarten/Dossiers/Parents",
     "IT/Lo im Kindergarten/Dossiers/Kids",
     "IT/Lo im Kindergarten/Dossiers/Intrigen",
@@ -273,8 +318,6 @@
     "02-Areas/Personal-Development/Writing/SUPPOAA.canvas",
     "Assets/Documents/manifesto-short.png",
     "Assets/Images/zzDrawings 1/zzDrawing_SupComp.png",
-    "Assets/Images/zzDrawings 1/zzDrawing_SupComp 1.png",
-    "Assets/Images/zzDrawings/zzDrawing_TradProgramm.png",
-    "Assets/Images/zzDrawings/zzDrawing_SVM.png"
+    "Assets/Images/zzDrawings 1/zzDrawing_SupComp 1.png"
   ]
 }
