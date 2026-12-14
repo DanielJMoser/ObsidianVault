@@ -76,21 +76,17 @@
             }
           },
           {
-            "id": "7fd5c771c8987eb5",
+            "id": "6fe01a912ffeb383",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "conflict-files-obsidian-git.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "conflict-files-obsidian-git"
+              "title": "New tab"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -269,7 +265,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "7fd5c771c8987eb5",
+  "active": "08836be5594d8a7e",
   "lastOpenFiles": [
     "01-Active/Learning-Current/Requirements_temp.md",
     "conflict-files-obsidian-git.md",
