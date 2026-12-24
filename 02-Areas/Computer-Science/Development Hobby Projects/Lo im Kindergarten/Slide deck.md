@@ -41,3 +41,5 @@ Yalla, habibi.
 ![[apored-172788.jpg]]
 
 ---
+# Wie alles begann...
+I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt: 
