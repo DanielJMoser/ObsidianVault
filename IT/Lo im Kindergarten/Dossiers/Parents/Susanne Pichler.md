@@ -40,7 +40,7 @@ lager: pichler
 ## Entdeckbar
 - **Das Taschengeld ist kein Einzelfall.** Lo weiß es aus dem Brief. Die Haidachers haben mehr gezahlt: kommt über Max' Satz zum Klettergerüst und über Verenas Belege heraus.
 - **Die Wohnung ist geschenkt, die Stiftung auch.** Kommt über Jassi heraus, beim Thema Wochenende oder Familie (Vorschlag für eine Zeile).
-- **Das WG-Jahr war bezahlt.** Kommt über Frau Hofer heraus, sobald Lo sie trifft, oder über Fabian.
+- **Das WG-Jahr war geschenkt.** Die Wohnung in Wilten gehörte Papa, sie wohnte mietfrei, und Notburga Hofer zahlte jeden Monat. Kommt über Frau Hofer heraus, am Herbstfest nach drei Gläsern Wein (fr-116). Fabian weiß es auch.
 - **Die Nusstorte kam aus ihrer Küche.** Kommt über Mira heraus (hohes Vertrauen), über Jassis „Bei mir gibt's keine Nüsse mehr" oder über Maria Kofler.
 - **Denselben Sitz dreimal versprochen.** Kommt über die Kinder der Familien draußen heraus: Ida, Hannah, Max.
 - **Sie hat die Allergieliste.** Seit der Nusstorte hat sie sie zur Chefsache gemacht und liest sie auch. Das zeigt sich, wenn der „Gefallen" kommt.
@@ -72,7 +72,7 @@ lager: pichler
 - [[Nici]]: Die Tochter des Rivalen und Jassis beste Freundin. Lässt sie spüren, dass sie keinen guten Umgang abgibt.
 - **Behrens, Plattner, Haidacher:** Jede dieser Familien hat den nächsten freien Sitz versprochen bekommen.
 - [[Sepp Kirchmair]]: 2025 wollte sie ihn für ihr Bild gewinnen, und er hat gelacht. Er hat die Bäder der Maisonette gemacht, und die Rechnung ging an KR Walter Pichler. Ein Zeuge, dass Papa zahlt. (Vorschlag)
-- [[Notburga Hofer]]: die WG von 2003/04. Im Sommer 2004 ist Susanne ohne Kündigung ausgezogen und hat Notburga drei Monate auf der ganzen Miete sitzen lassen. Siehe [[Das WG-Jahr]]. (Vorschlag)
+- [[Notburga Hofer]]: die WG von 2003/04, in Papas Wohnung. Susanne zahlte nichts, Notburga jeden Monat. Der Auszug ohne Kündigung im Sommer 2004 ist wieder offen. Siehe [[Das WG-Jahr]].
 - [[Maria Kofler]]: Maria hat sie 2025 einmal unter vier Augen auf einen merkwürdig frei gewordenen Platz angesprochen. Ab da war Maria erledigt. Die Nusstorte war nur die Gelegenheit. (Vorschlag)
 
 ## Intrigen

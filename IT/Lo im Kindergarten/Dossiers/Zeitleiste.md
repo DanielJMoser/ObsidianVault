@@ -13,7 +13,7 @@ Eine Quelle für jedes Datum. Dossiers verweisen hierher, statt Daten neu zu erf
 - **1896:** Anton Freiherr von Gruber baut die Villa im Saggen.
 - **1911:** Porträt von Herbert Freiherr von Gruber (1878–1951), Timotheus' Urgroßvater.
 - **1919:** Adelsaufhebungsgesetz. Die Grafen von Lichtenau werden Lichtenaus und bleiben es. Die Grubers bleiben es nur auf dem Papier.
-- **2003/04:** Susanne Pichler und Notburga Hofer wohnen in einer WG in Wilten. Die Miete zahlt Papa Pichler.
+- **2003/04:** Susanne Pichler und Notburga Hofer wohnen in einer WG in Wilten. Die Wohnung gehört Papa Pichler. Susanne wohnt mietfrei, Notburga zahlt jeden Monat.
 - **2015:** Timotheus heiratet Amelie aus Meran. Monika Pixner kommt mit ihr aus dem Passeier.
 - **2019:** Thomas Eder fängt als Bauleiter im Ingenieurbüro von Gruber an.
 - **2. November 2020:** Leopold Lichtenau geboren.
