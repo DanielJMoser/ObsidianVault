@@ -13,12 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-Areas/Computer-Science/Machine Learning/Clustering/Cluster.md",
+                "file": "02-Areas/Development Hobby Projects/Lo im Kindergarten/Präsentation/Slide Deck.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cluster"
+              "title": "Slide Deck"
+            }
+          }
+        ]
+      },
+      {
+        "id": "f0e01bd9fd7c6b2c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32c362ee897f6b96",
+            "type": "leaf",
+            "state": {
+              "type": "reveal-preview-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Slide Preview"
             }
           }
         ]
@@ -79,12 +95,12 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "6797ab178ec4778b",
@@ -185,9 +201,9 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:Create new drawing": false,
+      "command-palette:Open command palette": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-advanced-slides:Show Slide Preview": false,
       "templater-obsidian:Templater": false
@@ -195,6 +211,23 @@
   },
   "active": "f1b33a639e42cf85",
   "lastOpenFiles": [
+    "IT/Lo im Kindergarten/Dossiers/Zeitleiste.md",
+    "IT/Lo im Kindergarten/Dossiers/Umfeld",
+    "IT/Lo im Kindergarten/Dossiers/Parents",
+    "IT/Lo im Kindergarten/Dossiers/Kids",
+    "IT/Lo im Kindergarten/Dossiers/Intrigen",
+    "IT/Lo im Kindergarten/Notizen.md",
+    "IT/Lo im Kindergarten/Kalender der Tagesereignisse.md",
+    "IT/Lo im Kindergarten/Dossiers",
+    "IT/Lo im Kindergarten",
+    "IT",
+    "01-Active/Learning-Current/Kindergartensimulator SceneCreator Walkthrough.md",
+    "01-Active/Learning-Current/Kindergartensimulator Scene Editing Workflow.md",
+    "02-Areas/Development Hobby Projects/Lo im Kindergarten/Kindergartensimulator Scene Editing Workflow.md",
+    "02-Areas/Development Hobby Projects/Lo im Kindergarten/Präsentation/Slide Deck.md",
+    "02-Areas/Development Hobby Projects/Lo im Kindergarten/Präsentation",
+    "02-Areas/Development Hobby Projects/Untitled.md",
+    "02-Areas/Computer-Science/Machine Learning/Clustering/Cluster.md",
     "02-Areas/Computer-Science/Machine Learning/Learning/Unsupervised Learning.md",
     "02-Areas/Computer-Science/Machine Learning/Learning/Supervised Learning.md",
     "02-Areas/Computer-Science/Daten/Datenbanken/NoSQL Databases/Neo4j/Patterns/Nodes.md",
@@ -203,8 +236,8 @@
     "02-Areas/Computer-Science/Algorithmen-Datenstrukturen/Teile-und-Herrsche-Prinzip.md",
     "02-Areas/Computer-Science/Systeme/Architektur von Informationssystemen/Parallele vs. Verteilte Systeme.md",
     "02-Areas/Computer-Science/Der Computer/Prozessor/NUMA.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Fabian Pichler.md",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Leopold.md",
+    "02-Areas/Development Hobby Projects/Lo im Kindergarten/Dossiers/Parents/Fabian Pichler.md",
+    "02-Areas/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Leopold.md",
     "CLAUDE.md",
     "Design Thinking.md",
     "Expanding-Root-Partition-Guide.md",
@@ -212,16 +245,7 @@
     "02-Areas/Computer-Science/Daten/Datenbanken/NoSQL Databases/Neo4j/Neo4j.md",
     "02-Areas/Academia/Bachelor DiBSE/Digital Business/Bachelorprüfung/Stichwortlisten/Architektur von Informationssystemen.md",
     "02-Areas/Computer-Science/Systeme/Architektur von Informationssystemen/Memory-Systeme/Shared-Memory Computer/_Shared-Memory Computer.md",
-    "02-Areas/Computer-Science/Systeme/ERP-Systeme/_Enterprise Software.md",
-    "02-Areas/Computer-Science/Systeme/ERP-Systeme/Technische Grundlagen/_Technische Grundlagen.md",
-    "02-Areas/Computer-Science/Systeme/ERP-Systeme/Marktführer und -entwicklungen.md",
-    "02-Areas/Computer-Science/Systeme/Sonstige Systeme/IoT-Systeme.md",
     "Screenshot 2026-10-08 at 09-37-53 PowerPoint-Präsentation - Innovation Design Change_26_2.pdf.png",
-    "Wicked Problems.md",
-    "Job-to-Be-Done Theory.md",
-    "Customer Journey.md",
-    "Disruptive Innovation.md",
-    "Assets/Excalidraw/zZDrawing_Flynn_SIMD.md",
     "Assets/Excalidraw/Scripts/Downloaded/Concatenate lines.svg",
     "CLAUDE.md.tmp.21533.c4ffd44c21c8"
   ]
