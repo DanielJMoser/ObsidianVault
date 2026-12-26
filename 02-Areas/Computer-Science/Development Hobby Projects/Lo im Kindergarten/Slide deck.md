@@ -42,4 +42,16 @@ Yalla, habibi.
 
 ---
 # Wie alles begann...
-I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt: 
+I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt:
+
+---
+# Lo und der böse Drogendealer
+- Escape Room in Minecraft
+- Irgendwie fad
+- Wurde nie entwickelt
+
+---
+
+# Story:
+- Lo kauft Gras und raucht auf ihrem Balkon. Plötzlich schwindet alles.
+- Sie wacht im Keller 

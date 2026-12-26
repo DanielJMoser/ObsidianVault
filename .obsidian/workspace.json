@@ -6,7 +6,7 @@
       {
         "id": "c4fd8f73c79b92f5",
         "type": "tabs",
-        "dimension": 48.37239583333333,
+        "dimension": 65.61488673139159,
         "children": [
           {
             "id": "aaf2323754a7611e",
@@ -27,7 +27,7 @@
       {
         "id": "ae2c3fd8b015d2e9",
         "type": "tabs",
-        "dimension": 51.627604166666664,
+        "dimension": 34.385113268608414,
         "children": [
           {
             "id": "76517a787872abe4",
@@ -210,7 +210,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "e589802cb46484ca",
+  "active": "aaf2323754a7611e",
   "lastOpenFiles": [
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Resources/apored-172788.jpg",
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Resources",
