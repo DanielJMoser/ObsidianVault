@@ -59,3 +59,7 @@ I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt:
 - Jassi und Nici stehen ihr unterstützend zur Seite.
 
 ---
+
+![[Podrick.jpg]]
+
+---
