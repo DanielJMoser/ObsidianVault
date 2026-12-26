@@ -58,7 +58,7 @@ lager: pichler
 - [[Hannes Haidacher]]: ihr Mann. Zahlt, was sie will, und versteht nicht, warum sie es will.
 - [[Max]]: ihr Sohn. Soll es einmal leichter haben als sie.
 - [[Susanne Pichler]]: ihre Eintrittskarte. Evelyn hält sie für eine Freundin.
-- [[Friederike Behrens]], Sandra Plattner: Mütter aus der Gruppe. Dass alle drei auf denselben Sitz warten, weiß keine.
+- [[Angela Schrute]], Sandra Plattner: Mütter aus der Gruppe. Dass alle drei auf denselben Sitz warten, weiß keine.
 
 ## Intrigen
 

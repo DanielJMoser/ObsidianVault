@@ -45,7 +45,7 @@ stand: 2026-11-16
 
 - **Susannes Gründungsmythos fällt.** Und mit ihm die Pose, die ihr das Pichler-Lager hält: die Frau, die sich alles selbst erkämpft hat.
 - **Es ist schärfer als „Papa hat gezahlt".** Die Arbeiterin war die Tochter des Vermieters. Gearbeitet hat in dieser Wohnung nur die andere, und ihr Geld ging an die Pichlers.
-- **Die Behrens,** die an sie glauben, und die Familien draußen, die echte Arbeit kennen, sehen sie anders.
+- **Die Schrutes,** die an sie glauben, und die Familien draußen, die echte Arbeit kennen, sehen sie anders.
 - **Für Lo ist es kein Beweis für etwas Verbotenes,** nur für eine Lüge. Aber eine Lüge, die Susanne mehr fürchtet als die Kassa.
 
 ## Offene Fragen

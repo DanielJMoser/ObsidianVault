@@ -41,7 +41,7 @@ Lo hat ein echtes Vorbild. Hier stehen nur Kanon und das, was die anderen in ihr
 - **[[Thomas Eder]]:** freundlich und in Eile.
 - **[[Birgit Eder]]:** fragt sie eines Tages, wer die Mama von der Leni ist.
 - **[[Amelie von Gruber]]:** schaut zu und wartet ab.
-- **[[Friederike Behrens]]:** schreibt ihr Mails. Ida erzählt Lo, was daheim keiner hören will.
+- **[[Angela Schrute]]:** schreibt ihr Nachrichten. Lisa erzählt Lo, was daheim keiner hören will.
 - **[[Sepp Kirchmair]]:** „Oane, de arbeitet." Der Einzige im Haus, der sie dafür respektiert.
 - **[[Monika Pixner]]:** eine Kollegin von der anderen Seite des Hauses. Ein Nicken reicht.
 - **[[Manni Plattner]]:** hofft, dass nicht sie die nächste ist, die für andere den Kopf hinhält.
