@@ -63,3 +63,5 @@ I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt:
 ![[Podrick.jpg]]
 
 ---
+---
+Dann hab i die Idee verworfen und a Lorebook über griechische Mythologie 
