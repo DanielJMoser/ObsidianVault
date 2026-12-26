@@ -32,7 +32,7 @@ Volle zach. Egal.
 ---
 
 # Erst no Backstory
-weil i muss des irgendwem erzählen
+
 
 ---
 # Wie alles begann...
@@ -70,10 +70,13 @@ I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt:
 - Karl als Agitator, Lo muss die Rebellion klein halten.
 
 ---
-# Lo-im-Kindergarten-Simulator 2026
+---
+# Willkommen zum...
+---
+# Lo-im-Kindergarten-Simulator 2026!
 
 ---
-# Lo-im-Kindergarten-Simulator 2026
+# Lo-im-Kindergarten-Simulator 2026!
 Yalla, habibi.
 
 ---
@@ -82,4 +85,6 @@ Yalla, habibi.
 
 ---
 ---
-# Lo-im-Kindergarten-Simulator 2026
+
+# Story:
+Ein fiktiver Alternativkindergarten in 
