@@ -88,6 +88,6 @@ Yalla, habibi.
 ## Breaking News: 
 Im fiktiven Alternativkindergarten in Saggen wurde soeben eine neue Kindergärtnerin eingestellt!
 
-Lorelie Hammerle 
+Lorelie Hammerle kämpft sich durch ein Netz aus Intrigen und Korruption.
 
 ---
