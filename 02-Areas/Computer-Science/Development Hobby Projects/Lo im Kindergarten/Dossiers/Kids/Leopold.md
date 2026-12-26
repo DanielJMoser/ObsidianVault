@@ -37,7 +37,7 @@ im_spiel: false
 - **Die Steuerberatung** (#160; Talk: Essen, erst bei hohem Vertrauen): Wenn die anderen gegangen sind, sperren sich der Herr Gruber und die Frau Steuerberaterin donnerstags im Besprechungszimmer des Notariats ein, und er hört sie bis in den ersten Stock keuchen und stöhnen. Er hält es für Steuerberatung, und zwar für eine anstrengende. Er sieht die Affäre, ohne zu verstehen, was er sieht. Siehe [[Onkel Timo]].
 - **Die Schule:** „Man hat mich für sozial-emotional unreif befunden. Das ist ein Gutachten, kein Urteil. Man kann Berufung einlegen. Glaube ich."
 - **Radetzky** (Talk: Wochenende, erst bei hohem Vertrauen): Er schläft mit einem Stoffhund, der Radetzky heißt. Das darf niemand wissen.
-- **Keine Freunde, nur Interesse** (Talk, eigenes Thema `freunde`; #155, Q14, Q20 und Q21): Fragt Lo ihn nach Freunden, sagt er, Jassi und Ida interessierten sich für Geschichte, mehr nicht. Das glaubt er wirklich. Jassi und Ida sagen Lo, warum sie ihn mögen: Er weiß immer etwas Interessantes zu erzählen und erklärt ihnen alles nett und geduldig. Er hat also zwei Freundinnen und weiß es nicht.
+- **Keine Freunde, nur Interesse** (Talk, eigenes Thema `freunde`; #155, Q14, Q20 und Q21): Fragt Lo ihn nach Freunden, sagt er, Jassi und Lisa interessierten sich für Geschichte, mehr nicht. Das glaubt er wirklich. Jassi und Lisa sagen Lo, warum sie ihn mögen: Er weiß immer etwas Interessantes zu erzählen und erklärt ihnen alles nett und geduldig. Er hat also zwei Freundinnen und weiß es nicht.
 
 ## Verborgen
 - Hat Angst vor Gewitter. Ausgerechnet er, der jede Artillerieschlacht aufzählen kann.
@@ -54,7 +54,7 @@ im_spiel: false
 ## Beziehungen
 - [[Ferdinand Lichtenau]]: Vorbild. Er sagt am Tisch Sätze, die Leopold im Kindergarten wiederholt.
 - [[Jassi]]: die Einzige, die „warum" fragt und die Antwort auch wissen will. Er mag sie. Dass ihre Mama die Gegnerin seines Papas ist, weiß er nicht. Freunde, beidseitig (#155); er hält es für Interesse an Geschichte.
-- [[Ida]]: versteht ihn gut und hört ihm als Einzige bis zum Ende zu. Freunde, beidseitig (#155); auch das hält er für Interesse an Geschichte.
+- [[Lisa]]: versteht ihn gut und hört ihm als Einzige bis zum Ende zu. Freunde, beidseitig (#155); auch das hält er für Interesse an Geschichte.
 - [[Felix]]: sitzt neben ihm am Tisch. Leopold erklärt ihm, dass ein Hubschrauber ein „Drehflügler" ist; Felix nickt und glaubt ihm kein Wort.
 - [[Matteo]]: hört zu. Leopold erklärt ihm, warum seine Mama aus Italien kommt: Saint-Germain, 10. September 1919. (Vorschlag)
 - [[Nici]]: Tochter des Herrn Baron. Er sagt ihr ohne Bosheit, dass ihr Papa gegen das Gesetz verstößt. (Vorschlag)
@@ -78,7 +78,7 @@ Gegrillt mit dem Entwickler am 2026-10-20. Jede Zeile ist ein Platzhalter (`plac
   - `isonzo`: „Kann alle zwölf Isonzoschlachten aufzählen."
   - `grafen`: „Seine Familie waren bis 1919 Grafen. Den Titel haben sie mit dem Adelsaufhebungsgesetz abgelegt, ‚wie es sich gehört'."
   - `radetzky`: „Schläft mit einem Stoffhund namens Radetzky. Das darf niemand wissen."
-  - `erklaert_gern`: „Erklärt Jassi und Ida alles, was sie wissen wollen." Verraten von Ida (Tiere) oder Jassi (Anvertrauen beim Mond), nie von ihm selbst (#155, Q21).
+  - `erklaert_gern`: „Erklärt Jassi und Lisa alles, was sie wissen wollen." Verraten von Lisa (Tiere) oder Jassi (Anvertrauen beim Mond), nie von ihm selbst (#155, Q21).
   - `donnerstag`: „Sagt, donnerstags hat der Papa abends Besuch im Büro, den Herrn Gruber und die Frau Steuerberaterin. Dann darf er nicht hinein."
   - `steuerberatung`: „Sagt, donnerstags sperren sich der Herr Gruber und die Frau Steuerberaterin noch ein, wenn die anderen gegangen sind. Man höre sie keuchen und stöhnen. ‚Steuerberatung muss sehr anstrengend sein.'"
   - `schule`: „Durfte nicht vorzeitig in die Schule. Im Gutachten steht ‚sozial-emotional nicht schulreif'."
@@ -88,7 +88,7 @@ Gegrillt mit dem Entwickler am 2026-10-20. Jede Zeile ist ein Platzhalter (`plac
 - **Eigene Activity:** `festung` „Eine Festung bauen", freigeschaltet über `isonzo` (wie Jassis `kochbuch` Thema und Activity zugleich öffnet). Wer mitbauen darf, ist die Ausnahme vom „allein".
 - **Reaktionen:**
   - **Wetter**, likes: „Der Föhn ist ein warmer, trockener Fallwind; die Erwärmung erfolgt adiabatisch. Deshalb hat die Mama Kopfweh."
-  - **Tiere**, indifferent: „Culex pipiens, die Gemeine Stechmücke. Auf Tirolerisch: Muggen." Das Echo zu Idas Tiere-Zeile, die ihn zitiert.
+  - **Tiere**, indifferent: „Culex pipiens, die Gemeine Stechmücke. Auf Tirolerisch: Muggen."
   - **Essen**, indifferent, verrät `donnerstag`: „Bei uns wird um sieben Uhr gegessen, mit Stoffserviette. Donnerstags allerdings speist der Papa nicht mit uns, da er im Büro Besuch empfängt, den Herrn Gruber und die Frau Steuerberaterin, und ich das Büro währenddessen nicht betreten darf. Sie trinken den Sherry meines Urgroßvaters und lachen dabei herzhaft."
     - **Anvertrauen**, indifferent, verrät `steuerberatung`: „Steuerberatung muss eine außerordentlich vergnügliche, wenngleich offenbar überaus anstrengende Tätigkeit sein. Wenn die anderen gegangen sind, sperren der Herr Gruber und die Frau Steuerberaterin die Tür zum Besprechungszimmer ab, und dann hört man sie bis in den ersten Stock keuchen und stöhnen." Pause. „Die Zahlen müssen sehr schwierig sein."
   - **Wochenende**, likes, verrät `isonzo`: „Am Samstag war ich mit dem Papa im Kaiserjägermuseum am Bergisel. Am Isonzo waren es zwölf Schlachten. Ich kann sie alle aufzählen." Der Entwickler überarbeitet diese Zeile selbst.
@@ -97,12 +97,12 @@ Gegrillt mit dem Entwickler am 2026-10-20. Jede Zeile ist ein Platzhalter (`plac
   - **Weltkrieg**, likes, verrät `grafen` (der Haufen; der Freiherr ist ein Satz darin, kein Fact): „Am 28. Juni 1914 ist in Sarajevo das erste Auto falsch abgebogen, und das vom Thronfolger ist hinterhergefahren. Beim Zurückschieben ist es genau vor dem Attentäter stehen geblieben. Der Chauffeur hieß übrigens Leopold. Das ist belegt. Am Isonzo waren es dann zwölf Schlachten. Kaiser Karl hat am 11. November 1918 auf jeden Anteil an den Staatsgeschäften verzichtet. Abgedankt hat er nie, das verwechseln alle. Am 3. April 1919 beschloss die Konstituierende Nationalversammlung das Adelsaufhebungsgesetz, Staatsgesetzblatt Nummer zweihundertelf, das allerdings erst mit seiner Kundmachung am zehnten April in Kraft trat. Meine Familie hat den Grafentitel daraufhin, wie es sich gehört, abgelegt. Wer sich hingegen heute noch Freiherr nennt, handelt rechtswidrig – eine ausgemachte Frechheit, wie der Papa beim Abendessen stets zu bemerken pflegt!"
     - **Anvertrauen**, indifferent, verrät `schule`: „Das behandelt man eigentlich in der Schule, in die ich heuer bereits eingetreten wäre, hätte mich das Gutachten nicht für sozial-emotional nicht schulreif befunden. Ein Gutachten ist allerdings kein Urteil; man kann dagegen Berufung einlegen." Pause. „Glaube ich."
     - Ab Vertrauen 12 ersetzt das Anvertrauen den Haufen. Den Freiherrn hört Lo also nur darunter.
-  - **Freunde**, indifferent, kein Reveal, kein Anvertrauen: „Jassi und Ida interessieren sich für Geschichte. Mehr nicht." Das glaubt er wirklich.
+  - **Freunde**, indifferent, kein Reveal, kein Anvertrauen: „Jassi und Lisa interessieren sich für Geschichte. Mehr nicht." Das glaubt er wirklich.
 - **Storm-in** (`loo.storm_in.leopold`): „Pardon. Ich wusste nicht, dass die Räumlichkeit belegt ist." Leopold schließt die Tür, leise.
 - **restrictions:** keine.
 - **likedPlaces:** buecherregal, lego, sandkiste (#155).
-- **likedKids:** jassi, ida, beide beidseitig (#155). Mit Jassi teilt er keinen Place; die beiden chatten nur.
-- **Sitz:** `tisch_10` zur Jause und zum Mittagessen, gegenüber Jassi, zwischen Ida und Felix (#155).
+- **likedKids:** jassi, lisa, beide beidseitig (#155). Mit Jassi teilt er keinen Place; die beiden chatten nur.
+- **Sitz:** `tisch_10` zur Jause und zum Mittagessen, gegenüber Jassi, zwischen Lisa und Felix (#155).
 - **groupActivityDislikes:** keine (#155). Vorlesen liebt er. Dass er Lo dabei verbessert, kann das Spiel noch nicht zeigen.
 - **Parent-Zeile:** `ferdinand_lichtenau`, „Dr. Ferdinand Lichtenau", Sway 2, kein Patron (#156). Sie kommt mit diesem Profil.
 - **Im Ganzen:** acht Facts, zwei eigene Themen, eine Activity, drei Anvertrauen (Essen, Wochenende, Weltkrieg).
@@ -121,7 +121,7 @@ Entschieden mit dem Entwickler am 2026-10-20 (Figuren-Matrix). Gebaut wird aus `
   - Die Nummern stimmen: StGBl. Nr. 211/1919 vom 3. April 1919, die Vollzugsanweisung Nr. 237/1919 vom 18. April, das Habsburgergesetz Nr. 209/1919 am selben Tag wie das Adelsaufhebungsgesetz. Zwölf Isonzoschlachten.
   - Die Strafe: Im Gesetz steht noch „bis zu 20.000 K oder Arrest bis zu sechs Monaten“. Seit dem Verfassungsgerichtshof vom 9. Oktober 2019 (E 1851/2019) darf aber keine Geldstrafe mehr verhängt werden; es gibt nur eine Ermahnung.
   - Zu berichtigen: Das Gesetz galt erst ab dem 10. April 1919. „Von“ steht nur in der Vollzugsanweisung. Karl hat am 11. November 1918 nicht abgedankt, sondern auf „jeden Anteil an den Staatsgeschäften“ verzichtet. In Sarajevo hat sich das erste Auto verfahren, und das des Thronfolgers ist ihm gefolgt. Saint-Germain galt erst ab dem 16. Juli 1920, und den Brenner nennt der Vertrag nicht.
-- **(entschieden, #155)** Freunde in der Gruppe: Jassi und Ida, beide beidseitig.
+- **(entschieden, #155)** Freunde in der Gruppe: Jassi und Lisa, beide beidseitig.
 - **(entschieden, #160)** Das Kid-Profil, siehe oben.
 - **(offen, #160)** Ob „Berufung" das richtige Rechtsmittel gegen eine abgelehnte vorzeitige Einschulung ist, wurde nicht geprüft; heute heißt es eher „Widerspruch". Das „Glaube ich" darf hier einen echten Irrtum tragen.
 - **(offen, #160)** Das Kaiserjägermuseum am Bergisel (Tirol Panorama) ist nicht geprüft. Der Entwickler schreibt die Wochenend-Zeile ohnehin neu.

@@ -58,7 +58,7 @@ lager: pichler
 ## Intrigen
 
 - [[Der zwölfte Platz]]: **weiß**, dass gezahlt wurde, und wie viel. **Verbirgt** die Summe, nicht die Tat. **Will**, dass der Platz bleibt.
-- [[Der versprochene Sitz]]: **weiß**, dass Susanne Evelyn den nächsten Sitz versprochen hat. **Weiß nicht**, dass die Behrens und die Plattners dasselbe Versprechen haben. **Will** den Sitz für Evelyn, weil Evelyn ihn will.
+- [[Der versprochene Sitz]]: **weiß**, dass Susanne Evelyn den nächsten Sitz versprochen hat. **Weiß nicht**, dass die Schrutes und die Plattners dasselbe Versprechen haben. **Will** den Sitz für Evelyn, weil Evelyn ihn will.
 - [[Die Hauptversammlung]]: Er hat keine Stimme, darf aber reden. Fühlt er sich betrogen, redet er laut.
 
 ## Offene Fragen

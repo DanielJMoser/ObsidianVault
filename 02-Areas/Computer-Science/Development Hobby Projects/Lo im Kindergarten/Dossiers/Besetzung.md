@@ -21,7 +21,7 @@ Kanon aus dem Spiel (`content.de.json`) gilt. Wo die Lore Daten ändern will, st
   - **Im Spiel (#156):** Jede Familie draußen bekommt eine Parent-Zeile mit Sway 0,5. Der Council hört sie, Gutes wie Schlechtes bei ihren Kindern, gewichtet es aber schwächer als bei den eigenen Mitgliedern. Welcher Elternteil die Zeile bekommt und wie der Name lautet, entscheidet das Profil-Ticket des Kindes (#161–#165). Standard ist „Frau/Herr X".
     - **Pixner (#162):** `frau_pixner`, „Frau Pixner". Monika holt Matteo ab.
     - **Plattner (#163):** `herr_plattner`, „Herr Plattner". Manni holt Hannah ab.
-    - **Behrens (#161):** `frau_behrens`, „Frau Dr. Behrens". Ida holen Au-pairs ab; Friederike meldet sich und wartet am meisten auf den Sitz. „Frau Dr." trennt sie von den Council-Zeilen mit Vornamen.
+    - **Schrute (#161):** `angela_schrute`. Lisa holen Au-pairs ab; Angela meldet sich und wartet am meisten auf den Sitz. Bis Dezember 2026 hieß die Familie Behrens.
     - **Kirchmair (#164):** `herr_kirchmair`, „Herr Kirchmair", ohne Titel. Sepp holt Valentina ab.
     - **Haidacher (#165):** `frau_haidacher`, „Frau Haidacher", ohne Titel. Evelyn holt Max ab, immer zu früh. Die Zeile gibt es ab Tag 1; bis zu Max' Aufnahme an Tag 11 sieht sie nichts (#157).
 - **Kreislauf:** Jeden Sommer gehen die Vorschulkinder, ihre Sitze werden frei. Um diese Sitze wird gekämpft.
@@ -33,7 +33,6 @@ Kanon aus dem Spiel (`content.de.json`) gilt. Wo die Lore Daten ändern will, st
 | --------------------------------- | ----------- | ------------------------------------------- |
 | Tirol                             | Muggen      | Bua, isch, zach, koa Stress                 |
 | „Ostblock" (Wien, Oberösterreich) | Gelsen      | Paradeiser, Sackerl, leiwand                |
-| Deutschland                       | Mücken      | Tüte, lecker, Brötchen                      |
 | Südtirol                          | Muggen      | Marend', italienische Einsprengsel, Putaner |
 
 ## Der Council (7)
@@ -72,7 +71,7 @@ Susanne hat Thomas Eder den Sitz gegeben, um Timotheus einen Mann abzuwerben. Ti
 | [[Nici]]       | 5, Vorschuljahr      | v. Gruber  | Tirol; Mama aus Meran           | Gibt ihren Steinen die Namen der Ahnen, deren Bilder aus der Villa verschwinden. Vergräbt ihre Schätze unter der Rutsche, damit sie keiner abholt.                                                   |
 | [[Felix]]       | 5                    | Holzknecht | Tirol                           | Sagt „Onkel Timo" zu Nicis Papa. Der kommt, wenn der eigene Papa am Berg ist.                                                                                                                        |
 | [[Leopold]] | 5, im November sechs | Lichtenau  | Tirol, früher Adel              | Redet wie ein Notariatsakt: Weltkrieg, Habsburg, Adelsaufhebungsgesetz 1919. Wollte schon in die Schule und durfte nicht. Weiß, dass „Freiherr" verboten ist, weil es der Papa beim Abendessen sagt. |
-| [[Ida]]        | 5                    | Behrens    | Hamburg                         | Sagt Mücken, Tüte, lecker. Wird jeden Tag als Letzte abgeholt, jede Woche von einem anderen Au-pair. ⚠ schwer                                                                                        |
+| [[Lisa]]       | 5                    | Schrute    | Scranton, Pennsylvania          | Erzählt gern und lang. Wird jeden Tag als Letzte abgeholt, jede Woche von einem anderen Au-pair. ⚠ schwer                                                                                            |
 | [[Matteo]]     | 4                    | Pixner     | Südtirol; Papa aus dem Trentino | Wohnt im Souterrain der Gruber-Villa. Weiß, wann der Exekutor kommt, und nennt ihn „den Mann mit den Pickerln".                                                                                      |
 | [[Hannah]]     | 5                    | Plattner   | Tirol                           | Erzählt Lo Wort für Wort, was der Papa beim Abendessen über den „Herrn Baron" gesagt hat. Wort für Wort.                                                                                             |
 | [[Valentina]]  | 5                    | Kirchmair  | Tirol, durch und durch          | Klettert höher als erlaubt. „Gstudierte kennen sich bei nix aus."                                                                                                                                    |
@@ -97,7 +96,7 @@ Die übrigen Partner (Herr Aigner, Frau Lichtenau) bleiben ohne eigene Notiz, bi
 
 | Familie   | Wer                                                                                   | Warum draußen                                          | Lager   | Aufhänger                                                                                                                             |
 | --------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------ | ------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Behrens   | Prof. Dr. Jan-Hendrik (Uni, Politikwissenschaft), Dr. Friederike (Oberärztin, Klinik) | Piefke. Keiner versteht sie.                           | Pichler | Würden alles zahlen, um dazuzugehören. Susanne hat ihnen den nächsten Sitz versprochen.                                               |
+| Schrute   | Dwight (Rübenbauer, verkauft Papier), Dr. Angela (Oberärztin, Klinik)                 | Die Amerikaner. Keiner versteht sie.                   | Pichler | Würden alles zahlen, um dazuzugehören. Susanne hat ihnen den nächsten Sitz versprochen.                                               |
 | Pixner    | Monika (Hausbetreuerin der Gruber-Villa, aus dem Passeier), Stefano (Koch, Trentino)  | Kein Geld, falsche Klasse.                             | Gruber  | Treu zur Freifrau, nicht zum Freiherrn. Weiß alles, was im Haus passiert.                                                             |
 | Plattner  | Ing. Manni (Bank, Ex-Kassier), Sandra                                                 | Alter Skandal: vor zwei Jahren als Kassier beschissen. | Pichler | Das Loch in der Kassa war nicht seins. Susanne hat ihm die Rehabilitierung versprochen, und den nächsten Sitz.                        |
 | Kirchmair | Josef „Sepp" (Installateurmeister, eigene Firma)                                      | Hat abgelehnt: „I hock mi nit zu dene Gstudierten."    | Gruber  | Der echte Arbeiter, der Susannes Pose durchschaut. Timotheus schuldet ihm 14.000 €. Ein Gläubiger will, dass sein Schuldner überlebt. |
@@ -123,14 +122,14 @@ Jede wird ein Dossier in `Intrigen/`.
 4. **[[Die Villa]]:** Timotheus ist pleite. Die Ahnenbilder sind verkauft, der Exekutor war im Haus, die Villa hängt an der Hypothek. Er will Katharinas Wohnung (Eigenbedarf) oder mehr Miete. Sein Büro zahlt Thomas Eder seit zwei Monaten zu spät, und Sepp Kirchmair wartet auf sein Geld. Drei Kinder wohnen im selben Haus: Nici, Leni, Matteo.
 5. **[[Das Loch in der Kassa]]:** 2024 nahm Timotheus 8.000 € aus der Vereinskassa. Plattner hatte als Kassier unterschrieben und flog raus. Timotheus zahlte still zurück, und Lichtenaus Protokoll sagt „Buchungsfehler". Lichtenau weiß es.
 6. **[[Samstage]]:** Thomas Eder und Katharina Brunner. Noch keine Affäre, bald eine. Birgit ist am Hof, Jonas und Leni sind die Tarnung. Zwei Swing-Stimmen kommen sich näher.
-7. **[[Der versprochene Sitz]]:** Susanne hat den nächsten freien Sitz dreimal versprochen: den Behrens, den Plattners, den Haidachers. Frei wird er nächsten Sommer.
+7. **[[Der versprochene Sitz]]:** Susanne hat den nächsten freien Sitz dreimal versprochen: den Schrutes, den Plattners, den Haidachers. Frei wird er nächsten Sommer.
 8. **[[Freiherr von]]:** Das Adelsaufhebungsgesetz von 1919. Die Lichtenaus waren Grafen und haben es gelassen. Sie verachten den Freiherrn, der es nicht lässt, stehen aber zu ihm, weil man die eigenen Leute nicht fallen lässt. Leopold erzählt es Lo irgendwo zwischen Sarajevo und dem Isonzo. Lo kann es Susanne stecken, oder Frau Hofer. Timotheus bricht das Gesetz mit Absicht und aus Stolz: Er hält es für falsch und den Titel für verdient (#160).
 9. **[[Die Erdbeertorte]]:** Nici verträgt keine Erdbeeren. Timotheus richtet das Herbstfest aus. Susannes „Gefallen": Lo serviert eine Erdbeertorte. Nici landet im Krankenhaus, Timotheus steht blamiert da. Das Muster der Nusstorte, diesmal mit Absicht.
 10. **[[Das WG-Jahr]]:** 2003 in Wilten wohnten Susanne und Notburga zusammen. Die Wohnung gehörte Papa Pichler, Susanne wohnte mietfrei, und Notburga zahlte jeden Monat. Susanne erzählt es als ihr Arbeiterinnen-Jahr. Notburga weiß es. Beide wissen, dass die andere es weiß.
 11. **[[Hochbegabt]]:** Susanne will für Jassi eine Förderung, „vielleicht hochbegabt". Der Einzige, der es wirklich ist, ist Leopold, und er kommt aus dem anderen Lager.
 12. **[[Die Hauptversammlung]]:** Abgewählt wird nur hier. Susanne hält sie für eine Formalität. Der Stand steht unter *Der Council*.
 13. **[[Die Runde]]:** Donnerstags nach Dienstschluss im Notariat Lichtenau. Timotheus, Ferdinand, Verena, seit Kurzem Thomas. Protokoll wird keines geführt. Hier wird der Sturz der Vorständin vorbereitet.
-14. **Wenn die drei es erfahren:** Die Behrens, die Plattners und die Haidachers haben keine Stimme. Aber sobald sie merken, dass Susanne ihnen allen denselben Sitz versprochen hat, haben sie Geld, Zungen und Kinder im Kindergarten.
+14. **Wenn die drei es erfahren:** Die Schrutes, die Plattners und die Haidachers haben keine Stimme. Aber sobald sie merken, dass Susanne ihnen allen denselben Sitz versprochen hat, haben sie Geld, Zungen und Kinder im Kindergarten.
 
 ## Offene Fragen
 
@@ -148,8 +147,8 @@ Jede wird ein Dossier in `Intrigen/`.
     - **Erledigt (#156 geprüft):** Im Spiel steht seit #117 Sway 3, die Summe ist 9.
 - **Hauptversammlung:** entschieden. Sie ist an Tag 30 und beendet das Spiel. Lo ist dabei, und das Ende hat Versionen, je nach ihren Entscheidungen. Siehe [[Die Hauptversammlung]].
 >>>>>>> origin/main
-- **Gewalt:** noch nirgends gesetzt, nur wenn die Geschichte es verlangt. Idas Vernachlässigung ist der einzige schwere Faden bisher.
-- **Namen:** Lichtenau, Holzknecht, Haidacher, Plattner, Kirchmair, Pixner und Behrens sind erfunden. Maria Kofler grüßt die Maria aus dem Vorgänger-Projekt.
+- **Gewalt:** noch nirgends gesetzt, nur wenn die Geschichte es verlangt. Lisas Vernachlässigung ist der einzige schwere Faden bisher.
+- **Namen:** Lichtenau, Holzknecht, Haidacher, Plattner, Kirchmair und Pixner sind erfunden. Schrute kommt aus „The Office". Maria Kofler grüßt die Maria aus dem Vorgänger-Projekt.
 - **Vornamen für Frau Aigner, Frau Brunner und Herrn Eder:** Die gelten nur in der Lore. Im Spiel bleiben sie „Frau Aigner", „Frau Brunner" und „Herr Eder".
 - **Lo und Daniel:** Ihre private Lore wird nur vorgeschlagen, nichts ist fix ohne dich.
 
