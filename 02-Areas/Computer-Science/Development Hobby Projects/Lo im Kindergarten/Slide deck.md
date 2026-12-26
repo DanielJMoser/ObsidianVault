@@ -31,14 +31,8 @@ Volle zach. Egal.
 
 ---
 
-# Lo-im-Kindergarten-Simulator 2026!
----
-# Lo-im-Kindergarten-Simulator 2026!
-Yalla, habibi.
-
----
-
-![[apored-172788.jpg]]
+# Erst no Backstory
+weil i muss des irgendwem erzählen
 
 ---
 # Wie alles begann...
@@ -64,4 +58,28 @@ I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt:
 
 ---
 ---
-Dann hab i die Idee verworfen und a Lorebook über griechische Mythologie 
+- Dann hab i die Idee verworfen 
+- von griechischer Mythologie inspiriertes Lorebook geschrieben
+- Des dann a verworfen, weil: I wollt ein ganzes Game machen.
+- Neue Idee:
+
+---
+# Lo-im-Kindergarten-Simulator
+- Turn-Based, 3D
+- Lo kümmert sich um die Kinder im Kindergarten
+- Karl als Agitator, Lo muss die Rebellion klein halten.
+
+---
+# Lo-im-Kindergarten-Simulator 2026
+
+---
+# Lo-im-Kindergarten-Simulator 2026
+Yalla, habibi.
+
+---
+
+![[apored-172788.jpg]]
+
+---
+---
+# Lo-im-Kindergarten-Simulator 2026
