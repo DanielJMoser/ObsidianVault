@@ -46,12 +46,16 @@ I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt:
 
 ---
 # Lo und der böse Drogendealer
-- Escape Room in Minecraft
-- Irgendwie fad
-- Wurde nie entwickelt
+- Eine Art Horror-Escape-Room-Adventure in Minecraft
+- Minecraft-Mod
+- Viel dazu überlegt -- war mir dann aber zu dings
 
 ---
 
 # Story:
 - Lo kauft Gras und raucht auf ihrem Balkon. Plötzlich schwindet alles.
-- Sie wacht im Keller 
+- Sie wacht im Keller von POTrick auf, ihrem Dealer, der dort illegal Cannabis anbaut.
+- Sie muss ihren Weg aus seinem Keller finden und dabei viele Aufgaben erfüllen.
+- Jassi und Nici stehen ihr unterstützend zur Seite.
+
+---
