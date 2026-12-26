@@ -57,7 +57,6 @@ I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt:
 ![[Podrick.jpg]]
 
 ---
----
 - Dann hab i die Idee verworfen 
 - von griechischer Mythologie inspiriertes Lorebook geschrieben
 - Des dann a verworfen, weil: I wollt ein ganzes Game machen.
@@ -88,5 +87,7 @@ Yalla, habibi.
 
 ## Breaking News: 
 Im fiktiven Alternativkindergarten in Saggen wurde soeben eine neue Kindergärtnerin eingestellt!
+
+Lorelie Hammerle 
 
 ---
