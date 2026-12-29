@@ -93,7 +93,7 @@ Gegrillt mit dem Entwickler am 2026-10-20. Das Profil ist `placeholder: true`, u
 | ↳ Anvertrauen | indifferent | „Die Mama sagt, der Papa soll's endlich gut sein lassen. Dann isch der Papa ganz still beim Abendessen." Hannah zählt ihre Finger, zweimal. „I will, dass er wieder lacht." | `gut_sein_lassen` |
 
   - **Die Kette:** `tiere` → `papa_bank` → Topic `bank` → `sitz`; ab `confideThreshold`, wenn Lo `sitz` kennt, das Anvertrauen.
-  - **Der Sitz ist kein Anvertrauen:** Er liegt zwei Talks tief, aber ohne Vertrauens-Schranke. Ida gilt als schwer, Max fängt an Tag 11 mit frischem Vertrauen an, also ist Hannah der leichte Weg in [[Der versprochene Sitz]].
+  - **Der Sitz ist kein Anvertrauen:** Er liegt zwei Talks tief, aber ohne Vertrauens-Schranke. Lisa gilt als schwer, Max fängt an Tag 11 mit frischem Vertrauen an, also ist Hannah der leichte Weg in [[Der versprochene Sitz]].
   - **Das Anvertrauen** zeigt nur, was Hannah sieht: einen stillen Papa. Das leise Streiten aus *Motive* steht in keiner Zeile, sonst wäre es eine erklärte Angst.
   - **Nici:** Die Zeile beim Lieblingsessen sagt, dass Hannah es Nici gesagt hat und die beiden seitdem nicht mehr miteinander spielen. Das ist das Nicht-Befreundet aus #155. Es gibt keinen Fact dazu, und Nicis Daten bleiben Kanon.
   - **Keine Gartenhütte:** Dass Manni 8.000 € für eine Gartenhütte gezahlt hat, steht in *seinem* Verborgen. Die Verbindung zur Absperrung im Garten zieht der Spieler selbst, über deren Bemerkung (fr-067).

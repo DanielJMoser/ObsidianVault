@@ -1,118 +1,74 @@
 {
   "main": {
-    "id": "154d581d25074e82",
+    "id": "aa4f7e11a3bcabe8",
     "type": "split",
     "children": [
       {
-        "id": "f07776e7726c5b90",
+        "id": "c4fd8f73c79b92f5",
         "type": "tabs",
+        "dimension": 55.8252427184466,
         "children": [
           {
-            "id": "971c888e49b69481",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
-          },
-          {
-            "id": "3e897fc2dd1019d5",
+            "id": "aaf2323754a7611e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IT/Lo im Kindergarten/Dossiers/Kids/Mira.md",
+                "file": "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Slide deck.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mira"
-            }
-          },
-          {
-            "id": "c91a3fb45f435834",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "conflict-files-obsidian-git.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "conflict-files-obsidian-git"
-            }
-          },
-          {
-            "id": "b846b325910f69d1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Active/Learning-Current/Requirements_temp.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Requirements_temp"
-            }
-          },
-          {
-            "id": "7c5abb94e423a34b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Active/Learning-Current/Kindergartensimulator SceneCreator Walkthrough.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Kindergartensimulator SceneCreator Walkthrough"
-            }
-          },
-          {
-            "id": "d69ee1305491afe1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "IT/Lo im Kindergarten/Dossiers/Kids/Ida.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ida"
+              "title": "Slide deck"
             }
           }
-        ],
-        "currentTab": 2
+        ]
+      },
+      {
+        "id": "ae2c3fd8b015d2e9",
+        "type": "tabs",
+        "dimension": 44.1747572815534,
+        "children": [
+          {
+            "id": "76517a787872abe4",
+            "type": "leaf",
+            "state": {
+              "type": "reveal-preview-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Slide Preview"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "e1276f3bee48e7e8",
+    "id": "bc0694f50308b767",
     "type": "split",
     "children": [
       {
-        "id": "d4f327f91528d8dc",
+        "id": "dc24829c199293af",
         "type": "tabs",
         "children": [
           {
-            "id": "40eb757279a41966",
+            "id": "e589802cb46484ca",
             "type": "leaf",
             "state": {
-              "type": "bookmarks",
-              "state": {},
-              "icon": "lucide-bookmark",
-              "title": "Bookmarks"
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
             }
           },
           {
-            "id": "e9c52b4733e141fa",
+            "id": "a4d22a912645044c",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -129,44 +85,41 @@
             }
           },
           {
-            "id": "b9c51289a0953792",
+            "id": "4a4851c9da57d601",
             "type": "leaf",
             "state": {
-              "type": "file-explorer",
+              "type": "bookmarks",
               "state": {
-                "sortOrder": "alphabetical",
-                "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
-              "icon": "lucide-folder-closed",
-              "title": "Files"
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 284.5
+    "width": 300
   },
   "right": {
-    "id": "605a2265e141ac78",
+    "id": "6797ab178ec4778b",
     "type": "split",
     "children": [
       {
-        "id": "2adb068120b4ec50",
+        "id": "50f5cab4c13380c8",
         "type": "tabs",
         "children": [
           {
-            "id": "1f712febfec30f14",
+            "id": "60f39d9c39157cbf",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Diverses/Luna/Legacy/Kapitel 2/0-Szene_1.md",
-                "collapseAll": true,
-                "extraContext": true,
+                "file": "Master MCIT.md",
+                "collapseAll": false,
+                "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
@@ -174,25 +127,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 0-Szene_1"
+              "title": "Backlinks"
             }
           },
           {
-            "id": "1ef203709130dc54",
+            "id": "54f871bdcfc96b76",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "IT/Machine Learning/Clustering/Cluster.md",
+                "file": "Master MCIT.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Cluster"
+              "title": "Outgoing links"
             }
           },
           {
-            "id": "e2efdd5bb5e1cae5",
+            "id": "88cb43cba903a0a6",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -207,32 +160,7 @@
             }
           },
           {
-            "id": "3fc5feda6c737041",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "ITCS/Keynotes -- Stichworte.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "Outline"
-            }
-          },
-          {
-            "id": "7e01e55ccdb800fe",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
-          },
-          {
-            "id": "5914bc8493ed2358",
+            "id": "9fdb554e6a7aef5a",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -244,79 +172,93 @@
               "icon": "lucide-archive",
               "title": "All properties"
             }
+          },
+          {
+            "id": "6fe16f462825287e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Master MCIT.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 254.5
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
-      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
       "obsidian-excalidraw-plugin:Create new drawing": false,
+      "command-palette:Open command palette": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-advanced-slides:Show Slide Preview": false,
       "templater-obsidian:Templater": false
     }
   },
-  "active": "c91a3fb45f435834",
+  "active": "aaf2323754a7611e",
   "lastOpenFiles": [
-    "IT/Lo im Kindergarten/Dossiers/Kids/Mira.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Parents/Dwight Schrute.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Parents/Angela Schrute.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Lisa.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Resources/Podrick.jpg",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Resources/apored-172788.jpg",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Resources",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Präsentation/Slide Deck.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Slide deck.md",
     "conflict-files-obsidian-git.md",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Ida.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Thomas Eder.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Sepp Kirchmair.md",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Valentina.md",
-    "01-Active/Learning-Current/Kindergartensimulator Scene Editing Workflow.md",
-    "01-Active/Learning-Current/Kindergartensimulator SceneCreator Walkthrough.md",
-    "01-Active/Learning-Current/Requirements_temp.md",
-    "01-Active/Learning-Current/Operational Excellence/BOATSBOATSBOATS.md",
-    "Assets/Images/Screenshot 2026-10-08 at 09-37-53 PowerPoint-Präsentation - Innovation Design Change_26_2.pdf.png",
-    "Assets/Images/force-field-analysis.png",
-    "CLAUDE.md.tmp.146242.d228d3ec699f",
-    "02-Areas/Computer-Science/Machine Learning/Autoencoder.md.tmp.146242.1bdd21e9b43a",
-    "02-Areas/Computer-Science/Machine Learning/Overfitting und Underfitting.md.tmp.146242.5a2b700f2ee4",
-    "02-Areas/Computer-Science/Machine Learning/Regression/Logistische Regression.md.tmp.146242.2c49dec949a2",
-    "02-Areas/Computer-Science/Machine Learning/Regression/Logistische Regression.md.tmp.146242.8ef82d3c05d3",
-    "02-Areas/Computer-Science/Der Computer/Logik-Gatter.md.tmp.146242.0136d399e933",
-    "01-Active/Learning-Current/Operational Excellence/AHHH Waste identification.md.tmp.146242.69248394dded",
-    "01-Active/Learning-Current/Operational Excellence/AHHH Waste identification.md.tmp.146242.ffdd6db3598a",
-    "01-Active/Learning-Current/Operational Excellence/AHHH Waste identification.md.tmp.146242.99dcf6ba3c59",
-    "01-Active/Learning-Current/Operational Excellence/AHHH Waste identification.md.tmp.146242.64e8c496d3e0",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Jassi.md",
-    "Assets/Images/Screenshot 2026-11-06 at 13-27-09 PowerPoint-Präsentation - Change02.pdf.png",
+    "01-Active/Presentation-Matrix-Client/Presentation-Canvas.canvas",
+    "02-Areas/Development Hobby Projects/Lo im Kindergarten/Präsentation/Slide Deck.md",
     "Untitled.canvas",
     "Excalidraw/Drawing 2026-11-26 08.42.52.excalidraw.md",
     "Excalidraw/Drawing 2026-11-26 08.42.00.excalidraw.md",
+    "Excalidraw",
     "Assets/Images/Screenshot 2026-11-06 at 13-43-28 PowerPoint-Präsentation - Change02.pdf.png",
     "Assets/Images/Screenshot 2026-11-06 at 13-27-24 PowerPoint-Präsentation - Change02.pdf.png",
+    "Assets/Images/Screenshot 2026-11-06 at 13-27-09 PowerPoint-Präsentation - Change02.pdf.png",
     "Assets/Images/Screenshot 2026-11-06 at 13-18-09 PowerPoint-Präsentation - Change02.pdf.png",
     "Assets/Images/MCIT - Screenshots Folien/Operational_Excellence2.png",
     "Assets/Images/MCIT - Screenshots Folien/Operational_Excellence1.png",
+    "Assets/Images/MCIT - Screenshots Folien",
     "Assets/Images/Large-Langstrumpf-Model.png",
+    "Assets/Documents/searle.minds.brains.programs.bbs.1980.pdf",
     "02-Areas/Computer-Science/Machine Learning/Autoencoder.md",
-    "02-Areas/Computer-Science/Development Hobby Projects/Writing/Untitled.md",
-    "02-Areas/Computer-Science/Development Hobby Projects/Productivity/_Systems.md",
-    "02-Areas/Computer-Science/Daten/Datenbanken/Big Data/Data Products.md",
-    "01-Active/Learning-Current/Operational Excellence/AHHH Waste identification.md",
-    "01-Active/Learning-Current/Design, Innovation and Change/force-field-analysis.png",
-    "01-Active/Learning-Current/Design, Innovation and Change/Wicked Problems.md",
-    "01-Active/Learning-Current/Design, Innovation and Change/Job-to-Be-Done Theory.md",
-    "01-Active/Learning-Current/Design, Innovation and Change/ITCS/Keynotes -- Stichworte.md",
-    "01-Active/Learning-Current/Design, Innovation and Change/ITCS/Hello.md",
-    "01-Active/Learning-Current/Design, Innovation and Change/Exercises/Resistance Case Study.md",
-    "01-Active/Learning-Current/Design, Innovation and Change/Exercises/Mapping transitions.md",
-    "01-Active/Learning-Current/Design, Innovation and Change/Exercises/Force Field Analysis.md",
-    "01-Active/Learning-Current/Design, Innovation and Change/Disruptive Innovation.md",
-    "01-Active/Presentation-Matrix-Client/Presentation-Canvas.canvas",
-    "02-Areas/Personal-Development/Writing/SUPPOAA.canvas"
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Umfeld/Notburga Hofer.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Umfeld/Maria Kofler.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Umfeld/Lo.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Umfeld/Daniel.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Valentina.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Nici.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Mira.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Max.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Matteo.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Leopold.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Leni.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Jonas.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Jassi.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Ida.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Hannah.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids/Felix.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Umfeld",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Parents",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Kids",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Intrigen",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Präsentation",
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers",
+    "01-Active/Learning-Current/Design, Innovation and Change/force-field-analysis.png"
   ]
 }
