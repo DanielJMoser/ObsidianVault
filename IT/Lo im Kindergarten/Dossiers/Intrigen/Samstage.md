@@ -13,7 +13,7 @@ stand: 2026-10-05
 
 - **August 2026, Umzugstag:** Die Haustür der Villa klemmt. Thomas, Bauleiter im Büro im Erdgeschoss, hilft Katharina mit der Tür und den Kisten.
 - **Seit Mitte September,** nach Lenis Eingewöhnung: Samstags ist Birgit am Hof im Mühlviertel, und Thomas bringt Jonas in den zweiten Stock. Es gibt Kaffee und Knödel, das Meerschweinchen, und die Kinder spielen. Kanon: „Am Samstag war ich bei der Leni."
-- **Noch keine Affäre.** Sie reden über alles: Wien, den Hof, den Lohn, der zu spät kommt, die Miete, die zu hoch ist.
+- **Noch keine Affäre.** Sie reden über alles: Wien, den Hof, den Lohn, der zu spät kommt, die Miete, die schon wieder gestiegen ist.
 - **Samstag, 3. Oktober:** Jonas wird fünf und feiert am Hof, mit Birgit und dem Opa. Thomas bleibt „wegen der Arbeit" in Innsbruck. Es ist der erste Samstag ohne Kinder. (Vorschlag)
 - **Monika Pixner** sieht ihn samstags die Stiege hinaufgehen.
 - **Birgit** hält die Donnerstags-„Überstunden" für Katharina. Falscher Tag, richtige Frau. Donnerstags ist [[Die Runde]].

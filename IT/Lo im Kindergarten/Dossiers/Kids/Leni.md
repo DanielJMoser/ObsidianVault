@@ -54,7 +54,7 @@ im_spiel: true
 Alles ist ein Vorschlag, kindgroß. Leni versteht es selbst nur halb.
 - **Der Umzug:** „Der Knödel ist im Umzugskarton gekommen. Mit Löchern drin, damit er Luft kriegt."
 - **Der Papa:** „Mein Papa wohnt im Telefon. Am Sonntag."
-- **Die Miete:** „Die Mama sagt, der Herr Gruber ist ein Wucherer." Oder: „Wir zahlen zu viel. Das ist ein Gesetz."
+- **Die Miete:** „Die Mama sagt, der Herr Gruber macht die Miete schon wieder teurer." (Im Spiel, fr-186)
 - **Nici:** „Mit der Nici darf ich nicht. Wegen der Miete."
 - **Die Samstage:** „Am Samstag kommt der Jonas mit seinem Papa. Die Großen trinken Kaffee und reden ganz leise."
 - **Das Monster:** wohnt im Stiegenhaus der Villa. Wenn das Licht von selber ausgeht, ist es da.

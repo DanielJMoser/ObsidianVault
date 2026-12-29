@@ -18,7 +18,7 @@ The obsidian-git plugin auto-commits every 5 minutes with messages like `vault b
 
 - `00-Inbox/` — unprocessed captures; items get moved out weekly into the folders below
 - `01-Active/` — current projects (e.g. `Learning-Current/`, `Presentation-Matrix-Client/`)
-- `02-Areas/` — ongoing topics: `Academia/`, `Computer-Science/`, `Languages/`, `MCI/`, `Programmierung/`, `Development Hobby Projects/`
+- `02-Areas/` — ongoing topics: `Academia/`, `Computer-Science/` (includes `Development Hobby Projects/`), `Languages/`, `MCI/`, `Programmierung/`
 - `03-Resources/` — reference material and `Templates/`
 - `04-Archive/` — completed projects and old writing
 - `05-Meta/` — vault management notes (includes an older, partially outdated CLAUDE.md kept for history; this root file is authoritative)

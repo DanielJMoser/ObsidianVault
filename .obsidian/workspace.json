@@ -11,26 +11,10 @@
             "id": "971c888e49b69481",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ITCS/Keynotes -- Stichworte.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Keynotes -- Stichworte"
-            }
-          },
-          {
-            "id": "6bc57b59b25c1e59",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Screenshot 2026-10-08 at 09-37-53 PowerPoint-Präsentation - Innovation Design Change_26_2.pdf.png"
-              },
-              "icon": "lucide-image",
-              "title": "Screenshot 2026-10-08 at 09-37-53 PowerPoint-Präsentation - Innovation Design Change_26_2.pdf"
+              "title": "New tab"
             }
           },
           {
@@ -48,21 +32,21 @@
             }
           },
           {
-            "id": "b846b325910f69d1",
+            "id": "c91a3fb45f435834",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IT/Lo im Kindergarten/Dossiers/Kids/Jassi.md",
+                "file": "conflict-files-obsidian-git.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Jassi"
+              "title": "conflict-files-obsidian-git"
             }
           },
           {
-            "id": "08836be5594d8a7e",
+            "id": "b846b325910f69d1",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -76,17 +60,35 @@
             }
           },
           {
-            "id": "6fe01a912ffeb383",
+            "id": "7c5abb94e423a34b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "01-Active/Learning-Current/Kindergartensimulator SceneCreator Walkthrough.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Kindergartensimulator SceneCreator Walkthrough"
+            }
+          },
+          {
+            "id": "d69ee1305491afe1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "IT/Lo im Kindergarten/Dossiers/Kids/Ida.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ida"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -265,55 +267,56 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "08836be5594d8a7e",
+  "active": "c91a3fb45f435834",
   "lastOpenFiles": [
-    "01-Active/Learning-Current/Requirements_temp.md",
+    "IT/Lo im Kindergarten/Dossiers/Kids/Mira.md",
     "conflict-files-obsidian-git.md",
+    "IT/Lo im Kindergarten/Dossiers/Kids/Ida.md",
+    "IT/Lo im Kindergarten/Dossiers/Parents/Thomas Eder.md",
     "IT/Lo im Kindergarten/Dossiers/Parents/Sepp Kirchmair.md",
     "IT/Lo im Kindergarten/Dossiers/Kids/Valentina.md",
-    "IT/Lo im Kindergarten/Dossiers/Intrigen/Die Villa.md",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Ida.md",
+    "01-Active/Learning-Current/Kindergartensimulator Scene Editing Workflow.md",
+    "01-Active/Learning-Current/Kindergartensimulator SceneCreator Walkthrough.md",
+    "01-Active/Learning-Current/Requirements_temp.md",
+    "01-Active/Learning-Current/Operational Excellence/BOATSBOATSBOATS.md",
+    "Assets/Images/Screenshot 2026-10-08 at 09-37-53 PowerPoint-Präsentation - Innovation Design Change_26_2.pdf.png",
+    "Assets/Images/force-field-analysis.png",
+    "CLAUDE.md.tmp.146242.d228d3ec699f",
+    "02-Areas/Computer-Science/Machine Learning/Autoencoder.md.tmp.146242.1bdd21e9b43a",
+    "02-Areas/Computer-Science/Machine Learning/Overfitting und Underfitting.md.tmp.146242.5a2b700f2ee4",
+    "02-Areas/Computer-Science/Machine Learning/Regression/Logistische Regression.md.tmp.146242.2c49dec949a2",
+    "02-Areas/Computer-Science/Machine Learning/Regression/Logistische Regression.md.tmp.146242.8ef82d3c05d3",
+    "02-Areas/Computer-Science/Der Computer/Logik-Gatter.md.tmp.146242.0136d399e933",
+    "01-Active/Learning-Current/Operational Excellence/AHHH Waste identification.md.tmp.146242.69248394dded",
+    "01-Active/Learning-Current/Operational Excellence/AHHH Waste identification.md.tmp.146242.ffdd6db3598a",
+    "01-Active/Learning-Current/Operational Excellence/AHHH Waste identification.md.tmp.146242.99dcf6ba3c59",
+    "01-Active/Learning-Current/Operational Excellence/AHHH Waste identification.md.tmp.146242.64e8c496d3e0",
     "IT/Lo im Kindergarten/Dossiers/Kids/Jassi.md",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Leni.md",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Jonas.md",
-    "IT/Lo im Kindergarten/Dossiers/Kids/Mira.md",
-    "IT/Lo im Kindergarten/Dossiers/Andere Kinder.md",
-    "IT/Lo im Kindergarten/Dossiers/Besetzung.md",
-    "Screenshot 2026-10-08 at 09-37-53 PowerPoint-Präsentation - Innovation Design Change_26_2.pdf.png",
-    "Screenshot at 2026-10-30 16-17-30 (1).png",
-    "Screenshot at 2026-10-30 16-17-30.png",
-    "2026-07-27_17-49.png",
-    "ITCS/Keynotes -- Stichworte.md",
-    "ITCS/Hello.md",
-    "ITCS",
-    "IT/Lo im Kindergarten/Dossiers/Zeitleiste.md",
-    "Wicked Problems.md",
-    "Job-to-Be-Done Theory.md",
-    "IT/Lo im Kindergarten/Dossiers/Umfeld/Notburga Hofer.md",
-    "IT/Lo im Kindergarten/Dossiers/Umfeld/Maria Kofler.md",
-    "IT/Lo im Kindergarten/Dossiers/Umfeld/Lo.md",
-    "IT/Lo im Kindergarten/Dossiers/Umfeld/Daniel.md",
-    "IT/Lo im Kindergarten/Dossiers/Umfeld",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Thomas Eder.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Monika Pixner.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Manni Plattner.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Katharina Brunner.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents/Jan-Hendrik Behrens.md",
-    "IT/Lo im Kindergarten/Dossiers/Parents",
-    "IT/Lo im Kindergarten/Dossiers/Kids",
-    "IT/Lo im Kindergarten/Dossiers/Intrigen",
-    "IT/Lo im Kindergarten/Dossiers",
-    "IT/Lo im Kindergarten",
-    "IT",
-    "01-Active/Presentation-Matrix-Client/Screenshot_20260727_174836.png",
-    "01-Active/Presentation-Matrix-Client/Red-impostor.webp",
+    "Assets/Images/Screenshot 2026-11-06 at 13-27-09 PowerPoint-Präsentation - Change02.pdf.png",
+    "Untitled.canvas",
+    "Excalidraw/Drawing 2026-11-26 08.42.52.excalidraw.md",
+    "Excalidraw/Drawing 2026-11-26 08.42.00.excalidraw.md",
+    "Assets/Images/Screenshot 2026-11-06 at 13-43-28 PowerPoint-Präsentation - Change02.pdf.png",
+    "Assets/Images/Screenshot 2026-11-06 at 13-27-24 PowerPoint-Präsentation - Change02.pdf.png",
+    "Assets/Images/Screenshot 2026-11-06 at 13-18-09 PowerPoint-Präsentation - Change02.pdf.png",
+    "Assets/Images/MCIT - Screenshots Folien/Operational_Excellence2.png",
+    "Assets/Images/MCIT - Screenshots Folien/Operational_Excellence1.png",
+    "Assets/Images/Large-Langstrumpf-Model.png",
+    "02-Areas/Computer-Science/Machine Learning/Autoencoder.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Writing/Untitled.md",
+    "02-Areas/Computer-Science/Development Hobby Projects/Productivity/_Systems.md",
+    "02-Areas/Computer-Science/Daten/Datenbanken/Big Data/Data Products.md",
+    "01-Active/Learning-Current/Operational Excellence/AHHH Waste identification.md",
+    "01-Active/Learning-Current/Design, Innovation and Change/force-field-analysis.png",
+    "01-Active/Learning-Current/Design, Innovation and Change/Wicked Problems.md",
+    "01-Active/Learning-Current/Design, Innovation and Change/Job-to-Be-Done Theory.md",
+    "01-Active/Learning-Current/Design, Innovation and Change/ITCS/Keynotes -- Stichworte.md",
+    "01-Active/Learning-Current/Design, Innovation and Change/ITCS/Hello.md",
+    "01-Active/Learning-Current/Design, Innovation and Change/Exercises/Resistance Case Study.md",
+    "01-Active/Learning-Current/Design, Innovation and Change/Exercises/Mapping transitions.md",
+    "01-Active/Learning-Current/Design, Innovation and Change/Exercises/Force Field Analysis.md",
+    "01-Active/Learning-Current/Design, Innovation and Change/Disruptive Innovation.md",
     "01-Active/Presentation-Matrix-Client/Presentation-Canvas.canvas",
-    "01-Active/Presentation-Matrix-Client/Screenshot_20260727_175017.png",
-    "01-Active/Presentation-Matrix-Client",
-    "Untitled.base",
-    "02-Areas/Personal-Development/Writing/SUPPOAA.canvas",
-    "Assets/Documents/manifesto-short.png",
-    "Assets/Images/zzDrawings 1/zzDrawing_SupComp.png",
-    "Assets/Images/zzDrawings 1/zzDrawing_SupComp 1.png"
+    "02-Areas/Personal-Development/Writing/SUPPOAA.canvas"
   ]
 }

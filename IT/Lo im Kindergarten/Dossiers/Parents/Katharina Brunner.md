@@ -9,18 +9,18 @@ lager_wahr: pichler
 ---
 # Katharina Brunner
 
-> Mietrechtsjuristin aus Wien, die im Saggen selbst eine Wuchermiete zahlt, und zwar ihrem eigenen Lagerchef.
+> Alleinerziehende Wienerin im Saggen, der ihr eigener Lagerchef immer wieder die Miete erhöht.
 
 ## Eckdaten
 
 - **Alter:** 38, Jahrgang 1988.
-- **Beruf:** Mag.ᵃ iur., Juristin für Mietrecht. Seit August 2026 in einer Mieterberatung in Innsbruck.
+- **Beruf:** wird nie genannt. Sie ist keine Juristin. (fr-186)
 - **Wohnen:** zweiter Stock der Gruber-Villa im Saggen, seit August 2026, auf einen befristeten Vertrag über drei Jahre. Am Innsbrucker Markt hat sie genommen, was sie bekommen hat.
 - **Herkunft:** Wien. Für die Tiroler eine Zuagraste aus dem „Ostblock".
 - **Familie:** alleinerziehend. Lenis Papa bleibt in Wien, Tontechniker an einem Theater, Videoanruf am Sonntag. Die Trennung war leise. Der Umzug nicht.
 - **Allergien:** keine.
 - **Stimme:** schnell, trocken, wienerisch. „Paradeiser", „Sackerl", „leiwand", und die Gelsen bleiben Gelsen.
-  - „Des is a Wucher, Herr Gruber, und des wissen S' eh."
+  - „Scho wieder teurer, Herr Gruber? Na servas." (Vorschlag)
 
 ## Kanon
 
@@ -39,7 +39,7 @@ lager_wahr: pichler
 
 ## Entdeckbar
 
-- **Die Miete:** Die Villa ist ein Gründerzeitbau, also gilt der Richtwertmietzins. Sie zahlt etwa ein Drittel darüber. Das kommt über Leni heraus: „Die Mama sagt, der Herr Gruber ist ein Wucherer." Oder: „Wir zahlen zu viel. Das ist ein Gesetz."
+- **Die Miete:** Timotheus erhöht ihr die Miete, wann immer er kann. Das ist legal, und der befristete Vertrag gibt ihm die Verlängerung in die Hand. Das kommt über Leni heraus: „Die Mama sagt, der Herr Gruber macht die Miete schon wieder teurer." (fr-186)
 - **Das Verbot:** Leni darf nicht mit Nici spielen, „wegen der Miete". Lo hört es von Leni, und genauso von Nici.
 - **Die Samstage:** „Am Samstag kommt der Jonas mit seinem Papa." Das sagen Leni und Jonas, siehe [[Samstage]].
 - **Das wahre Lager:** Beim Abholen rutscht ihr gegenüber Lo ein Satz über Timotheus heraus, der in keinem Gruber-Protokoll stehen würde.
@@ -47,8 +47,8 @@ lager_wahr: pichler
 
 ## Verborgen
 
-- **Die Mietzinsüberprüfung** ist ihre Waffe, und si45e spart sie auf. Bei einem befristeten Vertrag kann sie noch prüfen lassen, wenn er ausläuft. Sie hat also Zeit. Am meisten weh tut es vor der Hauptversammlung.
-- **Warum sie noch nicht klagt:** Sie braucht die Wohnung. Krieg mit dem Vermieter, solange Leni oben wohnt und Nici unten, will sie nicht.
+- **Warum sie beim Gruber-Lager sitzt:** Sie braucht die Wohnung, und ob der Vertrag verlängert wird, entscheidet er. Krieg mit dem Vermieter, solange Leni oben wohnt und Nici unten, will sie nicht.
+- **Warum sie Pichler wählt:** Er erhöht ihr die Miete immer wieder. Ihre Stimme ist das Einzige, womit sie sich wehren kann, ohne die Wohnung zu riskieren.
 - **Der Sitz:** Timotheus hat ihr den Council-Sitz gegeben, um eine Mieterin zu binden, die er los werden will, weil er den Stock verkaufen möchte. Sie hat das durchschaut und den Sitz trotzdem genommen. Er ist auch ihr Hebel.
 - **Das Geständnis an Susanne:** „Sisterhood", unter vier Augen. Halb ehrlich, halb Kalkül. Susanne als Vorständin ist das einzige Gewicht gegen den Vermieter. Ganz glaubt sie Susannes Arbeiterkind-Pose nicht.
 - **Thomas:** Er ist der Erste in Innsbruck, der ihr geholfen hat, ohne etwas zu wollen. Sie weiß, dass er verheiratet ist. Sie weiß nicht, dass er donnerstags in der Runde sitzt.
@@ -56,7 +56,7 @@ lager_wahr: pichler
 
 ## Motive
 
-- **Will:** Leni ein Zuhause, das bleibt. Ihr Geld zurück. Timotheus fallen sehen, und zwar sauber, nach dem Gesetz.
+- **Will:** Leni ein Zuhause, das bleibt. Eine Miete, die nicht jedes Mal steigt. Timotheus nicht an der Spitze des Vereins sehen.
 - **Fürchtet:** mitten im Jahr wieder umziehen zu müssen. Dass Leni den Platz verliert, wenn sie gegen den Vermieter vorgeht. Als Zuagraste nie dazuzugehören.
 - **Würde nie:** Geld unterm Tisch nehmen. Einen Vertrag ungelesen unterschreiben. Ihr Kind als Botin benutzen, bewusst jedenfalls.
 
@@ -74,12 +74,10 @@ lager_wahr: pichler
 
 ## Intrigen
 
-- [[Die Villa]]: **Weiß** die Miete, das Mietrecht und Timotheus' Verkaufspläne. **Verbirgt**, dass sie ihn klagen könnte und dass sie es vorhat. **Will** ihr Geld und seinen Sturz, nach dem Gesetz.
+- [[Die Villa]]: **Weiß**, wie oft die Miete schon gestiegen ist, und ahnt Timotheus' Verkaufspläne. **Verbirgt**, wie sehr sie ihn verachtet. **Will** eine Wohnung, die bleibt, und ihn nicht als Vorsitzenden. Erfährt sie vom Exekutor, erzählt sie es Thomas und Susanne in derselben Woche.
 - [[Samstage]]: **Weiß**, dass da etwas wächst. **Verbirgt** es vor allen, auch vor sich selbst. **Will** die Samstage behalten, ohne darüber nachzudenken.
 - [[Die Hauptversammlung]]: Die gezeigte Gruber-Stimme ist in Wahrheit eine Pichler-Stimme. **Verbirgt** sie vor Timotheus. **Will** sie dort einsetzen, wo es ihm am meisten schadet.
 
 ## Offene Fragen
 
-- Die Fristen der Mietzinsüberprüfung bei befristeten Verträgen nach MRG prüfen, bevor eine Zeile sie nennt.
-- Welche Mieterberatung? Bleibt bewusst namenlos, damit sich keine echte Stelle wiedererkennt.
 - Erfährt Katharina von der Runde? Thomas sitzt dort. Das wäre der Bruch der Samstage.
