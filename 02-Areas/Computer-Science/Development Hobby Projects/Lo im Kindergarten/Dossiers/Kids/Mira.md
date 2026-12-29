@@ -4,84 +4,39 @@ familie: ["[[Barbara Aigner]]"]
 im_spiel: true
 ---
 # Mira
-> Baut allein am Legoturm, redet wenig, merkt sich alles. Als Einzige weiß sie noch, wer ihr beim Frühlingsfest das Stück Torte gegeben hat. Gefragt hat sie nie wer.
+> Wäre im Mai fast an einem Stück Nusstorte gestorben. Sie weiß genau, wer es ihr gegeben hat, nur fragt sie niemand.
 
 ## Eckdaten
-- **Alter:** 4, geboren am 14. Mai 2022.
-- **Wohnen:** mit Mama und Papa in einer Altbauwohnung im Saggen.
-- **Herkunft:** Tirol.
-- **Allergien:** Nüsse (Kanon). Seit Mai hat sie einen eigenen Adrenalin-Pen im Rucksack. (Vorschlag)
-- **Garderobe:** Zeichen Turm, rote Jacke.
-- **Figur:** erfunden, kein Vorbild. Braunes Haar mit Seitenscheitel, roter Pulli, blaue Hose.
-- **Stimme:** kurz, sachlich, genau. Dinosaurier-Namen immer ganz.
-  - „Ankylosaurus. Nicht Ankylo-Dings."
+- **Alter:** 4, geboren am 14. Mai 2022
+- **Allergie:** Nüsse
+- **Garderobe:** Zeichen Turm, rote Jacke
+- **Aussehen:** braunes Haar mit Seitenscheitel, roter Pulli, blaue Hose
+- **Bringt und holt:** die Mama
+- **Spricht:** Hochdeutsch, sachlich. Dinosauriernamen sagt sie immer ganz.
 
-## Kanon
-- **summary:** „Mira baut am liebsten mit Lego, und zwar allein. … Sie redet wenig, merkt sich aber alles."
-- **refusal:** „Mira dreht sich weg und baut weiter. „Du redest eh immer nur über Sachen, die mich nicht interessieren.""
-- **Facts:**
-  - `birthday`: 14. Mai
-  - `allergy`: „Verträgt keine Nüsse, auch nicht in der Jause von den anderen."
-  - `dinosaurier`: „am liebsten den Ankylosaurus"
-  - `lego_turm`: „ein Legoturm, der bis zur Decke reichen soll"
-- **Topic** `dinos`, **Activity** `turm`.
-- **Reaktionen:**
-  - `wetter` indifferent: „Mhm."
-  - `tiere` likes, reveals `dinosaurier`: „Der Ankylosaurus hat einen Keulenschwanz!"
-  - `essen` dislikes: „Ich will nicht übers Essen reden." Sie schiebt die Jausenbox weg.
-  - `wochenende` indifferent: „War halt Wochenende."
-  - `monster` dislikes: „Hör auf! Monster gibt's nicht." Sie hält sich die Ohren zu.
-  - `dinos` likes: „So schwer wie ein Elefant. Mindestens!"
-- **Über Leni:** Lenis `essen`-Reaktion verrät `lego_turm`: „Die Mira isst ihre Jause immer beim Legoturm."
-- **Sitz:** `tisch_01` zur Jause und zum Mittagessen.
-- **likedPlaces:** lego, buecherregal, sandkiste, klettergeruest, puppenecke.
-- **likedKids:** leni, nici. Jonas mag sie, sie ihn nicht.
-- **groupActivityDislikes** `crafts`: „Da greift immer wer meine Sachen an." Wird ersetzt: Statt der Absage nennt das Spiel, wer mitgemacht hat (#118).
-- **`loo.storm_in.mira`:** „Ah." Sie macht die Tür ganz langsam wieder zu.
-- **Aufgabe `mira_vorlesestunde`** (Tage 17–19): „Der Council of Parents® ersucht um eine Vorlesestunde, und die Mira möchte vorher persönlich gefragt werden." Verpasst: „Die {0} hat auf ihre Vorlesestunde umsonst gewartet."
-- **fr-055:** Puppenspiel-Paare Leni und Mira, Nici und Mira. Geplant (#155): dazu Leni und Lisa.
+## Wer Mira ist
+Mira baut seit Wochen an einem Legoturm, der bis zur Decke reichen soll. Sie kennt jeden Dinosaurier beim Namen und weiß von allen Gummistiefeln in der Garderobe, wem sie gehören. Der Ankylosaurus ist ihr am liebsten, weil er nur Blätter gefressen hat und es damals noch keine Nüsse gegeben hat. Bei dem hätte sie alles essen dürfen.
 
-## Oberfläche
-- Isst ihre Jause allein beim Legoturm. Nimmt nichts aus fremden Jausen.
-- Will nicht übers Essen reden.
-- Wer ihr beim Turm hilft, ohne zu fragen, hat es verspielt.
-- Bestellt nie in Jassis Restaurant. Der Kaufladen gehört nicht zu ihren Plätzen.
-- Weiß, wer wann wen abholt, wer wo sitzt und wer was vergessen hat.
+Seit dem Frühlingsfest träumt sie schlecht. Ihre Mama hört das im Babyfon und legt sich dann bis in die Früh zu ihr. Über das Fest will Mira daheim nicht reden.
 
-## Entdeckbar
-- **Die Dinosaurier** (Kanon): Talk Tiere.
-- **Der Turm** (Kanon): über Leni.
-- **Das Stück:** Talk Essen, sonst ein Nein. Bei hohem Vertrauen: „Die Jassi-Mama hat mir das Stück gegeben. ‚Für dich, Mausi.' Da waren Nüsse drin." Siehe [[Die Nusstorte]]. (neuer Fact, angenommen)
-- **Die Mama war nicht da:** „Die Mama war in der Apotheke, wie ich krank war." (Vorschlag)
-- **Fremdes Essen:** Bietet Lo ihr etwas an, fragt sie zuerst: „Wer hat das gemacht?" (Vorschlag)
+## Im Spiel
+- **Was sie Lo anvertraut:** Sie sagt, dass ihr die Mama von der Jassi das Stück Torte selbst gegeben hat, mit den Worten „Für dich, Mausi“.
+- **Nüsse im Essen:** Serviert Lo ihr etwas mit Nüssen, bekommt sie wieder einen Schock, und Lo muss ihr den EpiPen® setzen.
+- **Ihre Vorlesestunde:** vom 13. bis 15. Oktober
 
-## Verborgen
-- Sie glaubt, sie war selber schuld. Sie hat das Stück ja genommen. Darum nimmt sie nichts mehr.
-- Die Maria hat ihr die Hand gehalten. Dann war die Maria weg. Mira glaubt, wegen ihr.
-- Der Ankylosaurus ist ihr Liebling, weil er einen Panzer hat. Den kann keiner angreifen.
-- Der Turm soll bis zur Decke, damit keiner mehr drüber kann.
-
-## Motive
-- **Will:** den Turm bis zur Decke. Ruhe.
-- **Fürchtet:** Essen, das sie nicht kennt. Hände an ihren Sachen.
-- **Würde nie:** etwas aus einer fremden Jause essen. Lügen.
+| | |
+|---|---|
+| Redet gern über | Tiere, Dinosaurier, Gummistiefel |
+| Redet ungern über | Essen, Monster |
+| Spielt am liebsten | am Legoturm weiterbauen |
+| Mag nicht | Basteln |
 
 ## Beziehungen
-- [[Barbara Aigner]]: Mama. Liest ihr jede Packung vor.
-- Georg Aigner: Papa, Schichtdienst. Baut am Wochenende mit am Turm, aber nur, wenn er fragt.
-- [[Leni]]: Freundin. Kuschelecke, Bücherregal, Puppenspiel.
-- [[Nici]]: Freundin. Sandkiste, Puppenspiel. Bringt ihr manchmal einen Stein mit Namen.
-- [[Jonas]]: mag sie. Sie ihn nicht.
-- [[Jassi]]: keine Feindin. Aber ins Restaurant geht Mira nicht, und Jassis Mama schaut sie nicht an.
-- [[Susanne Pichler]]: „die Jassi-Mama". Hat ihr das Stück gegeben.
-- [[Maria Kofler]]: die frühere Pädagogin, die ihr die Hand gehalten hat.
-- Elisabeth Lichtenau: „Die Leopold-Mama hat mich gestochen." Mit dem Pen. (Vorschlag)
-- [[Lo]]: die Neue. Muss erst fragen lernen.
+- **[[Leni]] und [[Nici]]:** ihre Freundinnen
+- **[[Jonas]]:** wäre gern mit ihr befreundet, sie sieht das anders.
+- **[[Jassi]]:** Sie haben über die Torte nie geredet.
+- **[[Susanne Pichler]]:** Seit Mira weiß, dass die Kekse von ihr sind, rührt sie sie nicht mehr an.
+- **[[Maria Kofler]]:** hat den Notarzt geholt.
 
 ## Intrigen
-- [[Die Nusstorte]]: **weiß**, wer ihr das Stück gegeben hat. **Verbirgt** nichts, sie wurde nur nie gefragt. **Will** nicht übers Essen reden.
-- [[Die Hauptversammlung]]: Ihr Satz entscheidet, wohin die Stimme ihrer Mama geht. Davon weiß sie nichts.
-
-## Offene Fragen
-- Datenänderung: der Satz über die „Jassi-Mama" als Fact, revealed über `essen` bei hohem Vertrauen. Angenommen, aber noch nicht in den Daten.
-- Bekommt Mira einen Fact für den eigenen Pen im Rucksack?
+- [[Die Nusstorte]]: Sie ist das Opfer und die wichtigste Zeugin.

@@ -1,66 +1,51 @@
 ---
 typ: elternteil
 familie: ["[[Susanne Pichler]]", "[[Jassi]]"]
-im_spiel: false
+im_spiel: true
 council: vorstand
 sitz: false
 lager: pichler
 ---
 # Fabian Pichler
-> Susannes Mann, geboren Hauser. Hat ihren Namen angenommen und damit mehr abgegeben als einen Namen.
+> Jassis Papa und Susannes Mann, geborener Moser. Er weiß, wer die Nusstorte gebacken hat, und hat zugeschaut, wie Maria dafür gehen musste.
 
 ## Eckdaten
-- **Alter:** 45, Jahrgang 1981.
-- **Beruf:** Kulturvermittler auf einer halben Stelle im Museum, sonst Hausmann.
-- **Wohnen:** in Susannes Maisonette im Saggen. Im Grundbuch steht ihr Name, nicht seiner.
-- **Herkunft:** Schwaz, aus einer Lehrerfamilie. Tirolerisch, aber leise.
-- **Allergien:** keine.
-- **Stimme:** wenige Worte, trockene Ironie, viel „Mhm". Seinen Satz führt Susanne gewöhnlich für ihn zu Ende.
-  - Beispiel: „Die Susanne macht das schon." (So klingt es, wenn er etwas nicht gut findet.)
+- **Alter:** 45, Jahrgang 1981
+- **Beruf:** Kulturvermittler im Tiroler Landesmuseum, halbe Stelle. Den Rest der Zeit macht er den Haushalt.
+- **Herkunft:** Schwaz, aus einer Lehrerfamilie
+- **Wohnt:** bei Susanne im Saggen. Im Grundbuch steht nur sie.
+- **Bringt und holt:** Er holt Jassi von Montag bis Donnerstag.
+- **Spricht:** Tirolerisch, eher leise und trocken. Er ist Wacker-Fan und grüßt mit „Tod und Verderben den violetten Schweinen!“
 
-## Kanon
-- Nichts. Er hat keine Parent-Zeile, keinen Text und keinen Namen im Spiel.
-- Indirekt: Jassis Wochenende im Planetarium (`jassi` / `wochenende`). Hingefahren ist er (Vorschlag).
+## Wer er ist
+Fabian ist der, der daheim Zeit für Jassi hat. Er beantwortet ihre Warum-Fragen, geht mit ihr in die Markthalle und versteckt für sie Süßigkeiten im Lüftungsschacht, weil Susanne den Zucker verboten hat.
 
-## Oberfläche
-- Holt Jassi meistens ab. Freundlich, müde, grüßt alle.
-- Steht auf Fotos neben Susanne, einen halben Schritt dahinter.
+Seit dem Frühlingsfest geht es ihm schlecht. Er hat die Haselnüsse für die Torte gekauft. Als Maria gekündigt worden ist, hat er nichts gesagt, und dafür schämt er sich. Er holt sich bei Frau Aigner in der Apotheke starke Schlaftabletten und kann ihr dabei nicht ins Gesicht schauen, weil es ihre Tochter war, die fast gestorben wäre.
 
-## Entdeckbar
-- **Er hat den Umschlag gesehen.** Im Juli brachte Evelyn Haidacher „Unterlagen" in die Maisonette, und Susanne zählte nachher in der Küche.
-  - Kommt über Jassis Satz vom Kuvert heraus (Vorschlag) oder später über ihn selbst, wenn er genug hat.
-- **Er hat die Haselnüsse gekauft.** Für die Torte vom Frühlingsfest. Er weiß, woher sie kam, und hat geschwiegen, als Maria gehen musste.
-  - Kommt über Jassi oder über Maria heraus.
-- **Er weiß vom WG-Jahr.** Walter Pichler hat es ihm bei einem Weihnachtsessen erzählt, lachend.
-- **Er ist gegen den Hochbegabten-Test.** Das rutscht ihm beim Abholen heraus, wenn Jassi müde ist.
+Dass Susanne in Papas Wohnung in Wilten gewohnt hat, weiß er von seinem Schwiegervater. Der hat es nach dem Weihnachtsessen beim Schnaps erzählt. Die Wohnung selbst ist ihm egal. Weh tut ihm, dass sie nicht einmal ihm die Wahrheit sagt.
 
-## Verborgen
-- **Der Name war eine Geste und ist eine Leine geworden.** Geht er, geht er als Hauser, ohne Wohnung, ohne Geld, und mit einer halben Stelle.
-- **Maria tut ihm leid, bis heute.** Er hat sie gemocht. Er hat nichts gesagt. Das frisst ihn.
-- **Er liebt Susanne noch,** aber nicht die Vorständin. Seit der Nusstorte schläft er schlecht.
-- **Er ist der Riss im Pichler-Lager.** Ohne Stimme im Council, aber mit allem, was man für eine Abwahl braucht.
+## Im Spiel
+- **Über Maria:** Er ist der Erste, der Lo erzählt, dass immer die Pädagogin schuld ist, wenn einem Kind was passiert. Er sagt ihr auch, dass sie aufpassen soll, was man ihr in die Hand drückt.
+- **Die Erdbeertorte:** Erzählt Lo ihm davon und vertraut er ihr genug, verlässt er Susanne. Ist das Vertrauen zu klein, nimmt er seine Frau in Schutz.
+- **Nach der Trennung:** Er heißt wieder Fabian Moser und schläft bei einem Freund auf der Couch, während Jassi das Schlafsofa bekommt. Weil er sich hauptsächlich um sie kümmert, geht der Sitz im Council® an ihn. Er stellt sich selbst zur Wahl und kann gewinnen.
+- **Als Marionette:** Verliert Susanne ihr Amt wegen des Schmiergelds, setzt sie ihn als Nachfolger ein und regiert hinter ihm weiter.
+- **Die Tortenform:** Susanne wirft sie weg, sobald Frau Aigner die Wahrheit kennt. Er holt sie in der Nacht aus der Tonne und versteckt sie für Jassi im Keller.
 
-## Motive
-- **Will:** dass Jassi ein normales Kind sein darf. Ruhe. Einmal das Richtige tun, ohne alles zu verlieren.
-- **Fürchtet:** Susannes Zorn. Walter Pichlers Anwälte. Dass Jassi es irgendwann von anderen erfährt.
-- **Würde nie:** Susanne öffentlich bloßstellen. Noch nicht.
+## Hintergrund, der im Spiel nicht vorkommt
+- Im Juli hat er gesehen, wie Susanne in der Küche das Geld von Frau Haidacher gezählt hat.
+- Den Hochbegabten-Test für Jassi hält er für einen Blödsinn. In den Diskussionen darüber zieht er immer den Kürzeren.
+- Maria hat er nach der Kündigung nicht geschrieben. Dafür steht er zu sehr unter Susannes Fuchtel.
 
 ## Beziehungen
-- [[Susanne Pichler]]: Ehefrau. Er deckt sie und hasst sich dafür.
-- [[Jassi]]: Sein Ein und Alles. Er ist der, der Zeit hat.
-- [[Maria Kofler]]: Hat sie gemocht und im Stich gelassen.
-- **Walter Pichler:** der Schwiegervater. Zahlt alles und lässt es ihn spüren.
-- **Evelyn Haidacher:** die Frau mit dem Umschlag. Sie grüßt ihn seitdem zu freundlich.
-
-- [[Barbara Aigner]]: Seit Mai holt er bei ihr in der Apotheke Schlafmittel. Der Vater der Torte kauft bei der Mutter des Kindes. Sie fragt nicht.
+- **[[Susanne Pichler]]:** seine Frau. Er liebt sie noch, nur die Vorständin hält er nicht mehr aus.
+- **[[Jassi]]:** seine Tochter und der Grund, warum er so lang geblieben ist
+- **Walter Pichler:** sein Schwiegervater. Er zahlt alles und hat gute Anwälte.
+- **[[Maria Kofler]]:** Er hat sie gemocht und im Stich gelassen.
+- **[[Barbara Aigner]]:** verkauft ihm die Schlaftabletten und ahnt nicht, warum er sie braucht.
 
 ## Intrigen
-- [[Der zwölfte Platz]]: hat den Umschlag gesehen. Schweigt. Will nicht, dass Jassi einmal fragt, woher das Geld kam.
-- [[Die Nusstorte]]: hat die Nüsse gekauft. Weiß alles. Verbirgt es aus Angst. Will eigentlich reinen Tisch.
-- [[Das WG-Jahr]]: weiß es von Walter. Nützt ihm nichts, solange er schweigt.
-- [[Hochbegabt]]: dagegen. Verliert jede Diskussion darüber.
-
-## Offene Fragen
-- (geteilt, entschieden) Hat Fabian Maria nach der Kündigung geschrieben? Nein. Dafür steht er zu sehr unter Susannes Fuchtel.
-- In welchem Museum? Bleibt besser ungenannt.
-- Wann kippt er? Vorschlag: sobald die Erdbeertorte geplant wird. Eine Allergie reicht ihm, zwei nicht mehr.
+- [[Die Nusstorte]]: Er hat die Nüsse gekauft und geschwiegen.
+- [[Die Erdbeertorte]]: Der Plan ist für ihn der Punkt, an dem Schluss ist.
+- [[Das WG-Jahr]]: Er kennt die Wahrheit über Susannes Wohnung.
+- [[Der zwölfte Platz]]: Er hat das Bargeld gesehen.
+- [[Die Hauptversammlung]]: Nach der Trennung tritt er selbst an.

@@ -7,75 +7,35 @@ sitz: false
 lager: pichler
 ---
 # Angela Schrute
-
-> Oberärztin aus Scranton, Pennsylvania. Genau, streng und immer im Dienst. Im Saggen ist sie nach vier Jahren noch immer „die Amerikanerin".
+> Lisas Mama, Oberärztin aus Scranton. Sie findet fast alle Leute untragbar und Lo gerade noch annehmbar.
 
 ## Eckdaten
+- **Alter:** 42, Jahrgang 1984
+- **Beruf:** Dr., Oberärztin. Sie richtet vor allem gebrochene Beine von Wanderern und Schifahrern.
+- **Herkunft:** Scranton, Pennsylvania. Seit 2022 wohnt die Familie in Innsbruck.
+- **Im Council®:** nicht dabei, wartet auf den versprochenen Sitz
+- **Bringt und holt:** Fast nie. Meistens kommen Dwight oder das Au-pair. Am 15. Oktober bringt sie Lisa selbst.
+- **Spricht:** Englisch und knapp. Lo antwortet ihr auch auf Englisch.
+- **Vorbild:** Angela aus „The Office“
 
-- **Alter:** 42, Jahrgang 1984.
-- **Beruf:** Oberärztin an der Klinik, Innere Medizin. Dienste, Nachtdienste, Rufbereitschaft.
-- **Wohnen:** Altbauwohnung im Saggen, frisch saniert, viel Weiß, wenig Möbel.
-- **Herkunft:** Scranton, Pennsylvania. 2022 mit Dwight und Lisa nach Innsbruck gekommen, als sie die Stelle an der Klinik bekam. (Vorschlag)
-- **Kinder:** Lisa, und ein kleiner Bruder (2) in der Krippe. Er kommt im Herbst 2027 in den Kindergarten, wenn Lisa in die Schule geht.
-- **Allergien:** keine.
-- **Vorbild:** Angela aus „The Office". Keine Zeile zitiert die Serie.
-- **Stimme:** Englisch, immer. Lo antwortet auf Deutsch. Niemand sagt etwas dazu.
-  - Kurze Urteile. Was ihr gefällt, gibt sie nicht zu.
-  - „No. I'm busy. You can go."
+## Wer sie ist
+Angela arbeitet fast immer, auch am Wochenende. Über alle, die da frei haben und wandern gehen, ärgert sie sich, weil sie ihnen danach die Beine richten muss. Regen ist ihr lieber.
 
-## Kanon
-
-- Entschieden mit dem Entwickler am 2026-12-26: Angela ersetzt Friederike Behrens. Was die Geschichte mit ihr macht, bleibt gleich.
+Was sie denkt, sagt sie. Los Fest nennt sie „passable“, und das ist bei ihr ein Kompliment. Wenn Lisa im Kindergarten besonders still ist, lobt sie Lo dafür. Dass Lisa traurig ist, fällt ihr nicht auf. Gleichgültig ist ihr Lisa aber nicht. Bei der Grippe im Oktober ist sie zwei Tage bei ihr daheim geblieben.
 
 ## Im Spiel
+- **Der versprochene Sitz:** Susanne hat ihn ihr zugesagt. Ruft Evelyn Haidacher sie an und erzählt ihr, dass er doppelt vergeben ist, zieht Angela die Spende an Susannes Stiftung zurück.
+- **Lisas Fieber:** Sie schreibt Lo die Krankmeldung und will angerufen werden, falls es schlimmer wird. „Don’t call Dwight.“
+- **Leopold:** Sie will wissen, ob er gut erzogen ist und was seine Eltern machen.
 
-- **Parent-Zeile:** `angela_schrute`, Kind `lisa`, Sway 0,5 wie jede Familie draußen (#156), kein Patron. Der Name im Spiel ist „Dr. Angela Schrute", kurz „Angela Schrute".
-- **Wann Lo sie trifft:** an Tag 19 in der Früh, wenn Lisa wieder gesund ist, und am Fest.
-- **Ihr Entdeckbar im Spiel:** die Au-pairs als Lisas Fact `die_neue` (über `essen`), die Dienste als `dienst` (über `wochenende`), der Sitz als `versprechen`. Siehe [[Lisa]].
-- **Ihre Zeilen:** Entwurf in Stapel 14 der Stilproben-Umsetzung (fr-208).
-
-## Oberfläche
-
-- Kommt selten selbst.
-- Nennt Lo „Miss Hammerle".
-- Zahlt den Beitrag als außerordentliches Mitglied und legt freiwillig etwas drauf.
-- Meldet sich für jedes Fest zum Helfen. Kommt dann oft doch nicht, weil Dienst ist.
-
-## Entdeckbar
-
-- **Sie wartet auf einen Sitz.** Lisa: „Jassis Mama hat gesagt, wir dürfen bald im Council® mitmachen." Siehe [[Der versprochene Sitz]].
-- **Die Au-pairs.** Lisa: „Jede Woche kommt eine andere."
-- **Die Dienste.** Lisa: „Mama hat fast immer Dienst."
-
-## Verborgen
-
-- Sie weiß, dass sie zu wenig da ist. Sie sagt sich, es ist eine Phase, bis die Stationsleitung entschieden ist.
-- Nach Lisas Tag fragt sie das Au-pair. Lisa selbst fragt sie nicht.
-- Die Au-pairs wechseln, weil keine bleibt. Zu viele Dienste, zu wenig Anleitung. Angela nennt es Pech.
-- Sie mag Innsbruck. Die Berge, die Klinik. Dass man sie hier nie ganz aufnimmt, kränkt sie mehr, als sie zugibt.
-- Susanne hält sie für eine Verbündete: zwei Frauen, die es geschafft haben. Dass Susanne sie hinhält, sieht sie nicht.
-
-## Motive
-
-- **Will:** dazugehören. Die Stationsleitung. Dass Lisa es gut hat, und sie denkt, es reicht, wenn es Lisa an nichts fehlt.
-- **Fürchtet:** für immer „die Amerikanerin" zu bleiben. Als Mutter zu versagen. Darüber denkt sie nicht lange nach.
-- **Würde nie:** ihre Stelle aufgeben. Laut werden.
+## Hintergrund, der im Spiel nicht vorkommt
+- Lisa hat einen kleinen Bruder, der zwei ist und in die Krippe geht.
 
 ## Beziehungen
-
-- [[Dwight Schrute]]: Mann. Gute Partnerschaft, wenig gemeinsame Zeit. Was er am Fest über den Council sagen darf, hat sie ihm aufgeschrieben. (Vorschlag)
-- [[Lisa]]: Tochter. Geliebt, versorgt, zu wenig gehört.
-- [[Susanne Pichler]]: Die bewundert sie, „eine Frau, die etwas bewegt". Susanne nennt sie „liebe Angela" und schickt Sprachnachrichten.
-- [[Birgit Eder]]: kennt sie vom Sehen aus der Klinik. Grüßt freundlich, weiß den Namen nicht. (Vorschlag)
-- Die Au-pairs: wechselnd, junge Frauen aus Spanien, Dänemark, Polen. Lisa nennt jede „die Neue".
+- **[[Dwight Schrute]]:** ihr Mann
+- **[[Lisa]]:** ihre Tochter
+- **[[Susanne Pichler]]:** hält sie mit dem Sitz bei Laune.
+- **[[Evelyn Haidacher]]:** wartet auf denselben Sitz.
 
 ## Intrigen
-
-- [[Der versprochene Sitz]]: **Weiß**, dass Susanne ihr den nächsten freien Sitz versprochen hat. **Verbirgt**, wie viel ihr daran liegt. **Will** den Sitz, im nächsten Sommer. Dass er dreimal versprochen ist, weiß sie nicht. Erfährt sie es, ist sie gekränkt, und gekränkt ist sie gefährlich.
-- [[Die Hauptversammlung]]: Sie darf kommen und reden, aber nicht stimmen. Bisher ist sie nie gekommen, weil Dienst war.
-
-## Offene Fragen
-
-- **(geteilt, übernommen)** Haben die Schrutes nach Susannes Versprechen an die Pichler-Stiftung gespendet, etwa 3.000 €? Das würde in Susannes Muster passen und in [[Der versprochene Sitz]] gehören. (Vorschlag)
-- **(geteilt, übernommen)** Birgit Eder kennt Angela vom Sehen aus der Klinik. Gehört auch in Birgits Dossier. (Vorschlag)
-- Welche Station genau? Hier steht Innere Medizin.
+- [[Der versprochene Sitz]]: Sie zahlt für etwas, das sie nicht bekommt.

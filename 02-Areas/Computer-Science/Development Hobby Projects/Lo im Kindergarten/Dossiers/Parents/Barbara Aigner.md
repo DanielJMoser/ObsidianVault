@@ -7,68 +7,41 @@ sitz: true
 lager: pichler
 ---
 # Barbara Aigner
-> Apothekerin im Saggen, Allergie-Profi. Glaubt, dass die Pädagogin schuld war. Ihr Kind war fast tot, und sie war in der Apotheke.
+> Miras Mama und Apothekerin. Sie glaubt, dass Maria an Miras Anfall schuld war, und wählt aus Dankbarkeit genau die Frau, die die Torte gebacken hat.
 
 ## Eckdaten
-- **Alter:** 39, Jahrgang 1987.
-- **Titel:** Mag.ᵃ pharm.
-- **Beruf:** Apothekerin in einer Apotheke im Saggen. Angestellt, will sie einmal übernehmen. (Vorschlag)
-- **Wohnen:** Altbauwohnung im Saggen, solide Mitte. Kein altes Geld, keine Bobo-Pose.
-- **Herkunft:** Innsbruck, Tirolerin.
-- **Familie:** verheiratet mit Georg Aigner (Schichtdienst bei der ÖBB, ohne eigene Notiz, Vorschlag). Ein Kind, Mira.
-- **Allergien:** keine. Allergien sind ihr Beruf.
-- **Stimme:** genau, pharmazeutisch, darunter Tirolerisch. Redet in Wirkstoffen und Dosierungen, wenn sie Angst hat.
-  - „Ich hab's der Pädagogin aufgeschrieben. Schwarz auf weiß. Mehr kann eine Mutter nicht tun."
+- **Alter:** 39, Jahrgang 1987
+- **Beruf:** Mag.ª pharm., Apothekerin in der Zentralapotheke
+- **Herkunft:** Innsbruck
+- **Wohnt:** in einer Altbauwohnung im Saggen
+- **Im Council®:** Mitglied seit Juli, von Susanne geholt, ihre Stimme zählt 1
+- **Bringt und holt:** beides macht sie selbst.
+- **Spricht:** Innsbruckerisch. Lo siezt sie.
 
-## Kanon
-- **Parent-Zeile `frau_aigner`:** Kind `mira`, Name „Frau Aigner", Sway 1 (Daten und Lore gleich), keine Patronin.
-- **Aufgabe `mira_vorlesestunde`** (Tage 17–19, Di 6.10.–Do 8.10.): „Der Council of Parents® ersucht um eine Vorlesestunde, und die Mira möchte vorher persönlich gefragt werden."
-- Einen Vornamen hat sie nur in der Lore. Im Spiel bleibt sie „Frau Aigner".
+## Wer sie ist
+Am 22. Mai, beim Frühlingsfest, war Frau Aigner arbeiten. Sie hat erst durch einen Anruf von Maria erfahren, dass Mira einen allergischen Schock gehabt hat. Seither hat sie Angst. Sie hebt Haselnüsse vor dem Gartentor auf, sucht die Kindergartenküche nach Müsliriegeln ab und bäckt Mira für jede Feier eine eigene Torte. Die anderen halten sie für hysterisch, und das weiß sie auch.
 
-## Oberfläche
-- Bringt Mira jeden Morgen selbst, mit einer Jausenbox, auf der in Edding „NUSSFREI" steht.
-- Erklärt Lo am ersten Tag die Allergieregeln. Langsam, wie einer Praktikantin.
-- Schaut in die Küche, bevor sie geht.
-- Höflich, aber sie traut Pädagoginnen nicht mehr.
-- Im Council still. Stimmt mit Susanne und dankt ihr öffentlich.
+Maria gibt sie die Schuld, weil sie ihr die Allergieliste extra laminiert und am ersten Tag selbst in die Hand gedrückt hat. Von den anderen Eltern hat sich nach dem Anfall niemand gemeldet. Nur von Susanne ist noch am selben Abend ein riesiger Blumenstrauß vor der Tür gestanden, und deshalb lässt sie auf Susanne nichts kommen.
 
-## Entdeckbar
-- **Sie war nicht beim Frühlingsfest.** Am 22. Mai hatte sie Dienst in der Apotheke, und Georg war in der Arbeit. Mira sagt es bei hohem Vertrauen: „Die Mama war in der Apotheke, wie ich krank war." (Vorschlag)
-- **Den Sitz hat sie erst seit Juli,** von Susanne. Das steht im Protokoll, und die anderen Mitglieder wissen es.
-- **Miras Pen** lag im Notfallkasten. Barbara hat ihn im Jänner selbst gebracht, mit Gebrauchsanweisung. (Vorschlag)
-- **Die Dankeskarte:** Sie hat Elisabeth Lichtenau eine Karte geschrieben, weil die den Pen gesetzt hat. Wem die Torte gehört hat, hat Elisabeth ihr nicht gesagt. (Vorschlag)
-- **Wenn Lo ihr die Wahrheit zeigt:** Miras Satz („die Jassi-Mama"), Jassis Geheimnis, Marias Foto der Liste. Dann kippt sie. Siehe [[Die Nusstorte]].
+## Im Spiel
+- **Die Wahrheit über die Nusstorte:** Zuerst will sie es nicht glauben. Vertraut sie Lo genug, kippt sie. Sie wählt dann den Gruber, obwohl er ihr unsympathisch ist: „Aber im Endeffekt muss der Hustensaft wirken, nit guat schmecken!“
+- **Ihre Rache:** Sie bricht die Schweigepflicht und erzählt herum, dass Fabian starke Schlaftabletten nimmt. Den Vorfall vom Mai meldet sie dem Land.
+- **Bei Maria:** Sie fährt nach Hall und entschuldigt sich.
+- **Die Erdbeertorte:** Kennt sie beide Torten, will sie bei der Hauptversammlung aufstehen und es allen erzählen.
 
-## Verborgen
-- Sie gibt Maria die Schuld, weil sie sonst sich selbst die Schuld geben müsste. Sie hat dem Kindergarten vertraut und war nicht da.
-- Die Ironie, die sie nie ausspricht: Eine Apothekerin, ein Allergie-Profi, glaubt einer Vorständin mehr als der Frau, die 144 gerufen hat.
-- Sie kennt die Rezepte des halben Saggen und verrät keines. Das Berufsgeheimnis ist ihr heilig.
-- Seit Mai schläft sie mit dem Babyfon an, obwohl Mira vier ist.
-- Kippt sie, dann ganz. Sie geht selbst zum Land und meldet den Notarzteinsatz, den keiner gemeldet hat.
-
-## Motive
-- **Will:** dass Mira sicher ist. Dass es einen Schuldigen gibt, und dass nicht sie es ist.
-- **Fürchtet:** einen zweiten Schock. Dass sie selbst schuld war.
-- **Würde nie:** ein Rezept verraten. Mira etwas essen lassen, dessen Zutaten sie nicht kennt.
+## Hintergrund, der im Spiel nicht vorkommt
+- Ihr Mann Georg arbeitet im Schichtdienst bei der ÖBB. Er war am 22. Mai auch in der Arbeit.
+- Miras Pen im Notfallkasten hat sie selbst gebracht und beschriftet.
+- Elisabeth Lichtenau hat von ihr eine Dankeskarte bekommen, weil sie Mira den Pen gesetzt hat. Wessen Torte es war, hat Elisabeth ihr nicht gesagt.
 
 ## Beziehungen
-- [[Mira]]: ihr Ein und Alles. Sie liest ihr jede Packung vor.
-- Georg Aigner: ihr Mann. Schichtdienst, ruhig, lässt sie machen.
-- [[Susanne Pichler]]: dankbar. „Die Frau Pichler hat sich gekümmert." Blumen in der Klinik, dann der Sitz. (Vorschlag)
-- [[Maria Kofler]]: gibt ihr die Schuld. Hat ihr nie gedankt, dass sie 144 gerufen hat.
-- Elisabeth Lichtenau: die Kinderärztin, die den Pen gesetzt hat. Barbara ist ihr dankbar und ahnt nicht, was sie weiß.
-- [[Lo]]: „die Neue". Sie wird beobachtet, ob sie die Liste ernst nimmt.
-- [[Timotheus von Gruber]]: kennt ihn kaum. Ihre Stimme ist die, die er braucht.
-- [[Fabian Pichler]]: ein Kunde in der Apotheke. Mehr weiß sie nicht von ihm, oder sie sagt es nicht.
+- **[[Mira]]:** ihre Tochter. In der Nacht schaltet sie noch immer das Babyfon ein, falls Mira schlecht träumt.
+- **[[Susanne Pichler]]:** ihr Vorbild bis zu dem Tag, an dem sie die Wahrheit erfährt
+- **[[Maria Kofler]]:** Sie hat ihr monatelang Unrecht getan.
+- **[[Fabian Pichler]]:** ihr Kunde in der Apotheke, der ihr nicht ins Gesicht schauen kann
+- **[[Timotheus von Gruber]]:** will, dass sie als Erste von der Nusstorte erfährt, weil er dann ihre Stimme bekommt.
 
 ## Intrigen
-- [[Die Nusstorte]]: **weiß** nur Susannes Version. **Verbirgt**, vor allem vor sich selbst, dass sie an dem Tag nicht da war. **Will** Sicherheit für Mira, und einen Schuldigen, der nicht sie ist.
-- [[Die Hauptversammlung]]: eine sichere Pichler-Stimme, bis zur Wahrheit. Dann wechselt sie zu Gruber, und Timotheus hätte 5:2.
-- [[Die Erdbeertorte]]: **weiß** nichts. Erfährt sie, dass Susanne einem zweiten Kind dasselbe antun will, ist sie die Lauteste im Saal.
-- [[Die Runde]]: **weiß** nichts. Die Runde will sie gewinnen und weiß noch nicht, wie.
-
-## Offene Fragen
-- (geteilt, übernommen) Miras Pen im Notfallkasten hat Barbara im Jänner gebracht. Passt das zu [[Die Nusstorte]]?
-- (geteilt, übernommen) Barbara hat Elisabeth Lichtenau eine Dankeskarte geschrieben. Ist das für Lo ein Weg zu Elisabeth?
-- (geteilt, übernommen) Fabian Pichler holt seit Mai Schlafmittel in ihrer Apotheke. Sie weiß nicht, warum er nicht schläft, und würde es nie sagen. "Der Mann, der die Nüsse gekauft hat, holt sein Schlafmittel bei der Mutter des Kindes, das fast daran gestorben ist.
-- Datenänderung: Miras Satz „die Jassi-Mama" als Fact, siehe [[Mira]]. Angenommen.
+- [[Die Nusstorte]]: Ihr Kind wäre fast gestorben, und sie beschuldigt die Falsche.
+- [[Die Erdbeertorte]]: Danach glaubt sie Susanne kein Wort mehr.
+- [[Die Hauptversammlung]]: Wechselt sie die Seite, ist Susanne kaum noch zu retten.

@@ -1,59 +1,48 @@
 ---
 typ: intrige
-beteiligte: ["[[Susanne Pichler]]", "[[Timotheus von Gruber]]", "[[Verena Holzknecht]]", "[[Ferdinand Lichtenau]]", "[[Barbara Aigner]]", "[[Katharina Brunner]]", "[[Thomas Eder]]"]
+beteiligte: ["[[Susanne Pichler]]", "[[Timotheus von Gruber]]", "[[Luggi Kirchler]]", "[[Ferdinand Lichtenau]]", "[[Barbara Aigner]]", "[[Katharina Brunner]]", "[[Thomas Eder]]", "[[Fabian Pichler]]", "[[Manni Plattner]]"]
 zeit: geplant
-stand: 2026-09-30
+stand: 2026-12-29
 ---
-
 # Die Hauptversammlung
+> Am Freitag, 23. Oktober, stimmt der Council of Parents® über Susanne ab. Damit endet das Spiel, und Los Vertrag läuft aus.
 
-> Einmal im Jahr, im Herbst. Susanne hält sie für eine Formalität.
+## Die Regeln
+- Es gibt sieben Sitze, und jede Familie im Council® hat eine Stimme.
+- Die fünf Familien draußen dürfen kommen und reden, aber nicht abstimmen.
+- Für die Abwahl braucht es vier Stimmen und jemanden, der kandidiert.
+- Trennt sich ein Paar, behält den Sitz, wer sich hauptsächlich um das Kind kümmert.
 
-## Die Satzung
+## Der Stand vor der Wahl
+| Sitz | sagt | wählt wirklich |
+|---|---|---|
+| [[Susanne Pichler]] | Susanne | Susanne |
+| [[Barbara Aigner]] | Susanne | Susanne |
+| [[Luggi Kirchler]] | Susanne | Gruber |
+| [[Thomas Eder]] | Susanne | Gruber |
+| [[Timotheus von Gruber]] | Gruber | Gruber |
+| [[Ferdinand Lichtenau]] | Gruber | Gruber |
+| [[Katharina Brunner]] | Gruber | Susanne |
 
-- **Ordentliche Mitglieder:** die sieben Council-Familien, mit Stimmrecht. Eine Familie, eine Stimme.
-- **Außerordentliche Mitglieder:** die fünf Familien draußen. Sie zahlen Beitrag, dürfen kommen und reden, aber nicht stimmen.
-- **Abwahl des Vorstands:** mit einfacher Mehrheit, 4 von 7.
-- **Wenn sich eine Familie trennt:** Die Satzung sagt dazu nichts. Im Council gilt:
-  1. Den Sitz behält, wer sich klar mehr um das Kind kümmert und es nach der Trennung hauptsächlich betreuen wird.
-  2. Ist das nicht klar, behält ihn der einflussreichere Elternteil.
-  3. Bei gleichem Einfluss behält ihn der dominantere.
-- **Der Antrag** muss zwei Wochen vorher eingebracht werden.
-- **Geheime Wahl**, wenn ein Mitglied es verlangt. Timotheus wird es verlangen, denn geheim können seine verdeckten Stimmen gegen Susanne stimmen, ohne sich zu zeigen. Nur prüfen kann er sie dann auch nicht.
+Nach außen steht es 4:3 für Susanne. Sie selbst rechnet mit 5:2, weil ihr die Brunner gesagt hat, dass sie den Gruber nicht wählt. In Wahrheit steht es 4:3 für den Gruber.
 
-## Wann
+## Was die Stimmen ändert
+- **Aigner:** Sie wählt den Gruber, sobald sie von der [[Die Nusstorte|Nusstorte]] weiß.
+- **Eder:** Kündigt er, wählt er Susanne. Das tut er auch, wenn Nici am Herbstfest fast erstickt ist. Erpresst ihn Susanne wegen der [[Die Runde|Donnerstage]], bleibt er daheim.
+- **Luggi:** Ist Markus ausgezogen oder erpresst ihn Susanne, kommt er nicht.
+- **Brunner:** Sie enthält sich, wenn der Gruber den Plan mit der [[Die Erdbeertorte|Erdbeertorte]] vorlegt.
+- **Lichtenau:** Er enthält sich, wenn der Plattner die Rechnung vorlegt.
 
-- **Tag 30, Freitag 23. Oktober.** Entschieden. Die Hauptversammlung beendet das Spiel in jedem Fall. Andere Enden können vorher kommen, etwa eine Kündigung.
-- **Die Antragsfrist** fällt dann auf Tag 20, Freitag 9. Oktober, das Herbstfest. Timotheus bringt den Antrag am selben Tag ein, an dem Susanne ihn mit der [[Die Erdbeertorte|Erdbeertorte]] blamieren will.
-
-## Der Stand
-
-Details stehen in der [[Besetzung]].
-
-| | gezeigt | wie Susanne zählt | wahr | wie Timotheus zählt |
-|---|---|---|---|---|
-| Pichler | 4 | 5 | 3 | 3 |
-| Gruber | 3 | 2 | 4 | 4 |
-
-Die Stimmen, die sich drehen lassen:
-- **Barbara Aigner:** über die Wahrheit zur [[Die Nusstorte|Nusstorte]].
-- **Katharina Brunner:** über [[Die Villa|den Mietvertrag]] und über [[Samstage]].
-- **Thomas Eder:** über den Lohn, über Birgit, über Katharina.
-- **Verena Holzknecht:** über [[Onkel Timo]]. Fliegt die Affäre auf, ist sie weg.
-
-## Was geschehen kann
-
-- **Susanne bleibt.** Timotheus' Stimmen brechen weg.
-- **Timotheus gewinnt.** Er übernimmt Spenden und Plätze, also Susannes Geschäftsmodell. Verena wird Vize.
-- **Beide fallen.** Kuvert und Kassa zugleich auf dem Tisch, Neuwahl. Wer dann?
-- **Die Revolte:** Die Familien draußen reden. Die drei mit dem [[Der versprochene Sitz|versprochenen Sitz]] fordern eine Satzungsänderung: Jede Familie stimmt. Der Council verliert sein Privileg. Den Antrag schreibt [[Dwight Schrute]]. (Vorschlag)
+## Wie es ausgehen kann
+- **Der Gruber gewinnt.** Das passiert, wenn Lo nichts unternimmt.
+- **Susanne bleibt.** Dazu müssen ihm Stimmen wegbrechen.
+- **Fabian gewinnt.** Er tritt nach der Trennung selbst an und braucht die Stimmen aus Susannes Lager.
+- **Fabian als Marionette.** Kommt das Schmiergeld heraus, setzt Susanne ihn als Nachfolger ein und bestimmt weiter mit.
+- **Dr. Lichtenau gewinnt.** Das geht, wenn der Gruber wegen seines „von“ ausgelacht worden ist und aufgibt.
+- **Neuwahl im November.** Dazu kommt es, wenn der Plattner redet und der Gruber zurückzieht, oder wenn niemand eine Mehrheit hat.
 
 ## Lo
+Lo stimmt nicht mit. Sie hat aber in den fünf Wochen davor entschieden, wer welches Geheimnis erfährt. Ob ihr Vertrag verlängert wird, hängt davon ab, ob sie für die neue Führung gearbeitet hat oder von ihr geschätzt wird. Danach endet die Geschichte sauber oder korrupt. Gefeuert werden kann sie schon vorher.
 
-- Sie ist dabei, als Angestellte ohne Stimme. Wer ihr Beweise verdankt, verdankt ihr viel.
-- Die Belege, die sie gesammelt hat, und die Kinder, denen sie zugehört hat, entscheiden, wer oben bleibt.
-- **Das Ende hat Versionen.** Was hier passiert, folgt aus Los Entscheidungen im Lauf: welche Eltern sie umgestimmt hat, wen sie unterstützt hat, und ob diese Unterstützung gehalten hat oder gewackelt hat.
-
-## Offene Fragen
-
-- Die Revolte der Familien draußen: Ist sie ein eigenes Ende, oder eine Wendung?
+## Hintergrund, der im Spiel nicht vorkommt
+- Die Familien draußen könnten sich zusammentun und verlangen, dass jede Familie eine Stimme bekommt. Den Antrag dafür würde Dwight schreiben.

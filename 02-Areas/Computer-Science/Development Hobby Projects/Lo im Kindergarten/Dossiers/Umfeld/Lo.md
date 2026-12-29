@@ -3,64 +3,43 @@ typ: umfeld
 im_spiel: true
 lager: keins
 ---
-
 # Lo
+> Lorelie Hammerle, Kindergartenpädagogin, und im Spiel die Hauptfigur. Sie ist mit zwölf Kindern allein, während die Eltern um die Macht streiten und beide Seiten sie kaufen wollen.
 
-> Lorelie, die Kindergartenpädagogin, die die Spielerin ist. Allein mit zwölf Kindern und einem Council, der sie bezahlt.
-
-Lo hat ein echtes Vorbild. Hier stehen nur Kanon und das, was die anderen in ihr sehen. Private Details sind Vorschläge, und über sie entscheidest du.
+Lo hat ein echtes Vorbild. Hier steht nur, was im Spiel über sie vorkommt. Alles andere entscheidest du.
 
 ## Eckdaten
+- **Name:** Lorelie Hammerle, genannt Lo. Die Schrutes sagen „Miss Hammerle“, Dr. Lichtenau „Frau Hammerle“, Herr von Gruber „verehrte Frau Lo“.
+- **Stelle:** Pädagogin im Kindergarten im Saggen, angestellt vom Council of Parents®. Ihr erster Tag ist Montag, der 21. September 2026.
+- **Vorgängerin:** [[Maria Kofler]]. Auf der Teamtafel hängt nur noch Los Foto, daneben sieht man abgerissene Ecken.
+- **Garderobe:** Zeichen Käse, abgewetzte Handtasche in Cognac, ein Foto von ihr und Daniel
+- **Mag:** Käse, Tschigg und Pezi
 
-- **Name:** Lorelie, genannt Lo.
-- **Stelle:** Kindergartenpädagogin, angestellt beim Elternverein. Erster Tag ist Montag, 14. September 2026, „ab heute", wie Susanne schreibt. Sie folgt auf [[Maria Kofler]].
-- **Kolleginnen:** keine mehr. Auf der Teamtafel hängt nur noch ihr Foto.
+## Wer sie ist
+Lo ist trocken, professionell und kann gut zuhören. Deshalb erzählen ihr alle mehr, als sie sollten. Sie verdient 256 € am Tag, und allein die Miete kostet 220 €. Nach Essen und Heizung bleibt fast nichts. Oft isst sie die Reste vom Mittagessen, das sie für die Kinder kocht, und genau dann sind die Angebote von Susanne und dem Gruber verlockend.
 
-## Kanon
+## Im Spiel
+- **Am Tag:** Sie kocht, spielt, liest vor, bastelt, räumt auf und redet mit Kindern und Eltern. Dafür gewinnt oder verliert sie ihr Vertrauen.
+- **Am Abend:** Sie entscheidet, was sie bezahlt: Miete, Essen, Heizung, Käse, Tschigg und etwas für Daniel. Nach drei unbezahlten Mieten verliert sie die Wohnung.
+- **Die Bestechung:** Sie kann für Susanne oder den Gruber arbeiten, aber nicht für beide zugleich. Sie kann auch beide ablehnen.
+- **Die Hauptversammlung:** Sie hat keine Stimme. Was sie wem erzählt oder verschwiegen hat, entscheidet trotzdem, wer gewinnt. Ihr Vertrag läuft genau bis zu diesem Tag. Der neue Vorstand verlängert ihn, wenn Lo für ihn gearbeitet hat oder er ihr vertraut.
+- **Die Enden:** Sie wird gefeuert, bleibt sauber oder ist korrupt geworden. Danach kommt der Nachsatz über sie und Daniel.
 
-- **CONTEXT.md:** „The kindergarten teacher the player is." Sie ist die Marionette des Elternrats, keine Schurkin. Traurig-komisch, nicht zynisch (fr-019).
-- **Haushalt** (fr-010): Miete, Essen, Käse, Snus, Tschigg. Jeden Abend zahlt sie jede Zeile oder lässt sie aus.
-- **Daniel:** ihr Freund. Siehe [[Daniel]].
-- **Garderobenzeichen:** Käse.
-- **Handtasche:** abgewetztes Cognac-Leder, zwei silberne Schließen, ein Riemen.
-- **Neben ihrem Haken:** ein echtes Foto von Lo und Daniel.
-- **Pezi:** Lorelie liebt ihn.
-- **Patrone:** Susanne schreibt an Tag 1 und bietet Taschengeld, Timotheus an Tag 3, per Sie.
-- **Das Klo** (fr-060): Wer zu oft nicht geht, bekommt am Abend eine Nachricht von Daniel.
-- **Enden:** gefeuert, sauber, korrupt. Dazu ein Nachsatz von Daniel.
+## Wie die anderen sie sehen
+- **[[Susanne Pichler]]** duzt sie sofort und hält sie für käuflich.
+- **[[Timotheus von Gruber]]** erwartet Diskretion und sagt offen, dass sie ihm nützlich ist.
+- **[[Ferdinand Lichtenau]]** ist ihr dankbar, weil sie mit Leopold spielt.
+- **[[Barbara Aigner]]** hofft, dass sie besser aufpasst als Maria.
+- **[[Katharina Brunner]]** hält sie für die Einzige in Tirol, die sie nicht schief anschaut.
+- **[[Birgit Eder]]** redet gern mit ihr und schläft dabei fast ein.
+- **[[Hannes Haidacher]]** würde sie sofort im Hotel anstellen.
+- **[[Angela Schrute]]** findet, dass wenigstens eine Person hier ihre Arbeit macht.
+- **[[Notburga Hofer]]** prüft sie.
+- **[[Daniel]]** wartet daheim.
 
-## Wie die Welt sie sieht
+## Was sie am ersten Tag nicht weiß
+- warum Maria wirklich gehen musste
+- wer von den Eltern zu wem hält und wer nur so tut
+- wer mit wem ein Verhältnis hat
 
-- **[[Susanne Pichler]]:** „Eine von uns." Sisterhood. In Wahrheit ein Werkzeug, und das Taschengeld ist die Leine.
-- **[[Timotheus von Gruber]]:** Personal. Diskretion und Loyalität setzt er voraus.
-- **Der Council:** die Neue nach Maria. Ersetzbar, und alle wissen, was mit Maria passiert ist.
-- **[[Ferdinand Lichtenau]]:** höflich, distanziert, ein Mensch mit Arbeitsvertrag.
-- **[[Verena Holzknecht]]:** eine, die zu viel sieht. Die behält sie im Auge.
-- **[[Barbara Aigner]]:** Sie hofft, dass die Neue besser aufpasst als die Alte.
-- **[[Katharina Brunner]]:** Sie erkennt eine Angestellte ohne Rechte, wenn sie eine sieht.
-- **[[Thomas Eder]]:** freundlich und in Eile.
-- **[[Birgit Eder]]:** fragt sie eines Tages, wer die Mama von der Leni ist.
-- **[[Amelie von Gruber]]:** schaut zu und wartet ab.
-- **[[Angela Schrute]]:** schreibt ihr Nachrichten. Lisa erzählt Lo, was daheim keiner hören will.
-- **[[Sepp Kirchmair]]:** „Oane, de arbeitet." Der Einzige im Haus, der sie dafür respektiert.
-- **[[Monika Pixner]]:** eine Kollegin von der anderen Seite des Hauses. Ein Nicken reicht.
-- **[[Manni Plattner]]:** hofft, dass nicht sie die nächste ist, die für andere den Kopf hinhält.
-- **Die Haidachers:** Personal, wie im Hotel. „Bringst ma a Wasser?"
-- **[[Notburga Hofer]]:** prüft sie.
-- **Die Kinder:** Vertrauen, das jeden Tag sinkt und das sie sich zurückholen muss.
-
-## Was Lo am ersten Tag nicht weiß
-
-- warum Maria gegangen ist
-- dass es zwei Lager gibt, wer zu welchem gehört, und wer nur so tut
-- dass die Hauptversammlung kommt
-
-Alles davon kann sie von den Kindern erfahren.
-
-## Private Details
-
-Noch nichts ist fix. Vorschläge kommen nur auf deinen Wunsch, und du entscheidest, was davon echt ist und was Fiktion.
-
-## Offene Fragen
-
-- Entschieden: Lo ist in der Hauptversammlung dabei. Sie beendet das Spiel, und ihre Entscheidungen bestimmen, welche Version des Endes kommt. Siehe [[Die Hauptversammlung]].
+Fast alles davon können ihr die Kinder erzählen.

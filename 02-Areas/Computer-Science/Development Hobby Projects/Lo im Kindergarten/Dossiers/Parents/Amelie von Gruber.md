@@ -1,80 +1,54 @@
 ---
 typ: elternteil
-familie:
-  - "[[Timotheus von Gruber]]"
-  - "[[Nici]]"
-im_spiel: false
+familie: ["[[Timotheus von Gruber]]", "[[Nici]]"]
+im_spiel: true
 council: vorstand
 sitz: false
 lager: gruber
 lager_wahr: pichler
 ---
 # Amelie von Gruber
-> Freifrau aus Meran, halb in Innsbruck, halb weg: Sie malt Aquarelle und wartet, bis ihr Mann fällt.
+> Nicis Mama, Künstlerin aus Meran. Sie weiß seit Jänner, dass ihr Mann sie betrügt, und sagt es niemandem.
 
 ## Eckdaten
-- **Alter:** 42, Jahrgang 1984.
-- **Herkunft:** aus einer Meraner Weinbaufamilie, geborene Pircher (Vorschlag).
-- **Beruf:** Malerin, Aquarelle. Sie verkauft über eine Galerie unter den Meraner Lauben.
-- **Wohnen:** Beletage der Gruber-Villa. Von Donnerstag bis Sonntag oft in Meran. (Vorschlag)
-- **Ehevertrag:** Das Geld der Familie bleibt in der Familie. Timotheus kommt nicht dran.
-- **Allergien:** keine.
-- **Stimme:** Südtiroler Deutsch, weich, italienische Einsprengsel.
-  - Wenn der Exekutor es nächste Meisterwerk aus Timotheus' Sammlung holt: „Madonna, Timo. Es isch lei a Bild."
+- **Alter:** 42, Jahrgang 1984
+- **Beruf:** Künstlerin. Sie malt jeden Tag die Nordkette, meistens als Aquarell.
+- **Herkunft:** eine Weinbaufamilie aus Meran, wo der Nonno noch immer bei der Lese hilft
+- **Wohnt:** in der Beletage der Gruber-Villa
+- **Bringt und holt:** Sie bringt Nici von Montag bis Mittwoch.
+- **Spricht:** Südtirolerisch und per Du, dazwischen Italienisch. Lo nennt sie „cara“, weil sie sich ihren Namen lang nicht merkt.
+- Wenn der Exekutor es nächste Meisterwerk aus Timotheus' Sammlung holt: „Madonna, Timo. Es isch lei a Bild."
 
-## Kanon
-- Keine eigene Zeile im Spiel, keine Parent-Zeile.
-- Laut Besetzung Nicis Mama, aus Meran.
+## Wer sie ist
+Amelie lacht viel und laut, auch über Dinge, die ihr eigentlich wehtun. Von der Affäre mit Luggi hat sie im Jänner erfahren, als Timos Handy den ganzen Abend am Küchentisch gesummt hat. Sie hat geglaubt, es ist die Bank. Dann hat sie bis in die Früh alle Nachrichten gelesen.
 
-## Oberfläche
-- Selten da. Wenn sie da ist, dann elegant, freundlich, mit den Gedanken woanders.
-- Grüßt Lo mit „Ciao, cara" und merkt sich ihren Namen nicht.
-- Steht neben Timotheus, wenn es sein muss, und lächelt.
+Seither tut sie, als wäre nichts. Sie will zuerst wissen, wie es mit ihr und Nici weitergeht. Markus soll es von ihr erfahren und von niemandem sonst.
 
-## Entdeckbar
-- **Sie weiß von Verena.** Nici plappert es aus: „Die Mama hat den Schal von der Frau Holzknecht in den Müll getan." (Vorschlag)
-- **Sie hält zu Susanne.** Beim Herbstfest steht sie lang bei Susanne und lacht. Timotheus sieht es nicht. (Vorschlag)
-- **Sie ist oft weg.** Nici: „Am Wochenende war ich mit der Mama in Meran. Am Fluss gibt's die besten Steine." (Vorschlag)
+An den Wochenenden fährt sie mit Nici gern nach Meran. In der Villa hält sie die Gäste ihres Mannes nur schwer aus. Vom Wein verträgt sie mehr als alle anderen am Tisch, weil sie zwischen den Fässern aufgewachsen ist.
 
-## Verborgen
-- **Seit Jänner weiß sie von Verena.** Im Büro lag ein fremder Schal. Sie hat nichts gesagt, und sie hebt es sich auf.
-- **Sie will die Scheidung,** aber nicht jetzt.
-- **Der Plan:** Fällt Timotheus, kommt die Villa unter den Hammer. Dann kauft sie ihr Bruder über die Firma des Weinguts. Amelie bekommt die Villa und Nici, Timotheus nichts. (Vorschlag)
-- **Susanne:** Sie hält zu ihr, weil Susannes Sieg Timotheus' Fall ist, nicht weil sie Susanne mag. „Die spielt Arbeiterin wie ich Malerin."
-- **Monika Pixner** ist ihre Vertraute. Amelie hat sie 2015 aus dem Passeier mitgebracht. (Vorschlag)
-- **Die Ahnenbilder:** Dass sie verkauft werden, tut ihr nicht weh, es waren nie ihre. Dass Nici Steine nach ihnen benennt, weiß sie. Es rührt sie, und sie sagt es niemandem.
+## Im Spiel
+- **Beim Bringen und am Herbstfest:** Lo lernt sie erst mit der Zeit kennen. Anfangs muss Amelie noch nach ihrem Namen suchen.
+- **Onkel Timo:** Fragt Lo nach Luggi, erzählt sie zuerst die Geschichte vom Rücken und vom schweren Luster. Erst wenn sie Lo vertraut, sagt sie ihr die Wahrheit.
+- **Die Erdbeertorte:** Bis dahin hat sie Susanne heimlich die Daumen gedrückt. Warnt Lo sie vor der Torte, ist es damit vorbei, und sie ist Lo sehr dankbar. Serviert Lo die Torte trotzdem, redet Amelie nicht mehr mit ihr.
+- **Nicis Allergie:** Nici ist wegen Erdbeeren schon einmal im Spital gelegen. Amelie hat damals neben ihr auf dem Sessel geschlafen.
 
-## Motive
-- **Will:**
-  - die Villa für Nici
-  - Timotheus los sein
-  - keinen Skandal, der Nici trifft
-- **Fürchtet:**
-  - dass Nici mitbekommt, wie es steht
-  - dass die Villa versteigert wird, bevor ihr Bruder bereit ist
-- **Würde nie:**
-  - Timotheus vor Nici schlechtmachen
-  - ihrer Familie Geld für ihn abringen
+## Hintergrund, der im Spiel nicht vorkommt
+- Sie ist eine geborene Pircher und verkauft ihre Bilder über eine Galerie unter den Meraner Lauben.
+- Laut Ehevertrag kommt Timotheus nicht an das Geld ihrer Familie.
+- Falls die Villa versteigert wird, will sie sie über die Weinbaufirma ihres Bruders kaufen und sich dann scheiden lassen.
+- Monika Pixner ist 2015 mit ihr aus dem Passeier gekommen. Amelie zahlt ihr inzwischen den Lohn, bar und aus eigener Tasche, weil Timotheus es nicht mehr tut. Auch für Matteos Platz hat sie gesorgt, und einen Teil seines Beitrags übernimmt sie.
 
 ## Beziehungen
-- **[[Timotheus von Gruber]]:** Ehe auf Abruf. Sie kennt ihn besser, als er ahnt.
-- **[[Nici]]:** Alles. Sie bringt ihr Steine vom Fluss mit.
-- **[[Verena Holzknecht]]:** Weiß von ihr und grüßt sie trotzdem. Höflichkeit als Waffe.
-- **[[Susanne Pichler]]:** Die Feindin ihres Mannes, also nützlich. Sympathisch ist sie ihr nicht.
-- **[[Katharina Brunner]]:** Die Mieterin im zweiten Stock. Amelie findet sie gut und darf es nicht zeigen. Dass Leni nicht mit Nici spielen darf, findet sie traurig.
-- **Monika Pixner:** Vertraute, Südtirolerin wie sie. (Vorschlag)
-- **Lo:** Sie kennt sie kaum.
-- [[Monika Pixner]]: Seit dem Frühjahr zahlt Amelie ihr den Lohn, privat und bar, weil Timotheus nicht mehr pünktlich zahlt. Matteos Platz hat sie 2025 besorgt: Sie hat Timotheus dazu gebracht, seine Anmeldung im Vorstand durchzudrücken, als normalen Platz. Einen Teil des Beitrags zahlt sie privat, wie den Lohn. Warum: Monika ist ihre einzige Verbündete im Haus, Matteo ist Nicis Gesellschaft unten, und für ihren Plan mit der Versteigerung muss Monika bleiben. (Vorschlag)
+- **[[Timotheus von Gruber]]:** ihr Mann. Sie wartet nur noch auf den richtigen Zeitpunkt.
+- **[[Nici]]:** ihre Tochter. Ihretwegen ist sie noch da.
+- **[[Luggi Kirchler]]:** der Liebhaber ihres Mannes. Sie macht Witze darüber, dass sie selbst einmal zu ihm in die Praxis sollte.
+- **[[Markus Kirchler]]:** Luggis Mann. Er tut ihr leid.
+- **[[Susanne Pichler]]:** hat sie unterstützt, solange sie Timo Ärger gemacht hat.
+- **[[Monika Pixner]]:** die einzige Verbündete im Haus.
+- **[[Katharina Brunner]]:** die Mieterin oben. Amelie findet es schade, dass Leni nicht mit Nici spielt.
 
 ## Intrigen
-- **[[Onkel Timo]]:** Weiß es seit Jänner, verbirgt, dass sie es weiß. Will es für den richtigen Moment aufheben.
-- **[[Die Villa]]:** Weiß mehr, als Timotheus glaubt. Will sie retten, aber ohne ihn.
-- **[[Die Hauptversammlung]]:** Hat keine Stimme, hofft aber auf Susanne.
-- **[[Die Erdbeertorte]]:** Weiß nichts. Erfährt sie davon, ist sie Susannes Feindin, auf der Stelle. Nici ist ihr Kind.
-
-## Offene Fragen
-- Geborene Pircher? Der Name ist offen.
-- **(geteilt, übernommen)** Monika Pixner kam 2015 mit Amelie aus dem Passeier. (Vorschlag)
-- **(geteilt, übernommen)** Bei einer Zwangsversteigerung will Amelie die Villa über die Firma ihres Bruders kaufen. (Vorschlag)
-- **(geteilt, übernommen)** Donnerstag bis Sonntag in Meran: Dadurch ist Timotheus an den Runden-Abenden frei, und Verena hat freie Bahn.
-- Braucht Amelie jemals eine Rolle im Spiel, oder bleibt sie Hintergrund?
+- [[Onkel Timo]]: Sie weiß alles, und Timotheus ahnt nichts davon.
+- [[Die Villa]]: Sie bekommt jedes Pickerl und jedes verschwundene Bild mit.
+- [[Die Erdbeertorte]]: Danach ist Susanne ihre Feindin.
+- [[Die Hauptversammlung]]: Sie hat keine Stimme. Der Sitz der Familie gehört Timotheus.

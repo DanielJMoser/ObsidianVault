@@ -1,56 +1,37 @@
 ---
 typ: intrige
-beteiligte: ["[[Susanne Pichler]]", "[[Verena Holzknecht]]", "[[Timotheus von Gruber]]", "[[Fabian Pichler]]", "[[Max]]"]
+beteiligte: ["[[Susanne Pichler]]", "[[Evelyn Haidacher]]", "[[Hannes Haidacher]]", "[[Max]]", "[[Jassi]]", "[[Fabian Pichler]]", "[[Timotheus von Gruber]]"]
 zeit: läuft
-stand: 2026-09-30
+stand: 2026-12-29
 ---
-
 # Der zwölfte Platz
-
-> Ein Notfallplatz, gekauft von einer Hoteliersfamilie (#157).
+> Im Kindergarten war kein Platz mehr frei. Dann hat Susanne Schmiergeld bekommen, und seit Oktober ist Max da.
 
 ## Was war
+Die Haidachers haben dem Kindergarten offiziell ein neues Klettergerüst gespendet und gehofft, dass Max dafür aufgenommen wird. Es hat trotzdem geheißen, dass kein Platz frei ist. Im Juli ist Evelyn mit Max zu Susanne in die Wohnung gegangen und hat ihr einen Umschlag voll Bargeld gegeben. Auf einmal war der Platz da. Max kommt am 5. Oktober.
 
-- **Vorgeschichte:** Es ist nicht der erste gekaufte Platz. 2025 hat Maria Kofler Susanne unter vier Augen auf einen merkwürdig frei gewordenen Platz angesprochen. Siehe [[Die Nusstorte]]. (Vorschlag)
-- **Die Gruppe:** Sie hat elf Plätze plus einen Notfallplatz, freigehalten für den dringendsten Fall auf der Warteliste. Laut Satzung vergibt der Vorstand ihn (#157).
-- **Die Haidachers:** Hotel im Zillertal, seit dem Frühjahr 2026 in einer frisch renovierten Villa im Saggen. Max ist 4.
-- **Die andere Bewerbung:** eine alleinerziehende Mutter aus Pradl, ein echter Notfall (#157). Abgelehnt. (Vorschlag: ohne eigene Notiz)
-- **Juli 2026, die Zahlung:**
-  - 5.000 € bar im Kuvert für Susanne, „für die Stiftung". Evelyn Haidacher bringt es persönlich in die Maisonette. In der Stiftung verbucht wurde das Geld nie.
-  - 18.000 € als „Spende" fürs Klettergerüst, überwiesen an den Verein, zwei Tage vor der Vorstandssitzung.
-- **Die Vorstandssitzung:** Susanne und Verena stimmen dafür. Timotheus lässt es durchgehen, weil er den Beweis will, nicht die Blockade. Lichtenau enthält sich.
-- **August:** Das Klettergerüst steht.
-- **Tag 11 (Mo 28.9.):** Max wird aufgenommen. Der Morgenbericht kündigt ihn an. Vorher ist er nirgends im Spiel, nur sein Garderobenzeichen und der leere `tisch_12` stehen schon da (#157).
-- **Obendrauf:** Susanne hat den Haidachers auch den nächsten Council-Sitz versprochen. Siehe [[Der versprochene Sitz]].
+In den Büchern steht nur die Spende für das Klettergerüst. Fragt der Gruber in den Sitzungen nach der Rechnung, geht Susanne zum nächsten Tagesordnungspunkt über.
 
-## Wer weiß was
+## Wer was weiß
+| Wer | weiß |
+|---|---|
+| [[Susanne Pichler]] | alles |
+| [[Evelyn Haidacher]] und [[Hannes Haidacher]] | alles. Hannes sagt dazu Trinkgeld. |
+| [[Max]] | dass der Papa das Klettergerüst gekauft hat und die Mama ein dickes Kuvert übergeben hat |
+| [[Jassi]] | dass eine Frau Geld gebracht hat und die Mama es in der Küche gezählt hat |
+| [[Timotheus von Gruber]] | dass die Spende zu hoch war und Jassi seiner Nici etwas von Geld erzählt hat. Einen Beweis hat er nicht. |
+| [[Ferdinand Lichtenau]] | nur, dass die Aufnahme bei dem Platzmangel seltsam ist |
 
-| Wer | weiß | verbirgt | will |
-|---|---|---|---|
-| [[Susanne Pichler]] | alles | das Kuvert | dass das Klettergerüst als ihr Erfolg gilt |
-| [[Verena Holzknecht]] | die Überweisung und das Datum. Hat Beleg und Protokoll kopiert. | die Kopien, vor Susanne | sie Timotheus geben, wenn es zählt |
-| [[Timotheus von Gruber]] | die Überweisung. Das Kuvert ahnt er nur. | die Kopien, bis zur Hauptversammlung | Susanne damit stürzen |
-| [[Fabian Pichler]] | das Kuvert. Er hat es auf dem Küchentisch liegen sehen. | es, noch | Ruhe |
-| [[Max]] | „Mei Papa hat's Klettergerüst kauft" | nichts | klettern |
-| Hannes und Evelyn Haidacher | alles | die Summe | den Sitz |
+## Wie Lo dahinterkommt
+Jassi und Max vertrauen es ihr unabhängig voneinander an. Am Herbstfest legt Hannes den Arm um sie und erzählt es ihr einfach.
 
-## Wie es herauskommen kann
+## Was daraus wird
+- **Lo fragt Susanne:** Sie sagt, das war eine Spende, und dass das jetzt nicht jeder wissen muss.
+- **Lo erzählt es dem Gruber:** Er hat endlich eine Zeugin und verwendet es bei der Hauptversammlung.
+- **Hannes will das Geld zurück:** Dann erfahren es alle. Susanne muss gehen und versucht, Fabian als Nachfolger einzusetzen.
 
-- **Max:** „Mei Papa hat's Klettergerüst kauft, damit i einidarf." Bei höherem Vertrauen: „Und d'Mama hat der Jassi-Mama a Kuvert brocht." (Vorschlag)
-  - **Im Spiel (#165):** Das Klettergerüst ist ein gewöhnliches Reveal auf `wetter` (Fact `klettergeruest`), ohne Hürde, denn er sagt es jedem. Die Spenderplakette (fr-051) sagt nur „Gespendet von Familie Haidacher"; erst „damit i einidarf" macht aus der Spende einen gekauften Platz. Das Kuvert ist das Anvertrauen auf demselben Topic (Fact `kuvert`): ab `confideThreshold`, wenn Lo `klettergeruest` kennt, sagt er: „Des Klettergerüst hat mei Papa kauft. Und d'Mama hat der Jassi-Mama a Kuvert brocht, a ganz a dicks. I war dabei, an der Tür. […] Die Jassi war am Fenster." (Platzhalter) Max fängt an Tag 11 frisch an; kümmert sich Lo um ihn, kommt das Kuvert frühestens um Tag 13 oder 14.
-  - **Jassis Satz** unten bringt kein Ticket ins Spiel; im Spiel ist Max der einzige Weg zum Kuvert (offen auf der Map #152).
-- **Jassi:** „Eine Frau hat der Mama ein Kuvert gebracht. Dann hat der Papa ganz lang nix geredet."
-- **Verenas Kopien:** wenn Lo an sie herankommt, oder wenn Timotheus sie Lo als Patron zeigt.
-- **Fabian:** wenn er bricht.
-- **Die Stiftung:** Eine Spende der Haidachers taucht in den Büchern der Stiftung nicht auf.
-- **Der Morgenbericht an Tag 11:** „Der Council of Parents®: Ab heute besucht Max den Notfallplatz Ihrer Gruppe." (Platzhalter) Die Zeile erklärt nichts. Wer später hört, dass Max' Papa das Klettergerüst gekauft hat, merkt, wer den Platz für den dringendsten Fall bekommen hat (#157).
-
-## Was es kippt
-
-- Mit dem Kuvert fällt Susanne. Die Überweisung allein ist dafür zu wenig: „Eine Spende, liebe Leute."
-- Kommt heraus, dass sie denselben Sitz dreimal versprochen hat, wenden sich die Haidachers gegen sie.
-
-## Offene Fragen
-
-- ~~An welchem Tag kommt Max?~~ Entschieden: Tag 11, seine Aufnahme (#157).
-- Stimmt Lichtenau dafür oder enthält er sich? Hier steht Enthaltung, damit er sauber bleibt.
+## Hintergrund, der im Spiel nicht vorkommt
+- Im Umschlag waren 5.000 €, das Klettergerüst hat 18.000 € gekostet.
+- Der Platz war für Notfälle gedacht. Beworben hat sich auch eine alleinerziehende Mutter aus Pradl, und die ist abgelehnt worden.
+- Maria Kofler hat Susanne schon 2025 auf einen Platz angesprochen, der plötzlich frei war.
+- Fabian hat gesehen, wie Susanne das Geld gezählt hat.
