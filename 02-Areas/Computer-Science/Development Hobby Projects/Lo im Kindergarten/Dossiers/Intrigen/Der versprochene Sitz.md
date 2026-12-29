@@ -1,56 +1,34 @@
 ---
 typ: intrige
-beteiligte: ["[[Susanne Pichler]]", "[[Angela Schrute]]", "[[Dwight Schrute]]", "[[Manni Plattner]]", "[[Hannes Haidacher]]", "[[Evelyn Haidacher]]", "[[Lisa]]", "[[Hannah]]", "[[Max]]"]
+beteiligte: ["[[Susanne Pichler]]", "[[Evelyn Haidacher]]", "[[Hannes Haidacher]]", "[[Angela Schrute]]", "[[Dwight Schrute]]", "[[Lisa]]", "[[Max]]", "[[Manni Plattner]]"]
 zeit: läuft
-stand: 2026-10-05
+stand: 2026-12-29
 ---
-
 # Der versprochene Sitz
-
-> „Der nächste freie Sitz gehört euch." Gesagt dreimal, zu drei Familien.
+> Susanne hat denselben Sitz im Council of Parents® zwei Familien versprochen. Beide zahlen dafür.
 
 ## Was läuft
+Im Council® gibt es sieben Sitze, und alle sind besetzt. Den nächsten freien hat Susanne den Haidachers versprochen und den Schrutes auch. Die Haidachers danken es ihr mit Wellness und Catering, die Schrutes mit Spenden an ihre Stiftung. Wer den Sitz am Ende wirklich bekommt, ist ihr egal: „Das ist halt Politik. Ich halt mir alle Türen offen.“
 
-- **Die Schrutes:** „Ihr gehört zu uns. Der nächste freie Sitz." Susanne braucht ihr Geld und Angelas Ansehen an der Klinik. Nach dem Versprechen spenden sie rund 3.000 € an die Pichler-Stiftung. (Vorschlag)
-- **Die Plattners:** „Rehabilitierung, Manni, und der nächste freie Sitz." Susanne braucht seine Wut auf Timotheus.
-- **Die Haidachers:** Sie haben für den Platz gezahlt, und den Sitz gab es obendrauf versprochen. Susanne braucht ihr Schweigen. Siehe [[Der zwölfte Platz]].
-- **Keiner der drei weiß von den anderen.** Alle drei halten zum Pichler-Lager, ohne Stimme, aber mit Hoffnung.
+Der Gruber macht es nicht besser. Er hat dem Plattner einen Sitz versprochen, den er ihm nie geben will. Siehe [[Das Loch in der Kassa]].
 
-## Wann ein Sitz frei wird
+## Wer was weiß
+| Wer | weiß |
+|---|---|
+| [[Susanne Pichler]] | dass sie ihn doppelt versprochen hat |
+| [[Lisa]] | dass ihre Eltern bald mitmachen dürfen. Sie hofft, dass die Mama dann öfter da ist. |
+| [[Max]] | dass seine Mama nächstes Jahr hineinkommt |
+| [[Evelyn Haidacher]] | nur von ihrem eigenen Versprechen, das Kostüm ist schon gekauft |
+| [[Angela Schrute]] und [[Dwight Schrute]] | nur von ihrem eigenen |
+| [[Manni Plattner]] | dass Susanne mehreren Familien denselben Sitz versprochen hat |
 
-- **Regulär im Sommer 2027,** wenn die Vorschulkinder gehen. Die Schrutes und die Plattners haben ein jüngeres Kind in der Krippe, das im Herbst 2027 nachkommt. Für sie ist der Sitz also etwas wert.
-- **Wer nicht warten will, braucht einen Skandal:** einen enttarnten Verräter, eine Familie, die sich trennt. Darum hören die Familien draußen genau hin.
+## Wie Lo dahinterkommt
+Lisa und Max erzählen ihr beide dasselbe. Am Herbstfest gibt Evelyn selbst damit an.
 
-## Wer weiß was
+## Was daraus wird
+- **Evelyn vertraut Lo noch nicht:** Sie glaubt ihr nicht, weil die Susi ihre Freundin ist.
+- **Evelyn vertraut ihr:** Sie ruft Angela an. Angela zieht die Spenden zurück und faltet aus Susannes Brief ein Papierschiff für Lisa. Hannes verlangt bei der Hauptversammlung sein Schmiergeld zurück, und damit kommt auch [[Der zwölfte Platz]] heraus.
+- **Lo stellt Susanne zur Rede:** Susanne gibt es zu und zuckt mit den Schultern.
 
-| Wer | weiß | verbirgt | will |
-|---|---|---|---|
-| [[Susanne Pichler]] | alle drei Versprechen | jedes vor den anderen | Treue ohne Stimmrecht |
-| Schrute | nur ihr eigenes | dass sie darum gebettelt haben | dazugehören, noch dieses Jahr |
-| [[Manni Plattner]] | nur sein eigenes | — | Rehabilitierung und den Sitz |
-| Haidacher | nur ihr eigenes | was es gekostet hat | den Sitz, und Max' Platz behalten |
-
-## Wie es herauskommen kann
-
-- **Beim Abholen, an der Garderobe:** Zwei der Familien reden miteinander, und eine sagt „wenn wir dann im Council sind".
-- **Die Kinder:**
-  - Lisa: „Mama sagt, wir kommen bald in den Council."
-    - **Im Spiel (#161):** ein Anvertrauen auf `wochenende` (Fact `versprechen`). Die gewöhnliche Reaktion dort verrät `dienst` („Am Wochenende hatte Mama Dienst. Papa war bei den Rüben."); ab `confideThreshold`, wenn Lo das kennt, sagt sie: „Jassis Mama hat gesagt, wir dürfen bald im Council® mitmachen." (Platzhalter) Ihr Wort ist „bald mitmachen", Hannahs „zurück". Wer Lisa vernachlässigt, hört es von ihr nie.
-  - Max: „Mei Papa kriagt an Sitz."
-    - **Im Spiel (#165):** Es ist die Mama, nicht der Papa: Evelyn will den Sitz, Hannes will ihn nur für sie. Ein gewöhnliches Reveal auf `essen` (Fact `sitz`), ohne Hürde, und die Zeile nennt die Jassi-Mama: „Beim Abendessen hat d'Mama gsagt, nächstes Jahr kimmt sie in den Council. Des hat ihr d'Jassi-Mama versprochen." (Platzhalter) Max ist erst ab Tag 11 da, aber sein Weg hinein ist offen; sein Anvertrauen ist das Kuvert ([[Der zwölfte Platz]]).
-  - Hannah: „Der Papa kriegt seinen Sitz zurück."
-    - **Im Spiel (#163):** Talk Papas Bank, ihr eigenes Topic, das Talk Tiere freischaltet. Es ist ein gewöhnliches Reveal, kein Anvertrauen (Fact `sitz`), und die Zeile nennt die Jassi-Mama: „Aber er kriegt sein Sitz eh zruck, hat die Jassi-Mama versprochen." Hannah ist damit der leichte Weg hinein; Lisas und Max' Zeile dürfen hinter einem Anvertrauen liegen.
-  - Alle drei im selben Sandkasten. (Vorschlag)
-- **Lo** hört es von allen drei Kindern und zählt eins und eins zusammen.
-
-## Wenn die drei es erfahren
-
-- Sie haben keine Stimme, aber Geld, Zungen und Kinder im Kindergarten.
-- **Die Schrutes** ziehen ihr Geld und ihr Ansehen ab. In der Klinik wird geredet.
-- **Manni Plattner** hört auf, für Susanne zu hassen, und redet über das, was er über die Kassa weiß. Das schadet beiden Lagern.
-- **Die Haidachers** wollen ihr Geld zurück, und dann kommt das Kuvert ans Licht.
-- **In der Hauptversammlung** dürfen sie reden. Siehe [[Die Hauptversammlung]], die Revolte.
-
-## Offene Fragen
-
-- **Hintergrund, kein Antrieb:** Im Sommer 2027 gehen die meisten Vorschulkinder, und mit ihnen viele Sitze. Die Geschichte dreht sich nicht darum.
+## Offen
+- Im alten Dossier hat Susanne auch den Plattners einen Sitz versprochen. In den neuen Texten kommt deren Versprechen vom Gruber. Hier steht nur noch das vom Gruber.

@@ -1,86 +1,60 @@
 ---
 typ: elternteil
 familie: ["[[Leopold]]"]
-im_spiel: false
+im_spiel: true
 council: vorstand
 sitz: true
 funktion: schriftführer
 lager: gruber
 ---
 # Ferdinand Lichtenau
-> Notar, Schriftführer, ehemals Graf. Schreibt auf, was sein soll, und lässt weg, was nicht bleiben darf. (guter Satz, oder?)
+> Leopolds Papa, Notar, Schriftführer, ehemals Graf. Schreibt auf, was sein soll, und lässt weg, was nicht bleiben darf. (guter Satz, oder?)
 
 Name ist Anspielung auf Peter Ruml von Lichtenau.
+
 ## Eckdaten
-- **Alter:** 56, geboren 1970.
-- **Beruf:** Dr. iur., öffentlicher Notar. Notariat im Saggen.
-  - **(#160)** Das Notariat liegt im Erdgeschoss der Villa Lichtenau, die Familie wohnt darüber.
-- **Wohnen:** Villa Lichtenau im Saggen. Seit Generationen in der Familie, schuldenfrei.
-- **Herkunft:** Tiroler Adel, bis 1919 Grafen von Lichtenau. Altes Geld, intaktes und stilles Vermögen.
-- **Familie:** Frau Elisabeth, geboren 1982, Kinderärztin, ohne eigene Notiz. Leopold ist ihr einziges Kind, ein spätes.
-- **Allergien:** keine bekannt.
-- **Stimme:** leise, gewählt, Hochdeutsch mit Innsbrucker Färbung. Hebt sie nie. „Das nehme ich zu Protokoll..." (ob ers dann echt aufschreibt, naja, wer weiß des schon...)
+- **Alter:** 56, geboren 1970
+- **Beruf:** Dr. iur., Notar. Die Kanzlei ist im Erdgeschoss der Villa Lichtenau im Saggen, die Familie wohnt darüber.
+- **Herkunft:** Tiroler Adel, bis 1919 Grafen von Lichtenau
+- **Familie:** Seine Frau Elisabeth ist Kinderärztin. Leopold ist ihr einziges Kind.
+- **Im Council®:** Schriftführer, seine Stimme zählt 2
+- **Bringt und holt:** Er bringt Leopold jeden Tag um Punkt sieben und holt ihn um 15:15 Uhr.
+- **Spricht:** Hochdeutsch und per Sie, auch mit seinem Sohn, den er „Herr Leopold“ nennt. „Das nehme ich zu Protokoll..." (ob ers dann echt aufschreibt, naja, wer weiß des schon...)
+- **Aussehen:** Anzug, Krawatte, bei jedem Wetter ein Schirm. Das zur Gelfrisur skulptierte Resthaar trotzt auch stärkerem Föhn.
 
-## Kanon
-- Noch nicht im Spiel. Quelle: Besetzung und Grilling vom 30.09.2026.
-- Sway in der Lore 2. Im Spiel keine Parent-Zeile.
+## Wer er ist
+Dr. Lichtenau hat gern alles in Ordnung. Grüßt Lo mit bestimmten Händedruck, liest die Hausordnung und schreibt seine Protokolle mit LaTeX statt Word. Wenn er sich auf der Tagesordnung vertippt, druckt er sie für alle noch einmal aus. Am Montag geht er gern arbeiten.
 
-## Geplant (#156)
-Entschieden im Grilling am 2026-10-20.
-- **Parent-Zeile:** id `ferdinand_lichtenau`, Kind `leopold`, Name „Dr. Ferdinand Lichtenau", Sway 2. Sie kommt mit Leopolds Profil (#160), weil der Loader keinen Parent ohne Kind annimmt.
-- **Name:** Titel und Vorname wie bei den beiden Köpfen, denn er sitzt im Vorstand. Nur „Dr.", kein „iur." und kein „von": das Gegenstück zum titelgestapelten „Dipl.-Ing. Dr. Timotheus v. Gruber".
-- **Sway folgt dem Platz im Elternrat:** die Köpfe 3, Kassierin und Schriftführer 2, die Mitglieder 1, die Familien draußen 0,5. Sway ist kein Stimmrecht.
-- **Kein Patron**, vorerst. Er will den Sturz der Vorständin, ohne selbst sichtbar zu sein, und ein Angebot an Lo wäre sichtbar.
-- **Nachrichten:** Mit der Zeile ist er nach fr-012 (1b) ein möglicher Absender. Ob und was er schreibt, ist ein fr-012-Strang und noch offen. Der Ton liegt nahe: „Das nehme ich zu Protokoll."
-- **Lager:** in keiner Zeile, nirgends gezeigt.
+Um Leopold macht er sich Sorgen, weil der mit anderen Kindern so schwer zurechtkommt. Das Gutachten, wonach Leopold noch nicht schulreif ist, findet er voreilig. Froh ist er trotzdem, dass der Bub noch ein Jahr im Kindergarten bleibt. An heißen Wochenenden gehen die zwei im Inn baden, und auf dem Heimweg vom Museum hält er den Schirm über Leopold und wird selbst nass.
 
-## Oberfläche
-- Bringt Leopold jeden Tag um sieben, wenn das Gartentor aufgeht. Auf die Minute genau, ohne Ausnahme.
-- Anzug, Krawatte, Schirm, das zur Gelfrisur skulptierte Resthaar trotzt auch stärkerem Föhn.
-- Grüßt Lo mit bestimmten Händedruck und „Grüß Gott". Duzt niemanden, auch nicht seinen Sohn (Vorschlag, nicht sicher).
-- Der einzige Vater, der die Hausordnung gelesen hat. Zitiert sie.
-- Seine Protokolle kommen getippt, nummeriert, mit Inhaltsverzeichnis. LaTeX statt Word.
-- Sitzt im Vorstand neben Timotheus und stimmt mit ihm, ohne Kommentar.
+Mit Feminismus hat er kein Problem. Er findet auch, dass man das Patriarchat bekämpfen muss. An Susanne stört ihn, dass sie sich nicht an die Tagesordnung hält und über alles redet, nur nicht über den Kindergarten. Von ihrem Schmiergeld weiß er nichts.
 
-## Entdeckbar
-- **Einst Adel:** Leopold erzählt es beim Thema Weltkrieg. „Wir waren Grafen. Dann kam der dritte April 1919."
-- **Die Runde:** Leopold plaudert. „Donnerstags darf ich nicht ins Büro vom Papa. Da ist der Herr Baron da, und die Frau Steuerberaterin. Sie trinken den Sherry vom Urgroßvater."
-  - **(#160)** Die Wortlaute von „Einst Adel" und „Die Runde" stehen jetzt in Leopolds Kid-Profil: die Grafen im Haufen seines Weltkriegs-Themas, die Runde beim Essen. Er sagt „der Herr Gruber", nie „Baron". Bei hohem Vertrauen kommt die „Steuerberatung" danach dazu, siehe [[Onkel Timo]].
-- **Das Protokoll:** Wer im November 2024 im Council saß, weiß, wer „Buchungsfehler" geschrieben hat. Möglicher Weg: Hannah Plattners Tischgespräche (Vorschlag).
-- **Die Verachtung:** Leopold wiederholt den Satz vom Abendessen. „Ein Freiherr ist eh nur ein besserer Bauer. Sagt der Papa."
+Herr von Gruber ist ein enger Freund. Den Titel hält er ihm aber vor, weil seine eigene Familie ihren 1919 abgelegt hat, wie es das Gesetz verlangt.
 
-## Verborgen
-- Verachtet Timotheus. Ein Freiherr, der den Titel führt, ist ihm peinlicher als jeder Bürgerliche.
-- Verachtet Susanne noch mehr. „Eine Krämerstochter mit Parolen." Lieber ein peinlicher Freiherr als die.
-- Hat das Loch in der Kassa nicht aus Freundschaft zugedeckt. Er wollte etwas gegen Timotheus in der Hand haben. Wer das Protokoll schreibt, schreibt die Geschichte.
-- Die Runde führt offiziell kein Protokoll. Ferdinand führt trotzdem eines. Handschriftlich, datiert, im Tresor des Notariats. Als Versicherung.
-- Weiß von Verena und Timotheus, seit dem zweiten Donnerstag. Findet es geschmacklos. Sagt nichts.
-  - **(#160)** Es geschieht unter seinem Dach: Nach der Runde bleiben die beiden im Besprechungszimmer und sperren ab. Er geht hinauf und duldet es aus Standesdisziplin. Dass sein Sohn es bis in den ersten Stock hört, weiß er nicht.
-- Traut Thomas Eder nicht. „Der Bauleiter" trinkt Bier statt Sherry und redet zu viel.
-- Die Ablehnung von Leopolds Einschulung trifft ihn mehr, als er zugibt. Er hält die Schulbehörde für mittelmäßig. Elisabeth hält den Buben für einsam. Darüber streiten sie nicht, sie schweigen.
+## Im Spiel
+- **Der Titel:** Er erklärt Lo selbst, dass „von“ verboten ist, und überlässt ihr, was sie damit macht.
+- **Die Donnerstage:** Was in seiner Kanzlei passiert, nimmt er nicht zu Protokoll. Er erwähnt nur, dass wer seinen Sherry in den Gummibaum geschüttet hat.
+- **Das falsche Gutachten:** Redet Herr Plattner bei der Hauptversammlung, erfährt Dr. Lichtenau, wofür die 8.000 € wirklich verrechnet worden sind. Die Gartenhütte war geplant, ein Gutachten hat der Council® aber nie beschlossen. Er ist enttäuscht und enthält sich, obwohl der Gruber sein Freund ist.
+- **Als Vorstand:** Hat Susanne öffentlich gemacht, dass der Gruber den Titel nicht führen darf, legt er seinem Freund in der Pause nahe, den Weg freizumachen. Dann kann er selbst gewinnen.
 
-## Motive
-- **Will:** Ordnung. Diskretion. Einen Vorstand, der standesgemäß ist. Susanne weg. Leopold im nächsten Herbst in der besten Schule der Stadt.
-- **Fürchtet:** Öffentlichkeit. Dass das geschönte Protokoll bekannt wird. Für einen Notar ist so etwas das Ende, bei der Kammer und in der Stadt.
-- **Würde nie:** den Titel führen. Laut werden. Einen der Seinen öffentlich fallen lassen, auch nicht Timotheus.
+## Hintergrund, der im Spiel nicht vorkommt
+- Elisabeth Lichtenau war beim Frühlingsfest und hat Mira den Adrenalin-Pen gesetzt, bis der Notarzt da war.
 
 ## Beziehungen
-- [[Timotheus von Gruber]]: hat ihn in den Council geholt. Öffentlich gestützt, privat verachtet.
-- [[Susanne Pichler]]: der Gegner. Er hält sie für eine Aufsteigerin ohne Aufstieg.
-- [[Verena Holzknecht]]: Mitverschwörerin. Er weiß von der Affäre und hält sie für ein Risiko.
-- [[Thomas Eder]]: der Neue in der Runde. Zu laut, zu abhängig, zu leicht zu drehen.
-- [[Leopold]]: sein Sohn. Stolz, den er nicht zeigen kann.
-- [[Amelie von Gruber]]: begegnen sich auf Empfängen. Sie verstehen sich ohne Worte, zwei Leute aus altem Haus.
+- **[[Leopold]]:** sein Sohn. Dass Leopold im Stiegenhaus den Radetzkymarsch pfeift, verstößt gegen die Hausordnung. Er bringt es nicht übers Herz, es ihm zu verbieten.
+- **[[Timotheus von Gruber]]:** ein enger Freund, der ihm den Betrug verschwiegen hat. Beide wissen, dass er ihn nie gedeckt hätte.
+- **[[Susanne Pichler]]:** will er kein weiteres Jahr als Vorständin erleben.
+- **[[Thomas Eder]]:** Gast in der Runde. Der Gummibaum steht seit ihm schief.
+- **[[Luggi Kirchler]]:** Gast in der Runde. Danach bleibt er mit dem Gruber im Besprechungszimmer.
+- **[[Hannes Haidacher]] und [[Evelyn Haidacher]]:** Er bezweifelt, dass die Aufnahme von Max rechtens war.
 
 ## Intrigen
-- [[Das Loch in der Kassa]]: **weiß** alles. **Verbirgt**, dass er „Buchungsfehler" wider besseres Wissen geschrieben hat. **Will** den Hebel gegen Timotheus behalten.
-- [[Die Runde]]: Gastgeber. **Verbirgt** sein privates Protokoll im Tresor. **Will** den Sturz der Vorständin, ohne selbst sichtbar zu sein.
-- [[Freiherr von]]: **weiß**, dass Timotheus gegen das Gesetz verstößt. Sagt es nur am eigenen Tisch. **Ahnt nicht**, dass Leopold es weitererzählt.
-- [[Onkel Timo]]: **weiß** es. Schweigt aus Standesdisziplin.
-- [[Hochbegabt]]: **will** nicht, dass Susanne für Jassi eine Förderung durchsetzt, während sein Sohn übergangen wurde.
-- [[Die Hauptversammlung]]: eine sichere Gruber-Stimme. Als Schriftführer führt er das Protokoll der Abwahl.
+- [[Die Runde]]: Sie findet bei ihm im Notariat statt.
+- [[Freiherr von]]: Er kennt das Gesetz und hält sich daran.
+- [[Das Loch in der Kassa]]: Er weiß nichts vom Betrug, bis der Plattner redet.
+- [[Onkel Timo]]: Leopold hört die „Physiotherapie“ hinter versperrter Tür.
+- [[Hochbegabt]]: Sein Sohn ist nachweislich gescheit und bekommt trotzdem keinen Platz in der Schule.
+- [[Die Hauptversammlung]]: Er führt das Protokoll und stimmt für den Gruber, solange er nichts vom Gutachten weiß.
 
-## Offene Fragen
-- Woher kommt das alte Geld? Vorschlag: ein Forstgut im Oberland, verpachtet.
-- (geteilt, übernommen) War Elisabeth beim Frühlingsfest am 22. Mai? Vorschlag: Sie hat Mira den Adrenalin-Pen gegeben, bis der Notarzt kam, und gesehen, wessen Torte es war. Das würde [[Die Nusstorte]] einen Zeugen im Gruber-Lager geben.
-- Lässt er Timotheus fallen, wenn der Titel öffentlich wird? Die Standesdisziplin gegen die Blamage.
+## Offen
+- In der alten Fassung hat er den Gruber heimlich verachtet („Ein Freiherr ist eh nur ein besserer Bauer“), im Protokoll einen „Buchungsfehler“ erfunden und ein Geheimprotokoll der Runde im Tresor gehabt. Das passt nicht mehr zu ihm, weil er mit dem Gruber befreundet ist und Betrug nie decken würde.

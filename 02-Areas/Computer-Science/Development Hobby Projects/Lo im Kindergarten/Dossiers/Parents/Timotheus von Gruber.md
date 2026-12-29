@@ -4,99 +4,63 @@ familie: ["[[Amelie von Gruber]]", "[[Nici]]"]
 im_spiel: true
 council: vorstand
 sitz: true
-funktion: vize
+funktion: vizepräsident
 lager: gruber
 ---
 # Timotheus von Gruber
-> Vizepräsident des Council of Parents®: ein Freiherr, der den Titel nicht mehr tragen darf, und ein Statiker, dem das eigene Haus einstürzt.
+> Nicis Papa, Vizepräsident des Council of Parents® und bankrott. Er will Susanne den Vorsitz abnehmen und besticht dafür die Pädagogin.
 
 ## Eckdaten
-- **Alter:** 52, Jahrgang 1974.
-- **Beruf:** Dipl.-Ing. Dr. techn., Ziviltechniker für Statik. Das Büro ist im Erdgeschoss der Villa.
-- **Wohnen:** Beletage der Gruber-Villa im Saggen, gebaut 1896 von Anton Freiherr von Gruber.
-- **Herkunft:**
-  - Alte Tiroler Linie, Freiherren von Gruber.
-  - Der Titel ist seit 1919 abgeschafft. Er schreibt das „v." trotzdem, auf jedes Briefpapier.
-  - **Mit Absicht (#160):** Er weiß, dass er das Gesetz bricht. Er hält es für falsch und den Titel für verdient, und er ist stolz darauf.
-- **Allergien:** keine.
-- **Stimme:** förmlich, Sie, Genitiv, lange Sätze. Nie ein Dialektwort, außer wenn er wütend wird. Dann kommt der Innsbrucker durch.
-  - „Ich darf Sie ersuchen, diese Angelegenheit mit der gebotenen Diskretion zu behandeln."
+- **Alter:** 52, Jahrgang 1974
+- **Beruf:** Dipl.-Ing. Dr. techn., Ziviltechniker für Statik mit eigenem Büro im Erdgeschoss der Villa
+- **Wohnt:** in der Beletage der Gruber-Villa im Saggen, die sein Vorfahr Anton Freiherr von Gruber 1896 gebaut hat
+- **Im Council®:** Vizepräsident, seine Stimme zählt 3
+- **Bringt und holt:** Er holt Nici jeden Tag um 15:50 Uhr ab.
+- **Spricht:** förmlich und in langen Sätzen. Er siezt alle, sagt „verehrte Frau Lo“ und „selbstredend“. Dialekt redet er nur, wenn er die Beherrschung verliert: „Ja, spinnts ihr ez komplett?!“
 
-## Kanon
-- **Parent-Zeile `timotheus_v_gruber`:** Kind `nici`, Name „Dipl.-Ing. Dr. Timotheus v. Gruber", `canBePatron: true`.
-- **Sway:** 3, in den Daten und in der Lore (seit #117, 5.10.2026).
-- **`patron.offer.timotheus`** (Platzhalter), Tag 3:
-  - „Vizepräsident des Council of Parents®"
-  - „Engagement in diesem Haus angemessen honoriert"
-  - „Diskretion setze ich voraus, Loyalität ebenso."
-  - „Mit vorzüglicher Hochachtung"
-- **Patronage:** acceptBonus 40, Geduld 3, noch keine Aufgaben.
-- **Ein Patron zur Zeit:** Hat Lo Susanne angenommen, bleibt sein Annehmen tot. „Du arbeitest schon für wen anderen."
+## Wer er ist
+Herr von Gruber kommt aus einer Familie, die einmal Titel, Geld und Einfluss gehabt hat. Den Titel hat 1919 die Republik abgeschafft, das Geld ist ihm selbst ausgegangen. Das „von“ führt er trotzdem weiter. Er unterschreibt damit und stellt sich jedem so vor, obwohl er genau weiß, dass es verboten ist. Das Gesetz hält er für falsch, und er ist stolz auf den Vorfahren, der den Kindergarten gebaut hat.
 
-## Oberfläche
-- Korrekt, kühl, Maßanzug, Siegelring mit Wappen.
-- Siezt Lo. Siezt auch die anderen Eltern, sogar die, die er duzen dürfte.
-- Holt Nici pünktlich ab und fragt nie, wie der Tag war.
-- Sagt „das Haus". Man weiß nie, ob er den Kindergarten meint oder die Villa.
-- An Tag 3 schreibt er Lo: Anerkennung gegen Loyalität.
+Seine Rechnungen zahlt er schon länger nicht mehr. Dem Eder schuldet er zwei Monatslöhne, dem Kirchmair die ganze Heizung, und der Exekutor hat ein Pickerl auf den großen Kasten geklebt. Er hat dann ein Tischtuch darübergehängt. Die Ahnenbilder sind angeblich „zum Putzen in Wien“.
 
-## Entdeckbar
-- **Der Titel ist verboten.** Leopold erzählt es Lo im Talk, irgendwo zwischen Weltkrieg und Habsburg. Lo kann es Susanne stecken, oder Frau Hofer.
-- **Er ist pleite.**
-  - Nicis Steine heißen wie die Ahnen, deren Bilder verschwinden (Talk: Steinsammlung).
-  - Matteo weiß, wann „der Mann mit den Pickerln" kommt.
-- **Affäre mit Verena.** Felix sagt „Onkel Timo" zu ihm, weil er so oft da ist.
-- **Die Kassa.** Hannah wiederholt Wort für Wort, was Manni Plattner über den „Herrn Baron" sagt.
-- **Schulden beim Installateur.** Valentina: „Der Baron zahlt nit." (Vorschlag)
-- **Die Runde.** Donnerstags brennt im Notariat Lichtenau lang Licht. Der Weg ins Spiel ist offen.
+Nici hat er wirklich gern, das merkt man ihm auch an. Er geht mit ihr zu Fuß heim und trägt ihre Steine im Mantel, bis das Futter ein Loch hat. Wenn sie ihm einmal keinen Stein zeigt, macht er sich Sorgen. Gegen alle anderen kann er sehr unangenehm werden. Er bleibt dabei höflich, und gerade deshalb fürchtet sich der Eder vor ihm.
 
-## Verborgen
-- **Das Geld ist weg.**
-  - Die Villa ist bis unters Dach belehnt, und die Bank wird ungeduldig.
-  - Das Büro hat seit 2023 keinen großen Auftrag mehr. Die Jungen rechnen Statik mit Software, billiger.
-- **Die Ahnen gehen einzeln.** Herbert ging im Frühjahr nach Wien. An dem Tag hat er im Büro geschlafen.
-- **Die Kassa 2024:** 8.000 € aus der Vereinskassa. Er hat Plattner hängen lassen und schaut ihn seitdem nicht mehr an.
-- **Die Belege:** Durch Verenas Kopien weiß er von Susannes Umschlag. Er hebt die Belege für die Hauptversammlung auf.
-- **Amelie:** Er glaubt, sie weiß nichts von Verena.
-- **Nici:** Er liebt sie und kann es nicht zeigen. Er weiß nicht, dass sie ihre Steine nach den Ahnen benennt. Es würde ihn zerreißen.
-- **Thomas Eder:** Er zahlt ihn zu spät und verspricht ihm dafür eine Juniorpartnerschaft, „sobald sich die Lage bessert". (Vorschlag)
+## Im Spiel
+- **Sein Angebot:** Am 23. September bietet er Lo 40 € und nennt das „Anerkennung“. Nimmt sie es an, arbeitet sie für ihn und trägt ihm Geheimnisse zu. Lehnt sie ab oder überlegt sie, kommt er in den Wochen danach wieder und zahlt mehr.
+- **Als Auftraggeber:** Er bezahlt Lo fürs Schweigen und für kleine Gemeinheiten gegen Kinder aus dem anderen Lager. Lässt sie ihn zu oft hängen, beschwert er sich beim Council®.
+- **Das Herbstfest:** Er richtet es am 16. Oktober im Garten aus, so wie früher sein Großvater. Wenn Nici dort Susannes Erdbeertorte isst, erstickt sie fast vor allen Gästen.
+- **Die Hauptversammlung:** Er stellt sich selbst zur Wahl, telefoniert vorher alle Mitglieder ab und will Susanne nach der Rechnung für das Klettergerüst fragen. Greift Lo nicht ein, gewinnt er 4:3.
+- **Wenn ihn wer erpresst oder verrät:** Erfährt er von Lo, dass der Eder samstags bei der Brunner ist, droht er ihm an der Garderobe. Kennt er den Plan mit der Torte, verzeiht er Lo sogar, dass sie Geld von Susanne genommen hat.
 
-## Motive
-- **Will:** den Vorsitz. Nicht aus Ehrgeiz: Der Vorsitz ist das Letzte, was noch nach Gruber aussieht. Dazu den Zugriff aufs Vereinsgeld, bis die Bank Ruhe gibt.
-- **Fürchtet:**
-  - dass die Villa fällt, bevor Nici groß ist
-  - dass es jemand merkt, bevor er gewonnen hat
-- **Würde nie:**
-  - das „v." weglassen
-  - um Hilfe bitten, schon gar nicht Amelies Familie
+## Hintergrund, der im Spiel nicht vorkommt
+- Die Villa ist seit 2019 mit einer Hypothek belastet. Seit 2023 hat das Büro keinen großen Auftrag mehr bekommen.
+- Als Erstes hat er das Porträt von Herbert verkauft, seinem Urgroßvater. Nici hat ihren größten Stein nach ihm benannt.
+- Er würde den zweiten Stock gern als Eigentumswohnung verkaufen. Dafür müsste die Brunner ausziehen.
+- Er glaubt, dass Amelie von Luggi nichts weiß.
 
 ## Beziehungen
-- **[[Amelie von Gruber]]:** Die Ehe ist Fassade. Er glaubt, sie hält still.
-- **[[Nici]]:** Sein Ein und Alles. Er zeigt es mit Pünktlichkeit statt mit Worten.
-- **[[Verena Holzknecht]]:** Geliebte, Steuerberaterin, Maulwurf. Sie kennt seine Zahlen besser als er.
-- **[[Ferdinand Lichtenau]]:** Sein Schriftführer, hält zu ihm. Die Verachtung spürt er nicht, oder er will sie nicht spüren.
-- **[[Thomas Eder]]:** Sein Bauleiter, zu spät bezahlt, mit einem Versprechen gehalten.
-- **[[Katharina Brunner]]:** Mieterin im zweiten Stock. Er hat ihr den Sitz gegeben und traut ihr nicht.
-- **[[Susanne Pichler]]:** Die Gegnerin. Er hält sie für eine Aufsteigerin mit Doppelmoral (und das stimmt ja auch zur Hälfte).
-- **Manni Plattner:** Sein Sündenbock von 2024.
-- **Sepp Kirchmair:** Sein Gläubiger, 14.000 €.
-- **Monika Pixner:** Hausbetreuerin. Er merkt nicht, dass sie alles sieht.
+- **[[Amelie von Gruber]]:** seine Frau. Sie reden wenig, und meistens geht es dabei um Rechnungen.
+- **[[Nici]]:** seine Tochter. Für sie spielt er am Abend sogar die Schnecke Gerti.
+- **[[Luggi Kirchler]]:** seit Jänner seine Affäre. Offiziell behandelt Luggi seinen Rücken.
+- **[[Ferdinand Lichtenau]]:** ein enger Freund. Vom falschen Gutachten hat er ihm nie erzählt, weil Dr. Lichtenau so etwas nie decken würde.
+- **[[Thomas Eder]]:** sein Angestellter. Er zahlt ihn nicht und erwartet trotzdem seine Stimme.
+- **[[Katharina Brunner]]:** seine Mieterin im zweiten Stock. Er hat ihr den Sitz verschafft und ihr seither die Miete erhöht.
+- **[[Susanne Pichler]]:** seine Gegnerin. Er hält sie für eine Aufsteigerin mit Doppelmoral (und das stimmt ja auch zur Hälfte).
+- **[[Manni Plattner]]:** musste 2024 für die 8.000 € den Kopf hinhalten, die Gruber eingesteckt hat.
+- **[[Sepp Kirchmair]]:** wartet seit einem Jahr auf sein Geld.
+- **[[Monika Pixner]]:** seine Haushälterin. Er hat ihr verboten, über Luggis Besuche zu reden.
 
 ## Intrigen
-- **[[Die Villa]]:** Weiß alles, verbirgt alles, will Zeit gewinnen.
-- **[[Onkel Timo]]:** Verbirgt die Affäre vor Amelie (vergeblich) und vor Markus. Will Verenas Belege und ihre Stimme.
-- **[[Das Loch in der Kassa]]:** Weiß es und verbirgt es. Will, dass es beim „Buchungsfehler" bleibt.
-- **[[Freiherr von]]:** Weiß, dass es verboten ist, und hält es für eine Formsache. Will nie darauf angesprochen werden.
-  - **Geändert (#160):** Keine Formsache. Er führt den Titel mit Absicht und aus Stolz, weil er das Gesetz für falsch und den Titel für verdient hält. Will als Freiherr gelten, und dass ihm keiner öffentlich das Gesetz vorhält.
-- **[[Der zwölfte Platz]]:** Weiß von Susannes Umschlag, verbirgt, dass er die Belege hat. Will sie in der Hauptversammlung auf den Tisch legen.
-- **[[Die Nusstorte]]:** Ahnt, dass die Torte von den Pichlers kam, hat aber keinen Beweis. Kommt es heraus, hat er Aigner, und damit seine fünfte Stimme.
-- **[[Die Runde]]:** Sein Kriegsrat, donnerstags.
-- **[[Die Hauptversammlung]]:** Zählt 4:3 und braucht noch eine sichere Stimme.
-- **[[Die Erdbeertorte]]:** Weiß nichts davon. Er richtet das Herbstfest aus und wäre das Ziel (Vorschlag).
+- [[Die Villa]]: Er ist pleite und will nicht, dass es wer merkt.
+- [[Das Loch in der Kassa]]: Er hat dem Verein ein erfundenes Gutachten verrechnet.
+- [[Onkel Timo]]: Er betrügt Amelie mit Luggi.
+- [[Freiherr von]]: Er führt einen verbotenen Titel.
+- [[Die Runde]]: Donnerstags plant er im Notariat Susannes Abwahl.
+- [[Der zwölfte Platz]]: Er vermutet, dass Susanne geschmiert worden ist, kann es aber nicht beweisen.
+- [[Die Nusstorte]]: Er hat Susanne von Anfang an in Verdacht gehabt.
+- [[Die Erdbeertorte]]: Seine Tochter ist das Opfer, und ihn will Susanne damit blamieren.
+- [[Samstage]]: Damit kann er den Eder unter Druck setzen.
+- [[Die Hauptversammlung]]: Er will Vorstand werden.
 
-## Offene Fragen
-- **Brief:** `patron.offer.timotheus` ist ein Platzhalter, der Ton passt aber schon.
-- **(geteilt, übernommen)** Wofür waren die 8.000 € im Herbst 2024? Vorschlag: Grundsteuer und ein Anwalt gegen die Bank.
-- **(geteilt, übernommen)** Woher kommen die 14.000 € Schulden bei Kirchmair? Vorschlag: die neue Heizung der Villa, 2025.
-- **(geteilt, übernommen)** Wofür will er Brunners Wohnung? Vorschlag: um den zweiten Stock als Eigentumswohnung zu verkaufen.
-- **(geteilt, übernommen)** Thomas Eder wird eine Juniorpartnerschaft im Büro versprochen. (Vorschlag)
+## Offen
+- Wofür hat er die 8.000 € gebraucht? In der alten Fassung standen die Grundsteuer und ein Anwalt gegen die Bank.
