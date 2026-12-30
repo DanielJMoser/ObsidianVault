@@ -45,7 +45,8 @@
               "title": "New tab"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -224,8 +225,9 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "971c888e49b69481",
+  "active": "b846b325910f69d1",
   "lastOpenFiles": [
+    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Parents/Hannes Haidacher.md",
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Umfeld/Daniel.md",
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Intrigen/Der versprochene Sitz.md",
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Intrigen/Das WG-Jahr.md",
@@ -251,7 +253,6 @@
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Parents/Timotheus von Gruber.md",
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Parents/Thomas Eder.md",
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Parents/Susanne Pichler.md",
-    "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Parents/Sepp Kirchmair.md",
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Resources/apored-172788.jpg",
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Resources/Podrick.jpg",
     "02-Areas/Computer-Science/Development Hobby Projects/Lo im Kindergarten/Dossiers/Umfeld",
