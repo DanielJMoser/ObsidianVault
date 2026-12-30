@@ -1,51 +1,36 @@
 ---
 typ: intrige
-beteiligte: ["[[Timotheus von Gruber]]", "[[Ferdinand Lichtenau]]", "[[Susanne Pichler]]", "[[Verena Holzknecht]]", "[[Hannah]]"]
+beteiligte: ["[[Timotheus von Gruber]]", "[[Manni Plattner]]", "[[Ferdinand Lichtenau]]", "[[Hannah]]", "[[Nici]]"]
 zeit: vergangen
-stand: 2026-09-30
+stand: 2026-12-29
 ---
-
 # Das Loch in der Kassa
-
 > Ein Statikgutachten für eine Gartenhütte, die dann nie gebaut wurde...
 
 ## Was war
+Im Herbst 2024 war im Kindergarten wirklich eine Gartenhütte geplant. Herr von Gruber hat dem Verein dafür ein Statikgutachten über 8.000 € verrechnet. Der Council of Parents® hat so ein Gutachten nie beschlossen, und gemacht hat es auch niemand. Der Kassier, Herr Plattner, hat ihm das Geld bar aus der Vereinskassa gegeben, zweimal nachgezählt, ohne nach dem Gutachten zu fragen.
 
-- **Herbst 2024:** Timotheus stellt dem Verein 8.000 € in Rechnung. „Statikgutachten Gartenhütte." Gebaut wurde die Gartenhütte nie.
-- **Die Zahlung:** Kassier Manni Plattner zahlt sie auf Vorschuss, weil der Vizepräsident drängt. Timotheus braucht das Geld für die Grundsteuer und einen Anwalt gegen die Bank.
-- **November 2024, Hauptversammlung:**
-  - Die zwei Rechnungsprüfer finden kein Gutachten. Timotheus sagt: „In Arbeit."
-  - Plattner hat unterschrieben, also fliegt Plattner. Er tritt zurück, und der Council wirft die Familie hinaus.
-  - Der Vorsitz ist frei, weil die alte Vorständin mit ihrem Vorschulkind gegangen ist. Timotheus wollte ihn, aber er stand zu nah am Loch. Im Chaos gewinnt die „saubere Neue": Susanne. Das ist Timotheus' alter Groll.
-  - Susanne lässt Plattners Sturz geschehen und bekommt so eine Kassierin von ihr: Verena.
-- **Februar 2025:** Timotheus überweist die 8.000 € still zurück, „Gutachten storniert". Lichtenau protokolliert: „Buchungsfehler, bereinigt."
+Als das Geld gefehlt hat, war die Rechnung verschwunden. Der Gruber hat dem Plattner gedroht: Nimmt er die Schuld nicht auf sich, erzählt er in ganz Innsbruck, dass der Plattner alles im Laufhaus ausgegeben hat und einen Achselfetisch hat. Gleichzeitig hat er ihm versprochen, dass er seinen Sitz nach der nächsten Wahl zurückbekommt. Der Plattner hat geschwiegen und seinen Sitz verloren.
 
-## Wer weiß was
+Bei der Hauptversammlung danach ist Susanne Vorständin geworden, nicht der Gruber.
 
-| Wer | weiß | verbirgt | will |
-|---|---|---|---|
-| [[Timotheus von Gruber]] | alles | alles | dass es begraben bleibt |
-| [[Ferdinand Lichtenau]] | alles. Er hat das Protokoll geschrieben. | dass er es geschönt hat | Ruhe. Er verachtet Timotheus dafür und schweigt aus Standesgründen. |
-| [[Susanne Pichler]] | ahnt es und hat es zugelassen | ihren Anteil | eine Karte, die sie ausspielen kann |
-| [[Verena Holzknecht]] | Als seine Steuerberaterin hat sie die 8.000 € gehen und im Februar 2025 zurückkommen sehen. | es | — sie ist ohnehin seine |
-| Manni Plattner | dass man ihn hineingelegt hat. Er hat eine Kopie der Rechnung daheim. Von der stillen Rückzahlung 2025 weiß er nichts. | — | Rehabilitierung, und die Wahrheit |
-| [[Hannah]] | was der Papa beim Abendessen sagt | nichts | — |
+## Wer was weiß
+| Wer | weiß |
+|---|---|
+| [[Timotheus von Gruber]] | alles. Von der Kopie der Rechnung weiß er nichts. |
+| [[Manni Plattner]] | alles, nur nicht, dass der Gruber sein Versprechen nicht halten will |
+| [[Hannah]] | dass der Baron den Papa beschissen hat und dass der Papa den Sitz zurückbekommen soll |
+| [[Nici]] | dass ihr Papa am Telefon gesagt hat, Hannahs Papa kommt nie mehr hinein |
+| [[Ferdinand Lichtenau]] | dass nie ein Gutachten beschlossen worden ist, aber nicht, dass sein Freund eines verrechnet hat |
 
-## Wie es herauskommen kann
+## Wie Lo dahinterkommt
+1. Hannah erzählt beim Essen und über die Bank, was der Papa daheim sagt.
+2. Herr Plattner gibt es zu, sobald er Lo vertraut, und erwähnt die Kopie daheim.
+3. Nici erzählt, was sie am Telefon gehört hat.
+4. Lo sagt dem Plattner, dass er den Sitz nie bekommt.
 
-- **Hannah:** „Der Papa sagt, der Herr Baron hat ihm das Geld gestohlen." Kindlich falsch verstanden, aber im Kern wahr.
-  - **Im Spiel (#163):** Talk Lieblingsessen, ohne Vertrauens-Schranke. Dieselbe Zeile sagt, dass der Herr Baron Nicis Papa ist (Fact `baron`). Bei Papas Bank erzählt sie, dass der Papa Kassier war, „bis ihn die beschissen ham". Die Gartenhütte nennt keine Zeile; die Verbindung zur Absperrung im Garten zieht der Spieler über deren Bemerkung (fr-067).
-- **Die Bücher:** die Rechnung von 2024 und die Storno-Überweisung von 2025. Verena hat beides.
-- **Das Protokoll:** Lichtenaus „Buchungsfehler" liegt neben dem Prüfbericht von 2024.
-- **Plattner:** wenn Lo ihn beim Abholen anspricht.
-- **Der Beweis:** Mannis Kopie der Rechnung und Verenas Beleg der Rückzahlung, zusammen.
+## Was daraus wird
+Der Plattner legt die Rechnung bei der Hauptversammlung auf den Tisch. Der Gruber zieht seine Kandidatur zurück, und Dr. Lichtenau enthält sich. Gewählt wird erst wieder im November. Sagt Lo nichts, wartet der Plattner weiter brav auf seinen Sitz.
 
-## Was es kippt
-
-- Timotheus steht als Betrüger da, Lichtenau als der, der es geschönt hat. Das Gruber-Lager verliert den Anstand, den es sich einbildet.
-- Susanne ist mitschuldig, weil sie es zugelassen und genutzt hat. Die Sache schadet beiden.
-- Die Plattners wären rehabilitiert.
-
-## Offene Fragen
-
-- Wer waren 2024 die zwei Rechnungsprüfer? Zwei Council-Familien, die inzwischen gegangen sind? (Vorschlag)
+## Offen
+- In der alten Fassung hat der Gruber die 8.000 € im Februar 2025 still zurückgezahlt, und Dr. Lichtenau hat „Buchungsfehler, bereinigt“ ins Protokoll geschrieben. Das gilt nicht mehr: Zurückgezahlt hat niemand etwas, und Dr. Lichtenau hat nichts vertuscht.

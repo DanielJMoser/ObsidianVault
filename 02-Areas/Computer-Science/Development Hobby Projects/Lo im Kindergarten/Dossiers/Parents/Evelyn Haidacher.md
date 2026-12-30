@@ -1,71 +1,42 @@
 ---
 typ: elternteil
 familie: ["[[Hannes Haidacher]]", "[[Max]]"]
-im_spiel: false
+im_spiel: true
 council: draußen
 sitz: false
 lager: pichler
 ---
 # Evelyn Haidacher
-
-> Die Hoteliersfrau, die das Kuvert selber in die Maisonette getragen hat und dafür einen Platz im Saggen will.
+> Max' Mama, daheim nur die Evi. Sie möchte in Innsbruck dazugehören und hält Susanne für ihre Freundin, weil die ihr einen Sitz versprochen hat.
 
 ## Eckdaten
+- **Alter:** 39, Jahrgang 1987
+- **Beruf:** früher Rezeptionistin im Hotel ihres Mannes im Zillertal. Wenn dort wer ausfällt, springt sie noch ein.
+- **Wohnt:** seit dem Frühjahr 2026 in einer hergerichteten Villa im Saggen
+- **Im Council®:** nicht dabei
+- **Bringt und holt:** Sie holt Max.
+- **Spricht:** Tirolerisch und per Du, schnell und herzlich
 
-- **Alter:** 39, Jahrgang 1987.
-- **Beruf:** War Rezeptionschefin im Hotel ihres Mannes, so haben sie sich kennengelernt. Heute macht sie das Marketing für das Haus, vom Laptop aus.
-- **Wohnen:** die renovierte Villa im Saggen, seit dem Frühjahr 2026.
-- **Herkunft:** Schwaz. Für das Zillertal eine Städterin, für den Saggen eine vom Land.
-- **Council:** draußen, Warteliste.
-- **Stimme:** schnell, gut gelaunt, gern mit englischen Wörtern. „Des is einfach a super Community, oder?"
+## Wer sie ist
+Evelyn hat alle Eltern mitsamt den Titeln ins Handy geschrieben, damit sie niemanden falsch grüßt. Sie lädt die Frauen aus der Straße in den Garten ein und macht stundenlang Brötchen. Dann tröpfelt es, und keine kommt. In die WhatsApp®-Gruppe der Eltern hat sie auch noch niemand aufgenommen.
 
-## Kanon
+Am wohlsten fühlt sie sich an der Rezeption, wo die Stammgäste Evi zu ihr sagen. In Innsbruck sagt das niemand. Sie glaubt, dass sich das mit einem Sitz im Council® ändert, und hat für die erste Sitzung schon ein Kostüm gekauft.
 
-- Noch nicht im Spiel. Quelle: [[Besetzung]], [[Der zwölfte Platz]].
+Für Max' Platz hat sie Susanne im Juli Schmiergeld in die Wohnung gebracht. Max war dabei und hat gefragt, was in dem Kuvert ist.
 
-## Geplant (#165)
-
-- **Parent-Zeile:** `frau_haidacher`, „Frau Haidacher", Kind `max`, Sway 0,5 (#156), kein Patron. Sie bekommt die Zeile, weil sie Max abholt, immer zu früh (Oberfläche), wie bei den Pixners und den Plattners. Kein Titel. Die Zeile gibt es ab Tag 1; bis zu Max' Aufnahme an Tag 11 sieht sie nichts und zählt nichts (#157).
-- **Was Max über sie sagt:** auf `essen` den Sitz („nächstes Jahr kimmt sie in den Council. Des hat ihr d'Jassi-Mama versprochen."), offen; auf `wetter` das Kuvert, als Anvertrauen ab `confideThreshold`. Siehe [[Max]], *Kid-Profile (entschieden, #165)*.
-- **Max' Eingewöhnung** (`max_eingewoehnung`, Tage 11–13): Versäumt Lo sie, ist Frau Haidacher die Zeugin.
-
-## Oberfläche
-
-- Immer perfekt angezogen, immer zu früh beim Abholen, immer mit dem Handy in der Hand.
-- Will bei allem helfen: beim Herbstfest, beim Basteln, bei der Jause. Bietet Hotel-Catering an, gratis.
-- Schreibt Susanne „Liebe Susi". Susanne antwortet mit „Liebe Evelyn".
-
-## Entdeckbar
-
-- **Das Kuvert:** Im Juli hat sie es selbst in die Maisonette gebracht, „für die Stiftung". Max war dabei und hat es gesehen. „Und d'Mama hat der Jassi-Mama a Kuvert brocht." (Vorschlag, bei höherem Vertrauen)
-- **Jassi** hat sie auch gesehen: „Eine Frau hat der Mama ein Kuvert gebracht."
-- **Der Sitz:** Sie erzählt beim Abholen gern, dass sie „nächstes Jahr eh im Council" ist. Das hört jeder, der danebensteht.
-
-## Verborgen
-
-- Sie weiß genau, was das Kuvert war. Sie nennt es trotzdem Spende, auch vor sich selbst.
-- Nach Innsbruck wollte sie, nicht Hannes. Sie wollte raus aus dem Tal, wo alle wissen, dass sie „die von der Rezeption" war.
-- Im Saggen grüßen die Frauen sie freundlich und laden sie nicht ein. Der Council-Sitz soll das ändern.
-
-## Motive
-
-- **Will:** dazugehören. Eingeladen werden. Den Sitz.
-- **Fürchtet:** dass man im Saggen über sie lacht, so wie im Tal über sie geredet wurde.
-- **Würde nie:** zugeben, dass sie gezahlt hat. Auch nicht, wenn es jeder weiß.
+## Im Spiel
+- **Am Herbstfest:** Nach ein paar Gläsern erzählt sie Lo, dass sie nächstes Jahr im Council® sitzt.
+- **Der doppelte Sitz:** Sagt ihr Lo, dass Susanne ihn auch den Schrutes versprochen hat, lacht sie zuerst. Erst wenn sie Lo vertraut, glaubt sie es. Dann ruft sie Angela an, storniert Susannes Wellness-Wochenende und erzählt es Hannes.
+- **Vor der Hauptversammlung:** Hannes will das Geld zurück, und zwar vor allen. Sie versucht, ihn davon abzubringen, weil dann jeder weiß, dass es keine Spende war.
+- **Max' Eingewöhnung:** Er kommt am 5. Oktober. Sie merkt, dass er am Anfang lieber wieder ins Hotel heim will.
 
 ## Beziehungen
-
-- [[Hannes Haidacher]]: ihr Mann. Zahlt, was sie will, und versteht nicht, warum sie es will.
-- [[Max]]: ihr Sohn. Soll es einmal leichter haben als sie.
-- [[Susanne Pichler]]: ihre Eintrittskarte. Evelyn hält sie für eine Freundin.
-- [[Angela Schrute]], Sandra Plattner: Mütter aus der Gruppe. Dass alle drei auf denselben Sitz warten, weiß keine.
+- **[[Hannes Haidacher]]:** ihr Mann. Er zahlt und fragt nicht lang.
+- **[[Max]]:** ihr Sohn. Er erzählt ihr wenig, und beim Spielen macht sie seiner Meinung nach alles falsch.
+- **[[Susanne Pichler]]:** „die Susi“, für die sie gratis Catering macht
+- **[[Angela Schrute]]:** hat denselben Sitz versprochen bekommen.
 
 ## Intrigen
-
-- [[Der zwölfte Platz]]: **weiß** alles, was sie selbst getan hat. **Verbirgt** das Kuvert. **Will** den Platz und den Sitz.
-- [[Der versprochene Sitz]]: **glaubt**, sie ist die Einzige. **Will** ihn nächsten Sommer. Erfährt sie von den anderen beiden, ist Susanne für sie erledigt, und sie redet.
-- [[Die Hauptversammlung]]: darf kommen und reden, nicht stimmen. Geht hin, gut angezogen.
-
-## Offene Fragen
-
-- Ist Evelyn beim Herbstfest (Tag 20) mit Hotel-Catering dabei? Dann steht ihr Buffet neben Susannes Torte. (Vorschlag)
+- [[Der zwölfte Platz]]: Sie hat das Bargeld übergeben.
+- [[Der versprochene Sitz]]: Sie glaubt, dass sie die Einzige ist.
+- [[Die Hauptversammlung]]: Dort kommt durch Hannes alles heraus.

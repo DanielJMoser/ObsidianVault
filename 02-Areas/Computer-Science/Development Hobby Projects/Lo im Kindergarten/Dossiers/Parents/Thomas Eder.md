@@ -8,73 +8,44 @@ lager: pichler
 lager_wahr: gruber
 ---
 # Thomas Eder
-> Bauleiter im Gruber-Büro, im Council dank Susanne, donnerstags in Timotheus' Runde und samstags im zweiten Stock der Villa.
+> Jonas' Papa, Bauleiter beim Gruber und ein schlechter Lügner. Seine Frau belügt er wegen der Donnerstage und Samstage, Susanne wegen seiner Stimme.
 
 ## Eckdaten
-- **Alter:** 42, Jahrgang 1984.
-- **Beruf:** Ing. (HTL Bautechnik). Seit 2019 Bauleiter im Ingenieurbüro von Gruber.
-- **Wohnen:** Genossenschaftswohnung am Rand vom Saggen, Richtung Pradl. (Vorschlag)
-- **Herkunft:** Tirol, aus Schwaz. (Vorschlag)
-- **Allergien:** keine.
-- **Stimme:** Tirolerisch, kurz, praktisch. Wenn er nervös wird, redet er über Bauteile.
-  - „Des richt' ma scho, Frau Brunner. Die Tür klemmt, weil sich's Haus setzt. Des tut's seit 1896."
+- **Alter:** 42, Jahrgang 1984
+- **Beruf:** Ing., Bauleiter im Ingenieurbüro von Gruber, meistens auf der Baustelle
+- **Herkunft:** Tirol
+- **Im Council®:** Mitglied seit Juli, von Susanne geholt, seine Stimme zählt 1
+- **Bringt und holt:** Er holt Jonas von Montag bis Donnerstag.
+- **Spricht:** derbes Tirolerisch und per Du. „Habedieehre, Lo!“ und „herrschaftszeiten“.
 
-## Kanon
-- **Parent-Zeile `herr_eder`:** Kind `jonas`, Name „Herr Eder", Sway 1. Den Vornamen gibt es nur in der Lore.
-- **Aufgabe `jonas_basteltisch`** (Tage 9–11; `action:crafts`, `with_kid:jonas`): „Herr Eder wünscht sich, dass beim Basteltisch wieder einmal etwas entsteht — und dass sich jemand eigens Zeit für den Jonas nimmt."
-- **Wenn die Aufgabe verpasst wird:** „Beim {0} ist die Bastelstunde ausgefallen, und geredet hat auch niemand mit ihm."
-- **Jonas, Talk Wochenende:** „Am Samstag war ich bei der Leni." Hingebracht hat ihn Thomas.
+## Wer er ist
+Der Eder ist gutmütig, laut und kann nicht Nein sagen. Vor der Hauptversammlung sagt er am Telefon beiden Seiten zu. Der Gruber schuldet ihm zwei Monatslöhne, und er geht trotzdem jeden Tag arbeiten, weil er die Stelle braucht.
 
-## Oberfläche
-- Funktionsjacke, Baustellenschuhe, fester Händedruck. Holt Jonas oft als einer der Letzten, staubig.
-- Sitzt im Council neben Susanne und gilt als ihr Mann.
-- Fragt Lo nach Jonas' Tag, ehrlich interessiert und immer in Eile.
-- Er hat ein schlechtes Gewissen, weil er zu wenig Zeit für Jonas hat.
+Am Donnerstag macht er angeblich Überstunden. In Wirklichkeit sitzt er beim Lichtenau im Notariat und hilft, Susanne zu stürzen. Er mag keinen Sherry und schüttet ihn heimlich in den Gummibaum. Am Samstag muss er angeblich auch arbeiten. Da sitzt er bei der Brunner und trinkt Kaffee, manchmal mit Jonas, meistens aber allein, weil Jonas mit Birgit beim Opa ist.
 
-## Entdeckbar
-- **Er ist in der Runde.** Jonas: „Der Papa macht am Donnerstag immer Überstunden. Beim Herrn Lichtenau." (Vorschlag)
-- **Der Lohn kommt zu spät.** Jonas: „Die Mama hat geschimpft, weil der Papa wieder kein Geld kriegt hat vom Chef." (Vorschlag)
-- **Die Samstage.**
-  - Jonas' Kanon-Satz.
-  - Jonas: „Bei der Leni-Mama trinkt der Papa immer zwei Kaffee. Daheim nur einen." (Vorschlag)
-  - Monika Pixner sieht ihn samstags die Stiege hinaufgehen.
-- **Die Partnerschaft.** Birgit, beim Abholen: „Partner. Bei dem. Dass i ned loch." (Vorschlag)
+Jonas lügt er nicht an. Deshalb kennt der Bub die ganze Geschichte und erzählt sie weiter.
 
-## Verborgen
-- Er glaubt an das Büro mehr als an Timotheus. Sieben Jahre Baustellen. Die Partnerschaft wäre sein Lebenswerk.
-- Er weiß, dass das Büro wackelt. Wie schlimm es ist, weiß er nicht. Verena weiß es.
-- Susannes Sitz hat er angenommen, weil man so etwas nicht ablehnt. An Tag 4 hat ihn Timotheus in die Runde geholt: „Sie wissen, wem Sie Ihr Gehalt verdanken, Herr Eder." (Vorschlag)
-- Er hat eine Regel: Jonas wird nie angelogen. Birgit schon. Darum weiß Jonas, wo der Papa donnerstags ist.
-- **Katharina:**
-  - Am Einzugstag im August hat er ihr die klemmende Haustür gerichtet. Seitdem redet er mit ihr wie mit niemandem sonst.
-  - Sie sagt ihm Dinge über Timotheus, die er nicht hören will: „Der zahlt dich nicht, weil er nichts mehr hat."
-- Er schämt sich: für die Runde, für die Lügen zu Birgit, für die Samstage, die noch nichts sind.
-
-## Motive
-- **Will:** die Partnerschaft, Ruhe daheim, die Samstage.
-- **Fürchtet:**
-  - den Job zu verlieren
-  - dass Birgit ins Mühlviertel geht und Jonas mitnimmt
-  - dass Susanne erfährt, wo er donnerstags ist
-- **Würde nie:** Jonas anlügen.
+## Im Spiel
+- **Er verplappert sich:** Er erzählt Lo von einem Regal, das er „daheim“ aufgehängt hat, und davon, dass „die Kloane“ gleich ihren Hasen draufgesetzt hat.
+- **Er kündigt:** Das passiert, wenn die Brunner ihm von der Pleite erzählt oder Birgit von den Donnerstagen erfährt. Er stellt sich dann bei einer Baufirma in Völs vor und wählt Susanne.
+- **Er wird erpresst:** Weiß der Gruber von den Samstagen, traut sich der Eder nicht mehr zu kündigen. Schickt Susanne ihm eine Drohung wegen der Donnerstage, bleibt er am 23. daheim und redet mit Lo kein Wort mehr.
+- **Nach dem Herbstfest:** Ist Nici dort fast erstickt, schläft er schlecht und wechselt zu Susanne, weil der Gruber die Schuld bei allen anderen sucht. Wer die Torte wirklich wollte, weiß er nicht.
+- **Birgit erfährt von den Samstagen:** Er schläft bei Jonas im Zimmer auf einer Luftmatratze mit Loch. Jonas glaubt, sie machen Camping.
 
 ## Beziehungen
-- [[Birgit Eder]]: seine Frau. Seit dem Frühjahr fast jedes Wochenende am Hof. Sie reden über Termine, nicht mehr über sich.
-- [[Jonas]]: sein Sohn, laut und ehrlich, sein Spiegel.
-- [[Timotheus von Gruber]]: der Chef. Zahlt spät, verspricht viel. Thomas glaubt ihm, weil er muss.
-- [[Susanne Pichler]]: Hat ihm den Sitz gegeben. Er stimmt mit ihr, solange es nichts kostet.
-- [[Katharina Brunner]]: die Frau im zweiten Stock. Die Samstage.
-- [[Leni]]: Jonas' Freundin. Ihr Meerschweinchen kennt ihn schon.
-- [[Ferdinand Lichtenau]]: der Gastgeber der Runde. Bei ihm fühlt sich Thomas wie auf einer Baustelle ohne Helm.
-- [[Verena Holzknecht]]: aus der Runde. Sie rechnet, er nickt.
-- Monika Pixner: grüßt ihn samstags im Stiegenhaus. Zu freundlich.
+- **[[Birgit Eder]]:** seine Frau. Die zwei sehen sich fast nie.
+- **[[Jonas]]:** sein Sohn, der auch einmal auf die Baustelle will
+- **[[Katharina Brunner]]:** Bei ihr trinkt er am Samstag Kaffee.
+- **[[Leni]]:** Für ihren Stoffhasen hat er ein eigenes Regal gebaut.
+- **[[Timotheus von Gruber]]:** sein Chef, vor dem er Angst hat
+- **[[Susanne Pichler]]:** hat ihm den Sitz gegeben und glaubt, er hält zu ihr.
+- **[[Ferdinand Lichtenau]]:** Gastgeber am Donnerstag
 
 ## Intrigen
-- [[Die Runde]]: **weiß** die Pläne. **Verbirgt** sie vor Birgit („Überstunden") und vor Susanne. **Will** die Partnerschaft.
-- [[Samstage]]: **weiß**, dass da etwas ist. **Verbirgt** es vor Birgit, und vor sich selbst. **Will**, dass es so bleibt, oder mehr. Er weiß es nicht.
-- [[Die Villa]]: **weiß**, dass der Lohn zu spät kommt. **Verbirgt** es halb vor Birgit. **Will** seinen Job.
-- [[Die Hauptversammlung]]: die verdeckte Gruber-Stimme auf Susannes Sitz. **Will**, dass die Wahl geheim ist. Wackelt.
+- [[Samstage]]: Er belügt Birgit.
+- [[Die Runde]]: Er sitzt dabei, obwohl er offiziell für Susanne ist.
+- [[Die Villa]]: Er wartet auf seinen Lohn.
+- [[Die Hauptversammlung]]: Seine Stimme kann in alle drei Richtungen gehen.
 
-## Offene Fragen
-- Was dreht ihn? Vorschlag: Katharina, wenn sie ihm Timotheus' Zahlen erklärt. Oder der dritte Lohn, der zu spät kommt.
-- Weiß Thomas, dass Verena mit Timotheus schläft? Hier: nein.
+## Offen
+- Die Juniorpartnerschaft, die ihm der Gruber laut alter Fassung versprochen hat, kommt im Spiel nicht vor. Soll es sie noch geben?

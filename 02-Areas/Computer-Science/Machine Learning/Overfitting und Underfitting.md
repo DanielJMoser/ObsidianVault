@@ -32,7 +32,7 @@ Das Modell hat die zugrunde liegenden **Muster nicht gelernt**.
 **Beispiel**: Wir wollen Punkte vorhersagen, die einer Parabel folgen.
 - Eine **Gerade** (Grad 1) trifft die Kurve kaum -> **Underfitting**
 - Ein Polynom vom **Grad 2** trifft die Form -> **gute Generalisierung**
-- Ein Polynom vom **Grad 15** geht durch jeden Trainingspunkt, schwingt dazwischen aber wild hin und her -> **Overfitting**
+- Ein Polynom vom **Grad 15** kann bei bis zu 16 Trainingspunkten durch jeden einzelnen gehen, schwingt dazwischen aber wild hin und her -> **Overfitting**
 
 ## Bias-Variance-Tradeoff
 

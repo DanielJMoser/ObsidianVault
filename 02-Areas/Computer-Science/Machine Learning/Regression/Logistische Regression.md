@@ -51,7 +51,7 @@ Für nichtlineare Grenzen können, wie bei der [[Polynomiale Regression|polynomi
 Der [[Mean-squared Error]] eignet sich hier **nicht**: Durch die Sigmoid-Funktion wäre die Verlustfunktion **nicht konvex** und hätte viele lokale Minima.
 Stattdessen wird die **Log-Loss** (Binary Cross-Entropy) verwendet:
 
-$$Loss = -\frac{1}{n} \Sigma_i \left[ y_i \cdot \log(h_\theta(x_i)) + (1 - y_i) \cdot \log(1 - h_\theta(x_i)) \right]$$
+$$Loss = -\frac{1}{n} \sum_i \left[ y_i \cdot \log(h_\theta(x_i)) + (1 - y_i) \cdot \log(1 - h_\theta(x_i)) \right]$$
 
 - $y_i$ -> Das tatsächliche Label (0 oder 1)
 - $h_\theta(x_i)$ -> Die vorhergesagte Wahrscheinlichkeit
@@ -73,6 +73,6 @@ Die Entscheidungsgrenze liegt bei $x = 4$ Stunden.
 
 # Bedeutung
 
-Die logistische Regression ist eines der **einfachsten** und **am besten interpretierbaren** Klassifikationsverfahren: Die Gewichte $\theta$ zeigen direkt, **wie stark** und **in welche Richtung** ein Feature die Wahrscheinlichkeit beeinflusst.
+Die logistische Regression ist eines der **einfachsten** und **am besten interpretierbaren** Klassifikationsverfahren: Die Gewichte $\theta$ zeigen direkt, **in welche Richtung** ein Feature die Wahrscheinlichkeit beeinflusst. Sie wirken linear auf die **Log-Odds**, nicht direkt auf die Wahrscheinlichkeit. **Wie stark** verschiedene Features wirken, lässt sich nur bei **skalierten** Features vergleichen.
 Ein einzelnes **Neuron** mit Sigmoid-Aktivierungsfunktion (siehe [[Forward Propagation]]) ist mathematisch genau eine logistische Regression. Sie ist damit ein Grundbaustein **neuronaler Netzwerke**.
 Wie jedes Modell kann sie bei zu vielen Features zu [[Overfitting und Underfitting|Overfitting]] neigen, wogegen **Regularisierung** hilft.

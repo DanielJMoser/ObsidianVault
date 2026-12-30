@@ -11,32 +11,12 @@
 # A gutes neues Jahr!
 
 ---
-# Willkommen zum...
-
----
-
-# Na, wart
----
-# Na, wart
-Erst no: Du hasch es mehrmals einfach fast erraten! I habs teils garnimma glaubt.
-
----
-
-# Na, wart
-Volle zach. Egal.
-
----
-
-# Willkommen zum...
-
----
 
 # Erst no Backstory
 
 
 ---
 # Wie alles begann...
-I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt:
 
 ---
 ## Lo und der böse Drogendealer
@@ -68,7 +48,6 @@ I glaub so 1-3 Tage nach deinem Geburtstag hab i a Idee khapt:
 - Lo kümmert sich um die Kinder im Kindergarten
 - Karl als Agitator, Lo muss die Rebellion klein halten.
 
----
 ---
 # Willkommen zum...
 ---

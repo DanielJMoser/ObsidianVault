@@ -1,62 +1,32 @@
 ---
 typ: intrige
-beteiligte: ["[[Timotheus von Gruber]]", "[[Ferdinand Lichtenau]]", "[[Verena Holzknecht]]", "[[Thomas Eder]]", "[[Leopold]]"]
+beteiligte: ["[[Timotheus von Gruber]]", "[[Ferdinand Lichtenau]]", "[[Luggi Kirchler]]", "[[Thomas Eder]]", "[[Leopold]]", "[[Jonas]]"]
 zeit: läuft
-stand: 2026-09-30
+stand: 2026-12-29
 ---
-
 # Die Runde
-
-> Donnerstags, 19 Uhr, im Notariat Lichtenau. Protokoll wird keines geführt, offiziell.
-
-**Wo (#160):** Das Notariat liegt im Erdgeschoss der Villa Lichtenau, die Familie wohnt darüber. Deshalb darf Leopold donnerstags „nicht ins Büro vom Papa".
+> Jeden Donnerstagabend planen vier Männer im Notariat Lichtenau, wie sie Susanne abwählen. Zwei davon hat Susanne selbst in den Council of Parents® geholt.
 
 ## Was läuft
+Seit September treffen sich der Gruber, Dr. Lichtenau, Luggi und der Eder am Donnerstag im Notariat. Zu viert haben sie vier der sieben Stimmen, und das genügt. Offiziell halten Luggi und der Eder zu Susanne.
 
-- **Seit Donnerstag, 3. September 2026.** Der Anlass: Im Sommer hat Susanne zwei der drei freien Sitze besetzt. Timotheus hat verstanden, dass er sie nicht mit Geduld schlägt.
-- **Wer dabei ist:**
-  - Timotheus, der Kopf.
-  - Ferdinand, der Gastgeber. Er stellt den Sherry des Urgroßvaters aus seinem Schrank (#160; vorher Whisky, angeglichen an Leopolds und Ferdinands Dossier).
-  - Verena, mit den Zahlen.
-  - Thomas Eder, seit Tag 4 (Do 17.9.). Er ist dabei wegen des Jobs und der versprochenen Juniorpartnerschaft.
-- **Die Tagesordnung:**
-  - Stimmen zählen.
-  - den Abwahlantrag vorbereiten.
-  - Belege gegen Susanne sammeln.
-  - Aigner oder Brunner gewinnen.
-- **Was jeder dafür bekommen soll:**
-  - Verena die Vizepräsidentschaft.
-  - Thomas die Partnerschaft.
-  - Ferdinand nichts Sichtbares. Er will, dass die Richtigen oben sind.
-- **Das private Protokoll:** Ferdinand führt trotzdem eines, im Tresor. Er ist Notar.
-- **Die freien Abende:** Amelie ist von Donnerstag bis Sonntag in Meran. Timotheus hat die Abende frei.
-- **Nach der Runde (#160):** Thomas Eder geht heim, Ferdinand geht hinauf. Timotheus und Verena bleiben „noch für die Zahlen" im Besprechungszimmer und sperren ab. Siehe [[Onkel Timo]]. Leopold hört sie bis in den ersten Stock.
+Dr. Lichtenau schenkt Sherry aus. Der Eder mag ihn nicht und schüttet ihn in den Gummibaum. Birgit sagt er, dass er Überstunden macht. Sind die anderen heimgegangen, sperren sich der Gruber und Luggi noch im Besprechungszimmer ein. Leopold hält das für Physiotherapie.
 
-## Wer weiß was
+## Wer was weiß
+| Wer | weiß |
+|---|---|
+| [[Leopold]] | wer am Donnerstag kommt |
+| [[Jonas]] | dass der Papa beim Herrn Lichtenau Überstunden macht |
+| [[Birgit Eder]] | dass er nicht im Büro ist. Sie vermutet ihn bei der Brunner. |
+| [[Susanne Pichler]] | nichts. Sie rechnet fest mit Luggi und dem Eder. |
 
-| Wer | weiß | verbirgt | will |
-|---|---|---|---|
-| [[Timotheus von Gruber]] | alles | die Runde, und vor der Runde, wie pleite er ist | den Vorsitz |
-| [[Ferdinand Lichtenau]] | alles | sein privates Protokoll | die Vorständin stürzen, ohne selbst sichtbar zu sein |
-| [[Verena Holzknecht]] | jedes Wort, und mehr über Timotheus als Ferdinand | wie schlimm seine Zahlen sind | dass sie gewinnt |
-| [[Thomas Eder]] | die Pläne | die Runde, vor Birgit („Überstunden") | seinen Job und die Partnerschaft |
-| [[Leopold]] | dass donnerstags Besuch im Büro ist: der Herr Gruber und die Frau Steuerberaterin, mit Sherry und herzhaftem Lachen. Dass die beiden sich danach einsperren und keuchen; er hält es für Steuerberatung (#160) | nichts | wissen, warum Zahlen so anstrengend sind (#160) |
-| Elisabeth Lichtenau | wer donnerstags kommt | — | ihre Ruhe |
+## Wie Lo dahinterkommt
+Jonas und Leopold erzählen es ihr. Am Herbstfest gibt der Eder betrunken zu, dass im Notariat nichts gebaut wird: „Aber des wird größer als jeder Rohbaupalast, des sag i dir!“
 
-## Wie es herauskommt
+## Was daraus wird
+- **Lo erzählt es Susanne:** Sie lässt den Eder durch Lo erpressen. Er bleibt am 23. daheim und redet nicht mehr mit Lo.
+- **Lo erzählt es Birgit:** Der Eder muss beim Gruber kündigen und wählt dann Susanne. Weiß der Gruber von den [[Samstage|Samstagen]], traut er sich das nicht.
+- **Lo sagt niemandem etwas:** Der Gruber gewinnt 4:3.
 
-- **Leopold:** „Am Donnerstag kommen immer Mandanten zum Papa. Abends. Mit Whisky." Bei hohem Vertrauen: „Das ist eine Fronde. Wie 1648." (Vorschlag)
-  - **Entschieden (#160):** Im Talk über das Essen, gleich, ohne Vertrauensschwelle, denn er verbirgt nichts: „Bei uns wird um sieben Uhr gegessen, mit Stoffserviette. Donnerstags allerdings speist der Papa nicht mit uns, da er im Büro Besuch empfängt, den Herrn Gruber und die Frau Steuerberaterin, und ich das Büro währenddessen nicht betreten darf. Sie trinken den Sherry meines Urgroßvaters und lachen dabei herzhaft." Thomas Eder nennt er nicht; der kommt erst ab Tag 4, und Jonas trägt ihn. Die Fronde entfällt. Bei hohem Vertrauen erzählt er stattdessen von der „Steuerberatung" danach, siehe [[Onkel Timo]].
-  - Wer die Frau Steuerberaterin ist, setzt Lo selbst zusammen: Verena sitzt mit Laptop und Mandant am Telefon in der Garderobe, und donnerstags holt nie sie Felix ab ([[Verena Holzknecht]], Oberfläche und Entdeckbar).
-- **Jonas:** „Der Papa macht am Donnerstag immer Überstunden. Beim Herrn Lichtenau." Jonas kann Lo nichts verschweigen. (Vorschlag)
-- **Birgit Eder** hält die Überstunden für Katharina. Sie liegt falsch, aber nicht ganz. Siehe [[Samstage]].
-
-## Was es kippt
-
-- Weiß Susanne es, kennt sie die zwei Verräter, Verena und Thomas. Aus ihrem 5:2 wird die Wahrheit, und sie schlägt zurück.
-- Ferdinands privates Protokoll wäre der Beweis für alles, auch gegen ihn selbst.
-
-## Offene Fragen
-
-- Weiß Ferdinand von der Affäre? Hier: Er ahnt es und schweigt.
-  - **Geklärt (#160):** Er weiß es, seit dem zweiten Donnerstag, wie sein Dossier sagt, denn es geschieht unter seinem Dach. Er duldet es aus Standesdisziplin.
+## Offen
+- In der alten Fassung hat Dr. Lichtenau heimlich Protokoll über die Runde geführt und es im Tresor aufgehoben. Das passt nicht mehr zu ihm und steht hier nicht mehr.

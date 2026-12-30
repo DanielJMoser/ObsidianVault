@@ -33,7 +33,7 @@ $$\hat{x} = g(W_d \cdot z + b_d)$$
 
 Trainiert wird, indem der Unterschied zwischen Eingabe und Rekonstruktion minimiert wird, z.B. mit dem [[Mean-squared Error]]:
 
-$$Loss = \frac{1}{n} \Sigma_i (x_i - \hat{x}_i)^2$$
+$$Loss = \frac{1}{n} \sum_i (x_i - \hat{x}_i)^2$$
 
 Die Gewichte werden wie gewohnt über [[Forward Propagation]] und [[Backpropagation]] angepasst.
 
